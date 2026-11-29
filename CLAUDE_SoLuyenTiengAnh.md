@@ -32,7 +32,7 @@ docs/version.json        số phiên bản hiện tại
 - File phụ cùng số (ví dụ `NP03.02`) = **bài thứ 2 trong cùng buổi**: thêm một mục `sessions` riêng có cùng `date` (id kiểu `np03-02`). Buổi chỉ "Hoàn thành" khi xong mọi phần của mọi bài trong buổi.
 - Một buổi **hoàn thành** khi xong cả 3 phần: Lý thuyết + Bài tập + Luyện nói. Ngày học thực tế = lúc xong phần cuối.
 - **Tính "Ngày đã học"** (giáo viên chốt 29/11/2026): chỉ tính khi **ngày học thực tế = ngày dự kiến**, hoặc giáo viên đã **tick "Đã học"** (ô học bù) (không cần trùng ngày bù). Xong **sau** ngày dự kiến mà chưa tick → "Học muộn – chưa tính"; xong **trước** → "Học sớm – chưa tính". Áp dụng cả bảng Tiến độ lẫn cột "Buổi đã học" ở trang giáo viên (`slotInfo`, `learnerSummary`).
-- **Học bù** (trên web ô nhập ghi **"Ngày học"**, ô tick ghi **"Đã học"**, trạng thái "Đã học" — giáo viên đổi chữ 29/11/2026): chỉ giáo viên nhập (chế độ xem người học → tab Bài học): chọn ngày bù (phải **sau** ngày học) → tick "Đã học bù". Buổi đã bù được tính vào số ngày học.
+- **Học bù** (trên web ô nhập ghi **"Ngày học"**, ô tick ghi **"Đã học"**, trạng thái "Đã học"; đã chọn ngày mà chưa tick → "Hẹn học vào dd/mm" — giáo viên đổi chữ 29/11/2026): chỉ giáo viên nhập (chế độ xem người học → tab Bài học): chọn ngày bù (phải **sau** ngày học) → tick "Đã học bù". Buổi đã bù được tính vào số ngày học.
 - **Học phí**: đã bỏ khỏi web theo yêu cầu (17/11/2026) — không hiển thị học phí.
 
 ## Soạn một bài mới từ file `.mm` (FreeMind/XMind)

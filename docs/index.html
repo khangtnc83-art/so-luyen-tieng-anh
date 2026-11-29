@@ -304,9 +304,9 @@ kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border
 </div>
 <div id="toast" role="status" hidden></div>
 <a id="dictpop" class="dictpop" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span></span></a>
-<script>window.BUILD="20261129-142638";</script>
-<script src="data/content.js?v=20261129-142638"></script>
-<script src="data/vocab3000.js?v=20261129-142638"></script>
+<script>window.BUILD="20261129-143940";</script>
+<script src="data/content.js?v=20261129-143940"></script>
+<script src="data/vocab3000.js?v=20261129-143940"></script>
 <script>
 (function(){
 "use strict";
@@ -335,7 +335,7 @@ const T={
 vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
  lessonsHint:"Lịch học Thứ 2 và Thứ 5 hằng tuần, từ {0}. Bấm vào tên bài để học.",session:"Buổi {0}",notUploaded:"Chưa có bài",
  stUpcoming:"Sắp tới",stToday:"Hôm nay",stOntime:"Đúng lịch",stLate:"Học muộn – chưa tính",stEarly:"Học sớm – chưa tính",stMakeup:"Đã học",stMissed:"Chưa học",stNoContent:"Chưa có bài",
- actual:"Học thực tế",makeup:"Học bù",makeupOn:"Ngày học",makeupDone:"Đã học",mkPick:"Chọn ngày học trước",mkAfter:"Ngày học phải sau ngày dự kiến {0}",mkWait:"Tick khi đã học xong (từ ngày học trở đi)",stPlanned:"Hẹn học bù",monthOf:"Tháng {0}",monthSum:"{0}/{1} buổi",
+ actual:"Học thực tế",makeup:"Học bù",makeupOn:"Ngày học",makeupDone:"Đã học",mkPick:"Chọn ngày học trước",mkAfter:"Ngày học phải sau ngày dự kiến {0}",mkWait:"Tick khi đã học xong (từ ngày học trở đi)",stPlanned:"Hẹn học vào",monthOf:"Tháng {0}",monthSum:"{0}/{1} buổi",
  theory:"Lý thuyết",practice:"Bài tập",speaking:"Luyện nói",back:"Quay lại",
  partsDone:"Đã xong {0}/3 phần. Làm xong cả Lý thuyết, Bài tập và Luyện nói để hoàn thành buổi học.",partsDoneN:"Buổi này có {2} bài — đã xong {0}/{1} phần. Học xong cả {2} bài để hoàn thành buổi học.",lessonOf:"Bài {0}/{1} của buổi",lessonDoneMore:"Xong bài này! Buổi học còn bài khác cần làm.",fixTag:"Đã sửa",sessDone:"Đã hoàn thành buổi học lúc {0}",
  expand:"Mở hết",collapse:"Thu gọn",markDone:"Đã ôn xong lý thuyết",theoryDone:"Đã ôn lý thuyết",
@@ -362,7 +362,7 @@ vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
 en:{lessons:"Lessons",vocab:"Vocabulary",progress:"Progress",
  lessonsHint:"Every Monday and Thursday from {0}. Tap a lesson title to study.",session:"Session {0}",notUploaded:"Not uploaded yet",
  stUpcoming:"Upcoming",stToday:"Today",stOntime:"On time",stLate:"Late – not counted",stEarly:"Early – not counted",stMakeup:"Made up",stMissed:"Not done",stNoContent:"No lesson",
- actual:"Studied",makeup:"Make-up",makeupOn:"Make-up date",makeupDone:"Made up",mkPick:"Pick a make-up date first",mkAfter:"The make-up date must be after {0}",mkWait:"Tick once the make-up is done (on or after the date)",stPlanned:"Make-up planned",monthOf:"Month {0}",monthSum:"{0}/{1} sessions",
+ actual:"Studied",makeup:"Make-up",makeupOn:"Make-up date",makeupDone:"Made up",mkPick:"Pick a make-up date first",mkAfter:"The make-up date must be after {0}",mkWait:"Tick once the make-up is done (on or after the date)",stPlanned:"Planned for",monthOf:"Month {0}",monthSum:"{0}/{1} sessions",
  theory:"Theory",practice:"Exercises",speaking:"Speaking",back:"Back",
  partsDone:"{0}/3 parts done. Finish Theory, Exercises and Speaking to complete the session.",partsDoneN:"This session has {2} lessons — {0}/{1} parts done. Finish all {2} lessons to complete it.",lessonOf:"Lesson {0}/{1} of this session",lessonDoneMore:"Lesson done! This session has another lesson.",fixTag:"Fixed",sessDone:"Session completed at {0}",
  expand:"Expand all",collapse:"Collapse",markDone:"I've reviewed the theory",theoryDone:"Theory reviewed",
@@ -523,6 +523,7 @@ function slotInfo(x){
   const actual=mkOn&&mk.date?mk.date:done?dayStr(new Date(done)):null;
   return{st,counted,done,mk,mkOn,actual};
 }
+const stLabel=i=>i.st==="planned"&&i.mk&&i.mk.date?t("stPlanned")+" "+fmtDate(i.mk.date):t(ST_LABEL[i.st]);
 const ST_CHIP={planned:"warn",upcoming:"",today:"acc",ontime:"good",late:"warn",early:"warn",makeup:"info",missed:"bad",nocontent:""};
 const ST_LABEL={planned:"stPlanned",upcoming:"stUpcoming",today:"stToday",ontime:"stOntime",late:"stLate",early:"stEarly",makeup:"stMakeup",missed:"stMissed",nocontent:"stNoContent"};
 function maybeComplete(sid){
@@ -714,7 +715,7 @@ function slotRow(x){
   return`<div class="item ${x.date===td?"today":""} ${x.ls.length?"":"off"}">
    <div class="date"><small>${t("wd")[d.getDay()]}</small><b>${pad(d.getDate())}</b><small>${pad(d.getMonth()+1)}</small></div>
    <div class="grow"><span class="label">${esc(t("session",x.n))}</span>${titleH}
-    <div class="row"><span class="chip ${ST_CHIP[i.st]}">${esc(t(ST_LABEL[i.st]))}</span>${i.done?`<span class="muted" style="font-size:.82rem">${esc(t("actual"))}: <span class="mono">${esc(fmtTime(i.done))}</span></span>`:i.mk&&i.mk.date?`<span class="muted" style="font-size:.82rem">${esc(t("makeupOn"))}: <span class="mono">${esc(fmtDate(i.mk.date))}</span></span>`:""}
+    <div class="row"><span class="chip ${ST_CHIP[i.st]}">${esc(stLabel(i))}</span>${i.done?`<span class="muted" style="font-size:.82rem">${esc(t("actual"))}: <span class="mono">${esc(fmtTime(i.done))}</span></span>`:i.mk&&i.mk.date&&i.st!=="planned"?`<span class="muted" style="font-size:.82rem">${esc(t("makeupOn"))}: <span class="mono">${esc(fmtDate(i.mk.date))}</span></span>`:""}
     </div></div>
    ${canMk?(()=>{const md=i.mk&&i.mk.date||"";const can=md&&md<=td;return`<div class="mk"><label class="mkd"><span>${esc(t("makeupOn"))}</span><input type="date" data-mkd="${esc(x.key)}" value="${esc(md)}" min="${esc(dayAdd(x.date,1))}" aria-label="${esc(t("makeupOn"))}"></label><label title="${esc(can?"":md?t("mkWait"):t("mkPick"))}"><input type="checkbox" data-mk="${esc(x.key)}" ${i.mkOn?"checked":""} ${can||i.mkOn?"":"disabled"}> ${esc(t("makeupDone"))}</label></div>`})():""}
   </div>`;
@@ -733,7 +734,7 @@ function vSession(){
   const x=slotOf(s.id);const tab=S.view.tab||"theory";const parts=partsOf(s.id);const i=slotInfo(x);const sp=slotParts(x);const li=x.ls.findIndex(l=>l.id===s.id);
   const tabs=[["theory",t("theory"),parts[0]],["practice",t("practice"),parts[1]],["speaking",t("speaking"),parts[2]]];
   let h=`<button class="ghost small back" data-act="go" data-v="lessons">← ${esc(t("back"))}</button>
-  <div class="row"><span class="chip acc mono">${esc(t("session",x.n))} · ${esc(fmtDate(s.date,true))}</span>${x.ls.length>1?`<span class="chip info">${esc(t("lessonOf",li+1,x.ls.length))}</span>`:""}${s.level?`<span class="chip">${esc(s.level)}</span>`:""}<span class="chip ${ST_CHIP[i.st]}">${esc(t(ST_LABEL[i.st]))}</span></div>
+  <div class="row"><span class="chip acc mono">${esc(t("session",x.n))} · ${esc(fmtDate(s.date,true))}</span>${x.ls.length>1?`<span class="chip info">${esc(t("lessonOf",li+1,x.ls.length))}</span>`:""}${s.level?`<span class="chip">${esc(s.level)}</span>`:""}<span class="chip ${ST_CHIP[i.st]}">${esc(stLabel(i))}</span></div>
   <h1 style="margin-top:8px">${esc(s.title)}</h1>
   <div class="donebar ${i.done?"done":""}"><span class="steps">${sp.map(p=>`<i class="${p?"on":""}"></i>`).join("")}</span><span>${i.done?esc(t("sessDone",fmtTime(i.done))):x.ls.length>1?esc(t("partsDoneN",sp.filter(Boolean).length,sp.length,x.ls.length)):esc(t("partsDone",parts.filter(Boolean).length))}</span>${x.ls.length>1?`<span class="row" style="margin-left:auto">${x.ls.map((l,k)=>l.id===s.id?`<span class="chip acc">${k+1}. ${esc(l.title)}</span>`:`<button class="small" data-act="open" data-id="${esc(l.id)}">${k+1}. ${esc(l.title)} →</button>`).join("")}</span>`:""}</div>
   <div class="tabs" role="tablist">${tabs.map(([k,l,d])=>`<button role="tab" class="${tab===k?"on":""}" data-act="tab" data-t="${k}">${esc(l)}${d?'<span class="ok">✓</span>':""}</button>`).join("")}</div>`;
@@ -880,11 +881,11 @@ function vProgress(){
   </div>
   <div class="seg" style="margin-top:12px" aria-hidden="true"><b style="width:${ms.total?100*(ms.studied-ms.mk)/ms.total:0}%;background:var(--good)"></b><b style="width:${ms.total?100*ms.mk/ms.total:0}%;background:var(--info)"></b><b style="width:${ms.total?100*ms.missed/ms.total:0}%;background:var(--bad)"></b></div>
   <section class="section"><h2>${esc(t("monthTable"))}</h2><div class="tbl"><table><thead><tr><th>${esc(t("colSession"))}</th><th>${esc(t("colDate"))}</th><th>${esc(t("colLesson"))}</th><th>${esc(t("colActual"))}</th><th>${esc(t("colStatus"))}</th></tr></thead><tbody>
-  ${ms.sl.map(x=>{const i=slotInfo(x);return`<tr><td class="mono">${esc(t("session",x.n))}</td><td class="mono">${esc(t("wd")[parseDay(x.date).getDay()])} ${esc(fmtDate(x.date))}</td><td class="wrapc">${x.ls.length?x.ls.map(l=>esc(l.title)).join("<br>"):`<span class="muted">${esc(t("notUploaded"))}</span>`}</td><td class="mono">${i.actual?esc(fmtDate(i.actual)):"–"}</td><td><span class="chip ${ST_CHIP[i.st]}">${esc(t(ST_LABEL[i.st]))}</span></td></tr>`}).join("")}
+  ${ms.sl.map(x=>{const i=slotInfo(x);return`<tr><td class="mono">${esc(t("session",x.n))}</td><td class="mono">${esc(t("wd")[parseDay(x.date).getDay()])} ${esc(fmtDate(x.date))}</td><td class="wrapc">${x.ls.length?x.ls.map(l=>esc(l.title)).join("<br>"):`<span class="muted">${esc(t("notUploaded"))}</span>`}</td><td class="mono">${i.actual?esc(fmtDate(i.actual)):"–"}</td><td><span class="chip ${ST_CHIP[i.st]}">${esc(stLabel(i))}</span></td></tr>`}).join("")}
   </tbody></table></div></section>`;
   const learned=SLOTS.flatMap(x=>x.ls.filter(l=>P.theory[l.id]||P.quiz[l.id]||P.speak[l.id]).map(l=>({x,s:l})));
   h+=`<section class="section"><h2>${esc(t("learned"))}</h2>${learned.length?`<div class="tbl"><table><thead><tr><th>${esc(t("colLesson"))}</th><th>${esc(t("colTheory"))}</th><th>${esc(t("colPractice"))}</th><th>${esc(t("colSpeak"))}</th><th>${esc(t("colStatus"))}</th></tr></thead><tbody>
-  ${learned.slice().reverse().map(({x,s})=>{const q=P.quiz[s.id],sp=P.speak[s.id],i=slotInfo(x);return`<tr><td><span class="mono muted">${esc(fmtDate(x.date))}</span> <a href="#" data-act="open" data-id="${esc(s.id)}" style="color:inherit">${esc(s.title)}</a></td><td>${P.theory[s.id]?"✓":"–"}</td><td>${q?`<span class="chip ${sc(q.best)}">${q.best}%</span>`:"–"}</td><td>${sp?`<span class="chip ${sc(sp.best)}">${sp.best}</span>`:"–"}</td><td><span class="chip ${ST_CHIP[i.st]}">${esc(t(ST_LABEL[i.st]))}</span></td></tr>`}).join("")}
+  ${learned.slice().reverse().map(({x,s})=>{const q=P.quiz[s.id],sp=P.speak[s.id],i=slotInfo(x);return`<tr><td><span class="mono muted">${esc(fmtDate(x.date))}</span> <a href="#" data-act="open" data-id="${esc(s.id)}" style="color:inherit">${esc(s.title)}</a></td><td>${P.theory[s.id]?"✓":"–"}</td><td>${q?`<span class="chip ${sc(q.best)}">${q.best}%</span>`:"–"}</td><td>${sp?`<span class="chip ${sc(sp.best)}">${sp.best}</span>`:"–"}</td><td><span class="chip ${ST_CHIP[i.st]}">${esc(stLabel(i))}</span></td></tr>`}).join("")}
   </tbody></table></div>`:`<p class="muted">${esc(t("noLearned"))}</p>`}</section>`;
   const vs=allVocab("");const cnt={new:0,learning:0,known:0};vs.forEach(v=>cnt[wordStatus(v)]++);
   h+=`<section class="section"><h2>${esc(t("vocabProg"))}</h2><div class="note stack"><div class="legend"><span style="--c:var(--good)">${esc(t("stKnown"))} ${cnt.known}</span><span style="--c:var(--warn)">${esc(t("stLearning"))} ${cnt.learning}</span><span style="--c:var(--line)">${esc(t("stNew"))} ${cnt.new}</span></div>
