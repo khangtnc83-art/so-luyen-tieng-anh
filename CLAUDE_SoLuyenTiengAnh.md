@@ -60,6 +60,7 @@ Mỗi mục trong `CONTENT.sessions`:
   - Phím **Space** = bắt đầu / dừng ghi âm; ở màn hình kết quả Space = **nói lại** (ghi âm ngay).
   - Nút **"‹ Câu trước"** (phím ←) quay lại câu trước, giữ kết quả đã có của từng câu; không quay được khi đang ghi âm.
   - Phím **→** = "Tiếp" (chỉ khi câu đã có kết quả, không khi đang ghi âm). Có thể làm hết bài chỉ bằng Space / Space / →.
+  - **Tên riêng tiếng Việt** trong câu tiếng Anh (Hoi An, Da Nang, Minh, Lan, banh xeo, dong… — danh sách `VN_RE` trong `index.html`) **không tính điểm**, hiện màu xám, chữ máy nghe nhầm cho phần đó không bị trừ. Bài mới có tên riêng / món ăn Việt khác → thêm vào `VN_RE`.
   - Micro: trang chỉ báo "Mời bạn đọc" khi micro đã thật sự bật (tránh mất đầu câu); nhận 5 phương án nghe và chọn phương án khớp câu mẫu nhất.
 - Ngôn ngữ ví dụ: đời thường, bối cảnh Việt Nam quen thuộc (Đà Nẵng, Hội An, bánh xèo…).
 

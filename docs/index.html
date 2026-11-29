@@ -202,6 +202,7 @@ textarea{font-family:var(--mono);font-size:.8rem;min-height:90px}
 .words span{padding:1px 3px;border-radius:4px}
 .words .hit{background:var(--good-soft);color:var(--good)}
 .words .miss{background:var(--bad-soft);color:var(--bad);text-decoration:underline dotted}
+.words .skip{background:var(--sunk);color:var(--muted)}
 .score{font-family:var(--mono);font-size:2.4rem;font-weight:500;line-height:1}
 .mic.live{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
 .mic.live.ready{background:var(--bad);border-color:var(--bad);color:#fff;animation:micpulse 1.4s ease-in-out infinite}
@@ -287,6 +288,7 @@ th{border-top:0;font-weight:500;color:var(--muted);font-size:.72rem;text-transfo
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:.9rem;z-index:20;max-width:calc(100% - 32px)}
 [hidden]{display:none!important}
 kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--muted)}
+.primary kbd{color:inherit;border-color:currentColor;opacity:.75}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -302,9 +304,9 @@ kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border
 </div>
 <div id="toast" role="status" hidden></div>
 <a id="dictpop" class="dictpop" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span></span></a>
-<script>window.BUILD="20261129-134928";</script>
-<script src="data/content.js?v=20261129-134928"></script>
-<script src="data/vocab3000.js?v=20261129-134928"></script>
+<script>window.BUILD="20261129-140256";</script>
+<script src="data/content.js?v=20261129-140256"></script>
+<script src="data/vocab3000.js?v=20261129-140256"></script>
 <script>
 (function(){
 "use strict";
@@ -340,7 +342,7 @@ vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
  listen:"Nghe",slow:"Nghe chậm",academic:"Thay cho",
  quizIntro:"20 câu",prevQ:"Câu trước",viewOnly:"Chỉ xem lại, không sửa được",reviewQuiz:"Xem lại bài làm",nWrong:"{0} câu sai",speakIntro:"10 câu",start:"Bắt đầu",redo:"Làm lại",best:"Cao nhất",last:"Lần gần nhất",notYet:"Chưa làm",attempts:"{0} lần",
  lv1:"Cơ bản",lv2:"Trung bình",lv3:"Khó",
- prevCard:"Thẻ trước",finishLesson:"Hoàn thành bài",starredQ:"Câu đã đánh dấu ★",starQ:"Đánh dấu câu này",prevSent:"Câu trước",dictLook:"Tra Cambridge",star:"Đánh dấu sao (từ hay)",starred:"Từ hay",exViShow:"Hiện nghĩa ví dụ",exViHide:"Ẩn nghĩa ví dụ",exVi:"Nghĩa",note:"Ghi chú",notePh:"Ghi chú của bạn cho từ này…",notebook:"Sổ ghi chú",notebookPh:"Ghi tự do: cách dùng, câu tự đặt, từ gặp ngoài đời…",notebookHint:"Tự lưu khi gõ. Giáo viên xem được.",readOnly:"Chỉ xem",
+ prevCard:"Thẻ trước",vnSkip:"Tên riêng tiếng Việt (màu xám) không tính điểm — đọc kiểu Việt cũng được.",finishLesson:"Hoàn thành bài",starredQ:"Câu đã đánh dấu ★",starQ:"Đánh dấu câu này",prevSent:"Câu trước",dictLook:"Tra Cambridge",star:"Đánh dấu sao (từ hay)",starred:"Từ hay",exViShow:"Hiện nghĩa ví dụ",exViHide:"Ẩn nghĩa ví dụ",exVi:"Nghĩa",note:"Ghi chú",notePh:"Ghi chú của bạn cho từ này…",notebook:"Sổ ghi chú",notebookPh:"Ghi tự do: cách dùng, câu tự đặt, từ gặp ngoài đời…",notebookHint:"Tự lưu khi gõ. Giáo viên xem được.",readOnly:"Chỉ xem",
  flip:"Lật thẻ",again:"Quên",hard:"Khó nhớ",good:"Nhớ",easy:"Dễ",now:"ngay",days:"{0} ngày",exit:"Thoát",cardsDone:"Xong phần ôn thẻ",reviewed:"Đã xem {0} thẻ · {1} lần chọn Cần ôn",nothingDue:"Không có từ nào cần ôn lúc này.",reviewAll:"Ôn lại toàn bộ",
  check:"Kiểm tra",next:"Tiếp",correct:"Chính xác",wrongA:"Chưa đúng",answer:"Đáp án",typeAns:"Gõ câu trả lời…",quizDone:"Kết quả bài tập",reviewWrong:"Câu cần xem lại",
  record:"Bấm để nói",stop:"Dừng",retry:"Nói lại",heard:"Máy nghe được",speakDone:"Kết quả luyện nói",avg:"Điểm trung bình",selfRate:"Trình duyệt này chưa cho dùng micro. Hãy nghe mẫu, đọc to, rồi tự chấm:",rateGood:"Đọc tốt",rateOk:"Tạm được",rateBad:"Chưa được",
@@ -367,7 +369,7 @@ en:{lessons:"Lessons",vocab:"Vocabulary",progress:"Progress",
  listen:"Listen",slow:"Slow",academic:"Instead of",
  quizIntro:"20 questions",prevQ:"Previous",viewOnly:"Review only, can\u2019t change",reviewQuiz:"Review your answers",nWrong:"{0} wrong",speakIntro:"10 sentences",start:"Start",redo:"Try again",best:"Best",last:"Last",notYet:"Not started",attempts:"{0} tries",
  lv1:"Basic",lv2:"Medium",lv3:"Hard",
- prevCard:"Previous",finishLesson:"Finish lesson",starredQ:"Starred ★",starQ:"Star this item",prevSent:"Previous sentence",dictLook:"Look up in Cambridge",star:"Star (favourite word)",starred:"Starred",exViShow:"Show translation",exViHide:"Hide translation",exVi:"Meaning",note:"Note",notePh:"Your note for this word…",notebook:"Notebook",notebookPh:"Write freely: usage, your own sentences, words you met…",notebookHint:"Saved as you type. Your teacher can see it.",readOnly:"Read only",
+ prevCard:"Previous",vnSkip:"Vietnamese names (grey) are not scored — say them the Vietnamese way if you like.",finishLesson:"Finish lesson",starredQ:"Starred ★",starQ:"Star this item",prevSent:"Previous sentence",dictLook:"Look up in Cambridge",star:"Star (favourite word)",starred:"Starred",exViShow:"Show translation",exViHide:"Hide translation",exVi:"Meaning",note:"Note",notePh:"Your note for this word…",notebook:"Notebook",notebookPh:"Write freely: usage, your own sentences, words you met…",notebookHint:"Saved as you type. Your teacher can see it.",readOnly:"Read only",
  flip:"Flip",again:"Again",hard:"Hard",good:"Good",easy:"Easy",now:"now",days:"{0} d",exit:"Exit",cardsDone:"Review finished",reviewed:"Saw {0} cards · {1} marked to review",nothingDue:"Nothing due right now.",reviewAll:"Review all",
  check:"Check",next:"Next",correct:"Correct",wrongA:"Not quite",answer:"Answer",typeAns:"Type your answer…",quizDone:"Exercise result",reviewWrong:"Review these",
  record:"Tap to speak",stop:"Stop",retry:"Try again",heard:"Heard",speakDone:"Speaking result",avg:"Average",selfRate:"This browser can't use the microphone. Listen, read aloud, then rate yourself:",rateGood:"Good",rateOk:"Okay",rateBad:"Not yet",
@@ -577,14 +579,21 @@ function spokenNums(t){
    .replace(/\b(a|p)\.\s?m\.?(?=\W|$)/gi,(m,x)=>" "+x.toLowerCase()+"m ");
 }
 function words(s){return spokenNums(String(s)).toLowerCase().replace(/\bo'?clock\b/g," ").replace(/\bhundred and\b/g,"hundred").replace(/[’‘`]/g,"'").replace(/[^a-z0-9' ]+/g," ").split(/\s+/).filter(Boolean).flatMap(w=>(CONTR[w]||w).split(" ")).map(w=>w.replace(/^'+|'+$/g,"").replace(/'s$/,"s").replace(/s'$/,"s")).filter(Boolean)}
+/* Vietnamese names / words inside English sentences (Hoi An, Da Nang, banh xeo, dong…): the English recogniser can't hear
+   them when said the Vietnamese way, so they are not scored (shown grey) and the junk heard for them is not penalised. */
+const VN_RE=/\b(?:Hoi An|Da Nang|Danang|Da Lat|Dalat|Ha Noi|Hanoi|Ha Long|Halong|Sai Gon|Saigon|Ho Chi Minh City|Hue|Nha Trang|Phu Quoc|Sa Pa|Sapa|Vung Tau|Can Tho|Quy Nhon|Mui Ne|Ninh Binh|Hai Phong|Ben Thanh|Hoan Kiem|Dinh Dinh|Minh|Lan|Hoa|Mai|Linh|Huong|Tuan|Nam|Trang|Duc|Hung|Quan|Phuong|Thao|Khang|Tet)\b|\b(?:banh xeo|banh mi|bun cha|bun bo|com tam|cao lau|mi quang|ao dai|pho|dong)\b/g;
 function compare(target,heard){
-  const a=words(target),b=words(heard),n=a.length,m=b.length;
+  target=String(target);const segs=[];let last=0;
+  target.replace(VN_RE,(m,off)=>{segs.push([target.slice(last,off),false],[m,true]);last=off+m.length;return m});segs.push([target.slice(last),false]);
+  const a=[],skip=[];segs.forEach(([t,vn])=>words(t).forEach(w=>{a.push(w);skip.push(vn)}));
+  const idx=a.map((_,i)=>i).filter(i=>!skip[i]),A=idx.map(i=>a[i]),b=words(heard),n=A.length,m=b.length,nSkip=a.length-n;
   const L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
-  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
-  const hit=new Array(n).fill(false);let i=0,j=0;
-  while(i<n&&j<m){if(a[i]===b[j]){hit[i]=true;i++;j++}else if(L[i+1][j]>=L[i][j+1])i++;else j++}
-  const matched=hit.filter(Boolean).length,extra=Math.max(0,m-matched);
-  return{score:n?Math.max(0,Math.round(100*matched/n-4*Math.min(extra,5))):0,hit,tw:a};
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=A[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  const hA=new Array(n).fill(false);let i=0,j=0;
+  while(i<n&&j<m){if(A[i]===b[j]){hA[i]=true;i++;j++}else if(L[i+1][j]>=L[i][j+1])i++;else j++}
+  const hit=a.map((_,k)=>skip[k]?null:false);idx.forEach((k,q)=>hit[k]=hA[q]);
+  const matched=hA.filter(Boolean).length,extra=Math.max(0,m-matched-nSkip*2);
+  return{score:n?Math.max(0,Math.round(100*matched/n-4*Math.min(extra,5))):0,hit,tw:a,vn:nSkip>0};
 }
 const REC=window.SpeechRecognition||window.webkitSpeechRecognition;
 let rec=null;
@@ -849,7 +858,7 @@ function vSpeak(){
   if(s.noMic)h+=`<div class="note stack"><span>${esc(t("selfRate"))}</span><div class="row"><button data-act="selfRate" data-s="100">${esc(t("rateGood"))}</button><button data-act="selfRate" data-s="60">${esc(t("rateOk"))}</button><button data-act="selfRate" data-s="30">${esc(t("rateBad"))}</button></div></div>`;
   else if(s.result==null)h+=`<button class="primary mic ${s.mic?"live":""} ${s.mic&&s.ready?"ready":""}" data-act="mic">${s.mic?"■ "+esc(t("stop")):"● "+esc(t("record"))} <kbd>Space</kbd></button><div class="note"><span class="label" id="micLabel">${esc(s.mic?(s.ready?t("listening"):t("micWait")):t("micHint"))}</span><p id="heardLive" class="muted" style="margin-top:6px">…</p></div>`;
   else{const r=s.result;
-    h+=`<div class="note stack"><div class="row"><span class="score">${r.score}</span><span class="chip ${sc(r.score)}">/100</span></div><div class="words">${r.tw.map((w,i)=>`<span class="${r.hit[i]?"hit":"miss"}">${esc(w)}</span>`).join(" ")}</div><span class="muted">${esc(t("heard"))}: “${esc(s.heard)}”</span></div>
+    h+=`<div class="note stack"><div class="row"><span class="score">${r.score}</span><span class="chip ${sc(r.score)}">/100</span></div><div class="words">${r.tw.map((w,i)=>r.hit[i]==null?`<span class="skip" title="${esc(t("vnSkip"))}">${esc(w)}</span>`:`<span class="${r.hit[i]?"hit":"miss"}">${esc(w)}</span>`).join(" ")}</div>${r.vn?`<small class="muted">${esc(t("vnSkip"))}</small>`:""}<span class="muted">${esc(t("heard"))}: “${esc(s.heard)}”</span></div>
      <div class="row"><button data-act="retry">${esc(t("retry"))}${s.noMic?"":" <kbd>Space</kbd>"}</button><button class="primary" data-act="nextS">${esc(s.idx+1>=n?t("finish"):t("next"))} <kbd>→</kbd></button></div>`}
   if(s.idx>0&&!s.mic)h+=`<div class="cnav"><button class="ghost small" data-act="prevS">‹ ${esc(t("prevSent"))} <kbd>←</kbd></button></div>`;
   return h+`</div>`;
