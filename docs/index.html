@@ -294,9 +294,9 @@ kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border
 </div>
 <div id="toast" role="status" hidden></div>
 <a id="dictpop" class="dictpop" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span></span></a>
-<script>window.BUILD="20261129-131749";</script>
-<script src="data/content.js?v=20261129-131749"></script>
-<script src="data/vocab3000.js?v=20261129-131749"></script>
+<script>window.BUILD="20261129-133535";</script>
+<script src="data/content.js?v=20261129-133535"></script>
+<script src="data/vocab3000.js?v=20261129-133535"></script>
 <script>
 (function(){
 "use strict";
@@ -871,11 +871,22 @@ function vProgress(){
 }
 
 /* ---------- study sessions ---------- */
-const QUIZ_N=20;   // 20 questions drawn at random from the bank, difficulty mix not fixed (teacher, 29/11/2026)
-function startQuiz(id){const s=SESS.find(z=>z.id===id);const items=shuffle(s.quiz||[]).slice(0,QUIZ_N).map(q=>Object.assign({},q,{shown:q.opts&&q.opts.length?shuffle([q.a.trim()].concat(q.opts)):null}));
+const QUIZ_N=20, SPEAK_N=10;
+// Random draw, but "hard" items (level 2 "Trung bình" + level 3 "Khó") must be 36%–61% of the set (teacher, 29/11/2026).
+// The share is picked at random inside that range, limited by what the bank actually has. Levels are never shown to the learner.
+const HARD_MIN=0.36, HARD_MAX=0.61;
+function drawMix(pool,n){
+  const hard=shuffle(pool.filter(x=>(x.lv||1)>=2)),easy=shuffle(pool.filter(x=>(x.lv||1)<2));
+  n=Math.min(n,pool.length);
+  let lo=Math.max(Math.ceil(HARD_MIN*n),n-easy.length),hi=Math.min(Math.floor(HARD_MAX*n),hard.length);
+  if(lo>hi){lo=hi=Math.max(n-easy.length,Math.min(hard.length,Math.round((HARD_MIN+HARD_MAX)/2*n)))}   // bank can't fit the range: get as close as possible
+  const k=lo+Math.floor(Math.random()*(hi-lo+1));
+  return shuffle(hard.slice(0,k).concat(easy.slice(0,n-k)));
+}
+function startQuiz(id){const s=SESS.find(z=>z.id===id);const items=drawMix(s.quiz||[],QUIZ_N).map(q=>Object.assign({},q,{shown:q.opts&&q.opts.length?shuffle([q.a.trim()].concat(q.opts)):null}));
   const lv={};items.forEach(q=>{const l=q.lv||1;lv[l]=lv[l]||{n:0,ok:0};lv[l].n++});
   S.session={kind:"quiz",sid:id,title:s.title,items,idx:0,ans:null,score:0,wrong:[],lv,active:true};S.view={name:"quizRun"};render();scrollTo(0,0)}
-function startSpeak(id){const s=SESS.find(z=>z.id===id);S.session={kind:"speak",sid:id,title:s.title,items:shuffle(s.speak||[]).slice(0,10),idx:0,heard:"",partial:"",result:null,best:[],mic:false,noMic:!REC,active:true};S.view={name:"speakRun"};render();scrollTo(0,0)}
+function startSpeak(id){const s=SESS.find(z=>z.id===id);S.session={kind:"speak",sid:id,title:s.title,items:drawMix(s.speak||[],SPEAK_N),idx:0,heard:"",partial:"",result:null,best:[],mic:false,noMic:!REC,active:true};S.view={name:"speakRun"};render();scrollTo(0,0)}
 // one card per headword in a session (the 3000 list has a few words twice, e.g. centimetre 466/467, may / May)
 const headKey=v=>String(v.w).toLowerCase().split(/[,(]/)[0].trim();
 function oneEach(ids,byId){const seen=new Set();return ids.filter(id=>{const k=headKey(byId[id]);if(seen.has(k))return false;seen.add(k);return true})}
