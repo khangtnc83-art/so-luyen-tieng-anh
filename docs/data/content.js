@@ -2168,6 +2168,1602 @@ window.CONTENT = {
           "vi": "Chỉ vài người biết \"giấc ngủ ngắn\" của mình thường kéo dài ba tiếng."
         }
       ]
+    },
+    {
+      "id": "np09",
+      "date": "2026-11-30",
+      "title": "NP09 - Giới từ (thời gian, nơi chốn, đi kèm động từ và tính từ)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP09 - Giới từ (thời gian, nơi chốn, đi kèm động từ và tính từ)",
+        "c": [
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "Bản chất",
+                "c": [
+                  "Giới từ phần lớn là collocation",
+                  "Học theo cụm thay vì học quy tắc",
+                  "Sai giới từ là lỗi nhỏ nhưng lặp lại rất nhiều"
+                ]
+              },
+              {
+                "t": "Sau giới từ",
+                "c": [
+                  "Danh từ",
+                  "Đại từ tân ngữ",
+                  "V-ing",
+                  "KHÔNG dùng to V"
+                ]
+              },
+              {
+                "t": "Phạm vi bài",
+                "c": [
+                  "Thời gian",
+                  "Nơi chốn",
+                  "Động từ + giới từ",
+                  "Tính từ + giới từ",
+                  "Danh từ + giới từ",
+                  "Cụm giới từ",
+                  "Cặp dễ nhầm",
+                  "Mẫu câu Speaking",
+                  "Lỗi hay gặp"
+                ]
+              },
+              {
+                "t": "Dùng trong Speaking",
+                "c": [
+                  "Chọn cụm quen thuộc",
+                  "Ưu tiên cụm chính xác",
+                  "Luyện thành câu hoàn chỉnh"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "1. Giới từ thời gian",
+            "c": [
+              {
+                "t": "1.1. Nền tảng",
+                "c": [
+                  {
+                    "t": "AT = thời điểm",
+                    "c": [
+                      "at 7 a.m.",
+                      "at noon",
+                      "at night",
+                      "at the moment",
+                      "at the weekend (Anh - Anh)"
+                    ]
+                  },
+                  {
+                    "t": "ON = ngày",
+                    "c": [
+                      "on Monday",
+                      "on my birthday",
+                      "on Friday evening",
+                      "on the weekend (Anh - Mỹ)"
+                    ]
+                  },
+                  {
+                    "t": "IN = khoảng dài",
+                    "c": [
+                      "in the morning",
+                      "in July",
+                      "in 2020",
+                      "in the 1990s",
+                      "in the past"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "1.2. Case dễ sai",
+                "c": [
+                  "in the morning nhưng at night",
+                  "on Monday morning (đổi sang ON)",
+                  {
+                    "t": "KHÔNG dùng giới từ trước",
+                    "c": [
+                      "every",
+                      "next",
+                      "last",
+                      "this",
+                      "tomorrow",
+                      "yesterday"
+                    ]
+                  },
+                  "at Christmas = kỳ nghỉ lễ",
+                  "on Christmas Day = ngày lễ"
+                ]
+              },
+              {
+                "t": "1.3. Khoảng thời gian",
+                "c": [
+                  {
+                    "t": "for + khoảng",
+                    "c": [
+                      "for two years"
+                    ]
+                  },
+                  {
+                    "t": "since + mốc",
+                    "c": [
+                      "since 2020"
+                    ]
+                  },
+                  {
+                    "t": "during + sự kiện",
+                    "c": [
+                      "during the holiday"
+                    ]
+                  },
+                  {
+                    "t": "in = sau bao lâu",
+                    "c": [
+                      "in two weeks"
+                    ]
+                  },
+                  {
+                    "t": "within = trong vòng",
+                    "c": [
+                      "within two weeks"
+                    ]
+                  },
+                  {
+                    "t": "over = suốt quá trình",
+                    "c": [
+                      "over the years",
+                      "over the last decade"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "1.4. Hạn chót và kéo dài",
+                "c": [
+                  {
+                    "t": "by = muộn nhất là",
+                    "c": [
+                      "by Friday"
+                    ]
+                  },
+                  {
+                    "t": "until = tới lúc",
+                    "c": [
+                      "until Friday"
+                    ]
+                  },
+                  "before / after",
+                  "from ... to",
+                  "from ... through (Anh - Mỹ)"
+                ]
+              },
+              {
+                "t": "1.5. Dùng trong Speaking",
+                "c": [
+                  "I have lived here since 2018.",
+                  "I usually study in the evening.",
+                  "I am free on Sunday.",
+                  "I will finish it by Friday.",
+                  "I worked there for three years.",
+                  "During the summer I travel a lot.",
+                  "At the moment I am working on a project."
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  "Cặp dễ nhầm về thời gian xem mục 7"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "2. Giới từ nơi chốn",
+            "c": [
+              {
+                "t": "2.1. Nền tảng",
+                "c": [
+                  {
+                    "t": "AT = điểm",
+                    "c": [
+                      "at home",
+                      "at work",
+                      "at the airport",
+                      "at the door",
+                      "at a party",
+                      "at university"
+                    ]
+                  },
+                  {
+                    "t": "ON = bề mặt / tuyến",
+                    "c": [
+                      "on the table",
+                      "on the second floor",
+                      "on the street",
+                      "on the bus",
+                      "on the phone",
+                      "on the internet"
+                    ]
+                  },
+                  {
+                    "t": "IN = không gian bao quanh",
+                    "c": [
+                      "in the room",
+                      "in Hanoi",
+                      "in a car",
+                      "in the picture",
+                      "in the sky"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Case dễ sai",
+                "c": [
+                  {
+                    "t": "Phương tiện nhỏ = IN",
+                    "c": [
+                      "in a car",
+                      "in a taxi"
+                    ]
+                  },
+                  {
+                    "t": "Phương tiện lớn = ON",
+                    "c": [
+                      "on a bus",
+                      "on a train",
+                      "on a plane"
+                    ]
+                  },
+                  {
+                    "t": "Đi bộ",
+                    "c": [
+                      "on foot"
+                    ]
+                  },
+                  "in the street (Anh - Anh)",
+                  "on the street (Anh - Mỹ)"
+                ]
+              },
+              {
+                "t": "2.3. Cụm nơi chốn cố định",
+                "c": [
+                  "on the left",
+                  "on the right",
+                  "at the top of",
+                  "at the bottom of",
+                  "in the middle of",
+                  "at the back of",
+                  "in front of",
+                  "in the corner = góc trong phòng",
+                  "at the corner = góc đường",
+                  "on the way to"
+                ]
+              },
+              {
+                "t": "2.4. Chuyển động",
+                "c": [
+                  "to",
+                  "into",
+                  "onto",
+                  "out of",
+                  "through",
+                  "across",
+                  "along",
+                  "towards",
+                  {
+                    "t": "in vs into",
+                    "c": [
+                      "He is in the room.",
+                      "He walked into the room."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.5. Dùng trong Speaking",
+                "c": [
+                  "I grew up in a small town.",
+                  "I live on the second floor.",
+                  "I work at a design company.",
+                  "I go to work by motorbike.",
+                  "There is a park near my house.",
+                  "It is located in the north of Vietnam.",
+                  "It is next to the river."
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  "arrive in = thành phố / nước",
+                  "arrive at = nơi nhỏ",
+                  {
+                    "t": "reach = không cần giới từ (reach the airport); get to + nơi chốn (get to the airport), riêng get home không có to",
+                    "c": [
+                      {
+                        "t": "Bản gốc: \"get to / reach = không cần giới từ\" → chỉ **reach** không cần giới từ; **get to** đã có sẵn \"to\"",
+                        "k": "fix"
+                      }
+                    ]
+                  },
+                  "go home (KHÔNG to)",
+                  "at home / at school / at work = không the"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "3. Giới từ đi kèm động từ",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "V + giới từ + N",
+                  "V + giới từ + V-ing",
+                  "V + O + giới từ + N"
+                ]
+              },
+              {
+                "t": "3.2. Nhóm ON",
+                "c": [
+                  "depend on",
+                  "rely on",
+                  "focus on",
+                  "concentrate on",
+                  "insist on",
+                  "comment on",
+                  "spend money on",
+                  "agree on = thống nhất vấn đề"
+                ]
+              },
+              {
+                "t": "3.3. Nhóm IN",
+                "c": [
+                  "believe in",
+                  "succeed in",
+                  "result in",
+                  "specialise in",
+                  "participate in",
+                  "take part in",
+                  "engage in"
+                ]
+              },
+              {
+                "t": "3.4. Nhóm WITH",
+                "c": [
+                  "agree with = đồng ý với người",
+                  "deal with",
+                  "cope with",
+                  "struggle with",
+                  "help sb with sth",
+                  "provide sb with sth"
+                ]
+              },
+              {
+                "t": "3.5. Nhóm FOR",
+                "c": [
+                  "apply for",
+                  "ask for",
+                  "wait for",
+                  "look for",
+                  "search for",
+                  "pay for",
+                  "stand for",
+                  "apologise for",
+                  "thank sb for",
+                  "blame sb for"
+                ]
+              },
+              {
+                "t": "3.6. Nhóm TO",
+                "c": [
+                  "belong to",
+                  "refer to",
+                  "contribute to",
+                  "lead to",
+                  "adapt to",
+                  "react to",
+                  "respond to",
+                  "listen to",
+                  "apologise to sb",
+                  {
+                    "t": "TO là giới từ -> + V-ing",
+                    "c": [
+                      "look forward to",
+                      "object to",
+                      "get used to",
+                      "commit to"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.7. Nhóm ABOUT",
+                "c": [
+                  "care about",
+                  "worry about",
+                  "complain about",
+                  "argue about",
+                  "hear about",
+                  "forget about",
+                  "talk about"
+                ]
+              },
+              {
+                "t": "3.8. Nhóm FROM",
+                "c": [
+                  "suffer from",
+                  "benefit from",
+                  "recover from",
+                  "graduate from",
+                  "differ from",
+                  "protect sb from",
+                  "prevent sb from"
+                ]
+              },
+              {
+                "t": "3.9. Nhóm OF",
+                "c": [
+                  "consist of",
+                  "approve of",
+                  "dream of",
+                  "take care of",
+                  "remind sb of",
+                  "accuse sb of"
+                ]
+              },
+              {
+                "t": "3.10. Nhóm AT",
+                "c": [
+                  "look at",
+                  "laugh at",
+                  "stare at",
+                  "aim at"
+                ]
+              },
+              {
+                "t": "3.11. V + O + giới từ",
+                "c": [
+                  "thank sb for sth",
+                  "blame sb for sth",
+                  "accuse sb of sth",
+                  "congratulate sb on sth",
+                  "prevent sb from V-ing",
+                  "stop sb from V-ing",
+                  "provide sb with sth",
+                  "invite sb to sth",
+                  "spend time on sth",
+                  "spend time V-ing"
+                ]
+              },
+              {
+                "t": "3.12. Cùng động từ khác giới từ khác nghĩa",
+                "c": [
+                  "look at = nhìn",
+                  "look for = tìm",
+                  "look after = chăm sóc",
+                  "look into = điều tra",
+                  "look up to = ngưỡng mộ",
+                  "think about = cân nhắc",
+                  "think of = nảy ra ý",
+                  "care about = quan tâm",
+                  "care for = chăm sóc / thích"
+                ]
+              },
+              {
+                "t": "3.13. Động từ KHÔNG cần giới từ",
+                "c": [
+                  "discuss",
+                  "mention",
+                  "marry",
+                  "enter",
+                  "reach",
+                  "contact",
+                  "attend",
+                  "approach",
+                  "answer"
+                ]
+              },
+              {
+                "t": "3.14. Dùng trong Speaking",
+                "c": [
+                  "I depend on public transport.",
+                  "I focus on one task at a time.",
+                  "I deal with stress by exercising.",
+                  "I am looking forward to the weekend.",
+                  "I take part in a lot of group projects.",
+                  "I spend a lot of time on social media.",
+                  "I benefit from a regular routine."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "4. Giới từ đi kèm tính từ",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "be + adj + giới từ + N",
+                  "be + adj + giới từ + V-ing"
+                ]
+              },
+              {
+                "t": "4.2. Nhóm AT",
+                "c": [
+                  "good at",
+                  "bad at",
+                  "brilliant at",
+                  "surprised at",
+                  "amazed at",
+                  "shocked at"
+                ]
+              },
+              {
+                "t": "4.3. Nhóm IN",
+                "c": [
+                  "interested in",
+                  "involved in",
+                  "experienced in",
+                  "rich in"
+                ]
+              },
+              {
+                "t": "4.4. Nhóm OF",
+                "c": [
+                  "afraid of",
+                  "scared of",
+                  "proud of",
+                  "tired of",
+                  "full of",
+                  "capable of",
+                  "aware of",
+                  "fond of",
+                  "jealous of",
+                  "ashamed of",
+                  "typical of"
+                ]
+              },
+              {
+                "t": "4.5. Nhóm ABOUT",
+                "c": [
+                  "worried about",
+                  "nervous about",
+                  "excited about",
+                  "passionate about",
+                  "curious about",
+                  "concerned about",
+                  "enthusiastic about",
+                  "serious about"
+                ]
+              },
+              {
+                "t": "4.6. Nhóm FOR",
+                "c": [
+                  "famous for",
+                  "known for",
+                  "responsible for",
+                  "ready for",
+                  "late for",
+                  "suitable for",
+                  "grateful for",
+                  "sorry for"
+                ]
+              },
+              {
+                "t": "4.7. Nhóm WITH",
+                "c": [
+                  "satisfied with",
+                  "pleased with",
+                  "familiar with",
+                  "obsessed with",
+                  "fed up with",
+                  "crowded with",
+                  "impressed with"
+                ]
+              },
+              {
+                "t": "4.8. Nhóm TO",
+                "c": [
+                  "similar to",
+                  "married to",
+                  "close to",
+                  "allergic to",
+                  "rude to",
+                  "kind to",
+                  {
+                    "t": "TO là giới từ -> + V-ing",
+                    "c": [
+                      "addicted to",
+                      "committed to",
+                      "dedicated to",
+                      "used to",
+                      "opposed to",
+                      "exposed to"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.9. Nhóm ON / FROM",
+                "c": [
+                  {
+                    "t": "ON",
+                    "c": [
+                      "keen on",
+                      "based on",
+                      "dependent on"
+                    ]
+                  },
+                  {
+                    "t": "FROM",
+                    "c": [
+                      "different from",
+                      "far from",
+                      "free from",
+                      "absent from"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.10. Cặp dễ nhầm",
+                "c": [
+                  "angry at = việc",
+                  "angry with = người",
+                  "tired of = chán",
+                  "tired from = mệt do",
+                  "good at = giỏi",
+                  "good for = tốt cho",
+                  "sorry for = xin lỗi",
+                  "sorry about = tiếc về",
+                  "afraid of + V-ing = sợ gây ra",
+                  "afraid to V = ngại làm"
+                ]
+              },
+              {
+                "t": "4.11. Dùng trong Speaking",
+                "c": [
+                  "I am keen on photography.",
+                  "I am quite passionate about languages.",
+                  "I am not very good at drawing.",
+                  "I am fond of reading.",
+                  "I am used to getting up early.",
+                  "I am responsible for the final report.",
+                  "I am a bit nervous about public speaking."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "5. Giới từ đi kèm danh từ",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "N + giới từ + N",
+                  "N + giới từ + V-ing"
+                ]
+              },
+              {
+                "t": "5.2. Nhóm IN",
+                "c": [
+                  "increase in",
+                  "decrease in",
+                  "rise in",
+                  "fall in",
+                  "change in",
+                  "interest in",
+                  "belief in",
+                  "experience in",
+                  "success in"
+                ]
+              },
+              {
+                "t": "5.3. Nhóm FOR",
+                "c": [
+                  "reason for",
+                  "need for",
+                  "demand for",
+                  "respect for",
+                  "talent for",
+                  "passion for",
+                  "reputation for",
+                  "preparation for",
+                  "cure for",
+                  "responsibility for"
+                ]
+              },
+              {
+                "t": "5.4. Nhóm TO",
+                "c": [
+                  "solution to",
+                  "answer to",
+                  "key to",
+                  "access to",
+                  "attitude to / towards",
+                  "reaction to",
+                  "response to",
+                  "threat to",
+                  "damage to",
+                  "contribution to",
+                  "invitation to"
+                ]
+              },
+              {
+                "t": "5.5. Nhóm OF",
+                "c": [
+                  "cause of",
+                  "lack of",
+                  "advantage of",
+                  "disadvantage of",
+                  "benefit of",
+                  "knowledge of",
+                  "fear of",
+                  "habit of",
+                  "sense of",
+                  "possibility of",
+                  "chance of"
+                ]
+              },
+              {
+                "t": "5.6. Nhóm ON",
+                "c": [
+                  "effect on",
+                  "impact on",
+                  "influence on",
+                  "emphasis on",
+                  "pressure on",
+                  "ban on",
+                  "restriction on",
+                  "book on"
+                ]
+              },
+              {
+                "t": "5.7. Nhóm WITH / BETWEEN",
+                "c": [
+                  {
+                    "t": "WITH",
+                    "c": [
+                      "problem with",
+                      "trouble with",
+                      "contact with",
+                      "relationship with",
+                      "connection with"
+                    ]
+                  },
+                  {
+                    "t": "BETWEEN",
+                    "c": [
+                      "difference between",
+                      "gap between",
+                      "link between",
+                      "relationship between",
+                      "contrast between",
+                      "similarity between"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.8. Cặp dễ nhầm",
+                "c": [
+                  {
+                    "t": "effect of + nguyên nhân, effect on + đối tượng chịu ảnh hưởng",
+                    "c": [
+                      "The effect of smoking on health is serious.",
+                      {
+                        "t": "Bản gốc: \"effect on (SAI: effect of)\" → **effect of** không sai: the effect **of** X **on** Y",
+                        "k": "fix"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "cause of = nguyên nhân của; cause for + concern / celebration = lý do để (lo, mừng)",
+                    "c": [
+                      "The cause of the fire is still unknown.",
+                      {
+                        "t": "Bản gốc: \"cause of (SAI: cause for)\" → **cause for** vẫn đúng trong cụm cố định *cause for concern / celebration*",
+                        "k": "fix"
+                      }
+                    ]
+                  },
+                  "reason for (SAI: reason of)",
+                  "solution to (SAI: solution of)",
+                  {
+                    "t": "increase in + loại",
+                    "c": [
+                      "an increase in sales"
+                    ]
+                  },
+                  {
+                    "t": "increase of + con số",
+                    "c": [
+                      "an increase of 10%"
+                    ]
+                  },
+                  {
+                    "t": "increase by + mức tăng (động từ)",
+                    "c": [
+                      "Sales increased by 10%."
+                    ]
+                  },
+                  "advantage of sth",
+                  "advantage over sb"
+                ]
+              },
+              {
+                "t": "5.9. Dùng trong Speaking",
+                "c": [
+                  "There is a big difference between city life and rural life.",
+                  "I think technology has a huge impact on young people.",
+                  "The main reason for this is cost.",
+                  "One advantage of living in a city is access to services.",
+                  "There has been an increase in the cost of living.",
+                  "I have some experience in sales."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "6. Cụm giới từ thông dụng",
+            "c": [
+              {
+                "t": "6.1. Nguyên nhân",
+                "c": [
+                  "because of",
+                  "due to",
+                  "thanks to",
+                  "as a result of"
+                ]
+              },
+              {
+                "t": "6.2. Tương phản và thay thế",
+                "c": [
+                  "despite",
+                  "in spite of",
+                  "apart from",
+                  "except for",
+                  "regardless of",
+                  "instead of"
+                ]
+              },
+              {
+                "t": "6.3. Quan điểm",
+                "c": [
+                  "in my opinion",
+                  "according to",
+                  "in terms of",
+                  "in favour of",
+                  "on behalf of",
+                  "in charge of"
+                ]
+              },
+              {
+                "t": "6.4. Mức độ",
+                "c": [
+                  "at least",
+                  "at most",
+                  "at all",
+                  "on average",
+                  "in general",
+                  "on the whole",
+                  "in particular"
+                ]
+              },
+              {
+                "t": "6.5. Cách thức",
+                "c": [
+                  "by accident",
+                  "by mistake",
+                  "by chance",
+                  "on purpose",
+                  "in person",
+                  "in detail",
+                  "in a hurry",
+                  "by hand",
+                  "by heart",
+                  "in cash",
+                  "by credit card"
+                ]
+              },
+              {
+                "t": "6.6. Trạng thái",
+                "c": [
+                  "in trouble",
+                  "in danger",
+                  "in love",
+                  "in a mess",
+                  "on holiday",
+                  "on sale",
+                  "at risk",
+                  "under pressure",
+                  "under control",
+                  "out of date",
+                  "out of order",
+                  "out of work"
+                ]
+              },
+              {
+                "t": "6.7. Dùng trong Speaking",
+                "c": [
+                  "I stayed home because of the rain.",
+                  "Apart from work I enjoy cooking.",
+                  "In terms of cost it is quite cheap.",
+                  "According to my friend it is worth a visit.",
+                  "I am in charge of the budget.",
+                  "In general I prefer quiet places.",
+                  "I like the food in particular.",
+                  "I did it by accident."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "7. Cặp dễ nhầm",
+            "c": [
+              {
+                "t": "in time / on time",
+                "c": [
+                  {
+                    "t": "in time = kịp lúc",
+                    "c": [
+                      "I arrived in time for the film."
+                    ]
+                  },
+                  {
+                    "t": "on time = đúng giờ",
+                    "c": [
+                      "The train left on time."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "in the end / at the end",
+                "c": [
+                  {
+                    "t": "in the end = cuối cùng",
+                    "c": [
+                      "In the end we took a taxi."
+                    ]
+                  },
+                  {
+                    "t": "at the end of = cuối của",
+                    "c": [
+                      "At the end of the film I cried."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "at first / at the beginning of",
+                "c": [
+                  {
+                    "t": "at first = lúc đầu (sau đó khác đi)",
+                    "c": [
+                      "At first I was nervous."
+                    ]
+                  },
+                  {
+                    "t": "at the beginning of = đầu của",
+                    "c": [
+                      "At the beginning of the year I set goals."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "by / until",
+                "c": [
+                  {
+                    "t": "by = hạn chót",
+                    "c": [
+                      "Finish it by Friday."
+                    ]
+                  },
+                  {
+                    "t": "until = kéo dài tới lúc",
+                    "c": [
+                      "Wait until Friday."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "for / since / during",
+                "c": [
+                  "for = bao lâu",
+                  "since = từ mốc",
+                  "during = trong sự kiện"
+                ]
+              },
+              {
+                "t": "between / among",
+                "c": [
+                  "between = giữa 2 vật",
+                  "among = giữa nhiều vật"
+                ]
+              },
+              {
+                "t": "beside / besides",
+                "c": [
+                  "beside = cạnh",
+                  "besides = ngoài ra"
+                ]
+              },
+              {
+                "t": "in / into",
+                "c": [
+                  "in = trạng thái tĩnh",
+                  "into = chuyển động vào"
+                ]
+              },
+              {
+                "t": "on / onto",
+                "c": [
+                  "on = trên",
+                  "onto = lên trên"
+                ]
+              },
+              {
+                "t": "shout at / shout to",
+                "c": [
+                  "shout at = quát mắng",
+                  "shout to = gọi to"
+                ]
+              },
+              {
+                "t": "throw at / throw to",
+                "c": [
+                  "throw at = ném vào",
+                  "throw to = ném cho bắt"
+                ]
+              },
+              {
+                "t": "on / about",
+                "c": [
+                  "a book on = sách học thuật",
+                  "a talk about = nói chung"
+                ]
+              },
+              {
+                "t": "like / as",
+                "c": [
+                  {
+                    "t": "like = giống như",
+                    "c": [
+                      "He works like a manager."
+                    ]
+                  },
+                  {
+                    "t": "as = với vai trò",
+                    "c": [
+                      "He works as a manager."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "by / with",
+                "c": [
+                  {
+                    "t": "by = người làm",
+                    "c": [
+                      "written by a student"
+                    ]
+                  },
+                  {
+                    "t": "with = dụng cụ",
+                    "c": [
+                      "cut with a knife"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "at / in / on + phương tiện truyền thông",
+                "c": [
+                  "on TV",
+                  "on the radio",
+                  "in the newspaper",
+                  "on the internet"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "8. Mẫu câu Speaking theo chủ đề",
+            "c": [
+              {
+                "t": "Quê quán và nơi ở",
+                "c": [
+                  "I grew up in ...",
+                  "It is located in ...",
+                  "It is famous for ...",
+                  "It is close to ...",
+                  "I am used to living in ...",
+                  "It depends on the season."
+                ]
+              },
+              {
+                "t": "Công việc và học tập",
+                "c": [
+                  "I work as a ...",
+                  "I work for a ...",
+                  "I am in charge of ...",
+                  "I am responsible for ...",
+                  "I specialise in ...",
+                  "I take part in ...",
+                  "I have experience in ...",
+                  "I am good at ..."
+                ]
+              },
+              {
+                "t": "Sở thích",
+                "c": [
+                  "I am keen on ...",
+                  "I am fond of ...",
+                  "I am passionate about ...",
+                  "I spend a lot of time on ...",
+                  "I am looking forward to ...",
+                  "I am into ... (thân mật)"
+                ]
+              },
+              {
+                "t": "Ý kiến",
+                "c": [
+                  "In my opinion ...",
+                  "In terms of ...",
+                  "According to ...",
+                  "On the whole ...",
+                  "It depends on ...",
+                  "It has a big impact on ...",
+                  "I am in favour of ...",
+                  "I am against ..."
+                ]
+              },
+              {
+                "t": "Kể chuyện",
+                "c": [
+                  "At first ...",
+                  "In the end ...",
+                  "At that time ...",
+                  "During my childhood ...",
+                  "By accident ...",
+                  "I was in a hurry."
+                ]
+              },
+              {
+                "t": "So sánh",
+                "c": [
+                  "compared to ...",
+                  "in comparison with ...",
+                  "similar to ...",
+                  "different from ...",
+                  "the difference between ... and ...",
+                  "the advantage of ... over ..."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "9. Lỗi hay gặp",
+            "c": [
+              {
+                "t": "Thêm giới từ thừa",
+                "c": [
+                  "discuss about (SAI) -> discuss",
+                  "mention about (SAI) -> mention",
+                  "marry with (SAI) -> marry",
+                  "enter into the room (SAI) -> enter the room",
+                  "reach to (SAI) -> reach",
+                  {
+                    "t": "emphasise on (SAI) -> emphasise",
+                    "c": [
+                      "danh từ: emphasis on"
+                    ]
+                  },
+                  "answer to the question (SAI) -> answer the question"
+                ]
+              },
+              {
+                "t": "Sai giới từ",
+                "c": [
+                  "depend of (SAI) -> depend on",
+                  "interested about (SAI) -> interested in",
+                  "good in (SAI) -> good at",
+                  "married with (SAI) -> married to",
+                  "different with (SAI) -> different from",
+                  "arrive to (SAI) -> arrive at / in",
+                  "participate to (SAI) -> participate in",
+                  "pay attention on (SAI) -> pay attention to"
+                ]
+              },
+              {
+                "t": "Thiếu giới từ",
+                "c": [
+                  "listen music (SAI) -> listen to music",
+                  "wait someone (SAI) -> wait for someone",
+                  "explain me (SAI) -> explain to me"
+                ]
+              },
+              {
+                "t": "Sau giới từ phải là V-ing",
+                "c": [
+                  "interested in learn (SAI) -> learning",
+                  "look forward to see (SAI) -> seeing",
+                  "Nhận biết: sau \"to\" thay được bằng danh từ thì \"to\" là giới từ"
+                ]
+              },
+              {
+                "t": "used to / be used to",
+                "c": [
+                  {
+                    "t": "used to + V = thói quen quá khứ",
+                    "c": [
+                      "I used to live in a village."
+                    ]
+                  },
+                  {
+                    "t": "be used to + V-ing = đã quen",
+                    "c": [
+                      "I am used to living in a city."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Giới từ đứng cuối câu",
+                "c": [
+                  "What are you looking at?",
+                  "Who are you talking to?"
+                ]
+              },
+              {
+                "t": "Ảnh hưởng tiếng Việt",
+                "c": [
+                  "\"ở\" = at / on / in",
+                  "\"với\" = with / to / from",
+                  "\"cho\" = for / to",
+                  "\"về\" = about / on"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "I usually wake up ___ 6 a.m. — on a good day.",
+          "a": "at",
+          "opts": [
+            "on",
+            "in",
+            "by"
+          ],
+          "ex": "Giờ cụ thể → at."
+        },
+        {
+          "lv": 1,
+          "q": "My birthday is ___ March, but nobody ever remembers it.",
+          "a": "in",
+          "opts": [
+            "on",
+            "at",
+            "for"
+          ],
+          "ex": "Tháng → in."
+        },
+        {
+          "lv": 1,
+          "q": "Let's meet ___ Friday evening.",
+          "a": "on",
+          "opts": [
+            "in",
+            "at",
+            "by"
+          ],
+          "ex": "Ngày cụ thể (kể cả Friday evening) → on."
+        },
+        {
+          "lv": 1,
+          "q": "I've lived in Da Nang ___ 2019.",
+          "a": "since",
+          "opts": [
+            "for",
+            "from",
+            "during"
+          ],
+          "ex": "Mốc thời gian → since."
+        },
+        {
+          "lv": 1,
+          "q": "She has worked here ___ three years.",
+          "a": "for",
+          "opts": [
+            "since",
+            "during",
+            "in"
+          ],
+          "ex": "Khoảng thời gian → for."
+        },
+        {
+          "lv": 1,
+          "q": "I'm ___ home now, in my pajamas.",
+          "a": "at",
+          "opts": [
+            "in",
+            "on",
+            "to"
+          ],
+          "ex": "at home (không có the)."
+        },
+        {
+          "lv": 1,
+          "q": "We went to Hoi An ___ bus.",
+          "a": "by",
+          "opts": [
+            "on",
+            "in",
+            "with"
+          ],
+          "ex": "Phương tiện nói chung → by bus (nói chiếc xe cụ thể thì on the bus)."
+        },
+        {
+          "lv": 1,
+          "q": "Can you wait ___ me? I'm almost ready.",
+          "a": "for",
+          "opts": [
+            "to",
+            "on",
+            "at"
+          ],
+          "ex": "wait for sb."
+        },
+        {
+          "lv": 1,
+          "q": "I'm really good ___ sleeping, not so good ___ waking up.",
+          "a": "at / at",
+          "opts": [
+            "in / at",
+            "at / in",
+            "on / on"
+          ],
+          "ex": "good at + V-ing (cả hai chỗ)."
+        },
+        {
+          "lv": 1,
+          "q": "I'm interested ___ learning Korean.",
+          "a": "in",
+          "opts": [
+            "about",
+            "on",
+            "at"
+          ],
+          "ex": "interested in."
+        },
+        {
+          "lv": 1,
+          "q": "Please listen ___ me — this is important.",
+          "a": "to",
+          "opts": [
+            "at",
+            "for",
+            "on"
+          ],
+          "ex": "listen to sb / sth."
+        },
+        {
+          "lv": 1,
+          "q": "Whether we go to the beach depends ___ the weather.",
+          "a": "on",
+          "opts": [
+            "of",
+            "in",
+            "from"
+          ],
+          "ex": "depend on (không nói depend of)."
+        },
+        {
+          "lv": 2,
+          "q": "Please send me the report ___ Friday — no later.",
+          "a": "by",
+          "opts": [
+            "until",
+            "since",
+            "during"
+          ],
+          "ex": "Hạn chót (muộn nhất là) → by."
+        },
+        {
+          "lv": 2,
+          "q": "I'll be in the office ___ 6 p.m., then I'm going home.",
+          "a": "until",
+          "opts": [
+            "by",
+            "since",
+            "for"
+          ],
+          "ex": "Kéo dài tới lúc → until."
+        },
+        {
+          "lv": 2,
+          "q": "I fell asleep ___ the meeting. Twice.",
+          "a": "during",
+          "opts": [
+            "for",
+            "since",
+            "while"
+          ],
+          "ex": "during + sự kiện (the meeting); while + mệnh đề."
+        },
+        {
+          "lv": 2,
+          "q": "We discussed ___ the budget for two hours.",
+          "a": "Ø (không cần giới từ)",
+          "opts": [
+            "about",
+            "on",
+            "for"
+          ],
+          "ex": "discuss + tân ngữ trực tiếp, không có about."
+        },
+        {
+          "lv": 2,
+          "q": "What's the main reason ___ the price increase?",
+          "a": "for",
+          "opts": [
+            "of",
+            "about",
+            "to"
+          ],
+          "ex": "reason for (không nói reason of)."
+        },
+        {
+          "lv": 2,
+          "q": "Social media has a huge impact ___ teenagers.",
+          "a": "on",
+          "opts": [
+            "to",
+            "for",
+            "with"
+          ],
+          "ex": "impact on."
+        },
+        {
+          "lv": 3,
+          "q": "A: Ready for Saturday? — B: Yes! I'm really looking forward to ___ you.",
+          "a": "seeing",
+          "opts": [
+            "see",
+            "saw",
+            "seen"
+          ],
+          "ex": "look forward to + V-ing (to là giới từ)."
+        },
+        {
+          "lv": 3,
+          "q": "A: When did you arrive ___ Singapore? — B: Last night, at 2 a.m. Please don't talk to me yet.",
+          "a": "in",
+          "opts": [
+            "at",
+            "to",
+            "on"
+          ],
+          "ex": "arrive in + thành phố / nước; arrive at + nơi nhỏ."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is she still single? — B: No, she's married ___ a dentist now.",
+          "a": "to",
+          "opts": [
+            "with",
+            "for",
+            "by"
+          ],
+          "ex": "married to sb (không nói married with)."
+        },
+        {
+          "lv": 3,
+          "q": "A: Did the film start late? — B: No, it started ___, but I didn't get there ___ to see the beginning.",
+          "a": "on time / in time",
+          "opts": [
+            "in time / on time",
+            "on time / on time",
+            "in time / in time"
+          ],
+          "ex": "on time = đúng giờ; in time = kịp lúc."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you so angry? — B: My boss is blaming me ___ his mistake. Again.",
+          "a": "for",
+          "opts": [
+            "of",
+            "about",
+            "on"
+          ],
+          "ex": "blame sb for sth."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is life in Saigon very different ___ life in Hue? — B: Totally. Even the traffic jams are different.",
+          "a": "from",
+          "opts": [
+            "with",
+            "of",
+            "for"
+          ],
+          "ex": "different from (không nói different with)."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "I usually study in the evening.",
+          "vi": "Mình thường học vào buổi tối."
+        },
+        {
+          "lv": 1,
+          "en": "I'm free on Sunday afternoon.",
+          "vi": "Chiều Chủ Nhật mình rảnh."
+        },
+        {
+          "lv": 1,
+          "en": "I live on the third floor.",
+          "vi": "Mình ở tầng ba."
+        },
+        {
+          "lv": 1,
+          "en": "I'm good at cooking but bad at cleaning.",
+          "vi": "Mình nấu ăn giỏi nhưng dọn dẹp thì dở."
+        },
+        {
+          "lv": 1,
+          "en": "Can you wait for me at the coffee shop?",
+          "vi": "Bạn đợi mình ở quán cà phê nhé?"
+        },
+        {
+          "lv": 1,
+          "en": "I'm looking forward to the weekend.",
+          "vi": "Mình đang mong tới cuối tuần."
+        },
+        {
+          "lv": 3,
+          "en": "I've lived in Da Nang since 2019, and I still get lost on the way to the airport.",
+          "vi": "Mình sống ở Đà Nẵng từ 2019 mà vẫn lạc đường ra sân bay."
+        },
+        {
+          "lv": 3,
+          "en": "I'm responsible for the monthly report, so I'm in trouble at the end of every month.",
+          "vi": "Mình phụ trách báo cáo tháng nên cuối tháng nào cũng gặp rắc rối."
+        },
+        {
+          "lv": 3,
+          "en": "In my opinion, coffee has a bigger impact on my mood than my salary does.",
+          "vi": "Theo mình, cà phê ảnh hưởng tới tâm trạng mình còn nhiều hơn cả lương."
+        },
+        {
+          "lv": 3,
+          "en": "I need to finish this by Friday, but my motivation won't arrive until Monday.",
+          "vi": "Mình phải xong việc này trước thứ Sáu, mà động lực thì tới thứ Hai mới đến."
+        },
+        {
+          "lv": 3,
+          "en": "My mom keeps comparing me to my cousin, who is married to a doctor.",
+          "vi": "Mẹ cứ so sánh mình với đứa em họ, đứa đã lấy chồng bác sĩ."
+        },
+        {
+          "lv": 3,
+          "en": "We took a taxi because of the rain, and in the end we were still late.",
+          "vi": "Tụi mình đi taxi vì trời mưa, rốt cuộc vẫn trễ."
+        }
+      ]
     }
   ]
 };
