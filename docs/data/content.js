@@ -1318,6 +1318,856 @@ window.CONTENT = {
           "vi": "Chú mình đang nằm viện nên tối nay cả nhà vào bệnh viện thăm chú."
         }
       ]
+    },
+    {
+      "id": "np08",
+      "date": "2026-11-26",
+      "title": "NP08 - Danh từ đếm được / không đếm được",
+      "level": "B1",
+      "grammar": {
+        "t": "NP08 - Danh từ đếm được / không đếm được",
+        "c": [
+          {
+            "t": "Note",
+            "c": [
+              "Ôn lại toàn bộ bài này",
+              {
+                "t": "Lots of và a lot of",
+                "c": [
+                  {
+                    "t": "Nghĩa giống nhau (nhiều), đều đi với danh từ đếm được số nhiều và danh từ không đếm được",
+                    "c": [
+                      "\"a lot of\": trung tính, dùng được cả nói và viết.",
+                      "\"lots of\" : thân mật hơn, hay gặp khi nói"
+                    ]
+                  },
+                  {
+                    "t": "Động từ chia theo danh từ phía sau of",
+                    "c": [
+                      "A lot of students are late.",
+                      "Lots of water is wasted."
+                    ]
+                  },
+                  {
+                    "t": "Chỉ \"a lot\" (bỏ of) mới dùng làm trạng từ hoặc đại từ",
+                    "c": [
+                      "I like it a lot",
+                      "Thanks a lot."
+                    ]
+                  },
+                  {
+                    "t": "Lỗi hay gặp",
+                    "c": [
+                      "alot (SAI) -> a lot",
+                      "a lots of (SAI) -> a lot of",
+                      "a lot people (SAI) -> a lot of people"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Cách phân biệt đếm được và không đếm được",
+                "c": [
+                  "Thử \"two ___\": two books ✓ / two waters ✗",
+                  "Thử \"a ___\": a book ✓ / a rice ✗ -> a bowl of rice",
+                  "How many -> đếm được / How much -> không đếm được",
+                  "Tách thành từng cái -> đếm được (bàn, người)",
+                  "Một khối -> không đếm được (nước, cát, tiền)",
+                  "Tên chung nhóm đồ vật -> không đếm được: furniture, luggage, equipment",
+                  {
+                    "t": "Từ dễ nhầm",
+                    "c": [
+                      "news, mathematics: đuôi -s nhưng số ít",
+                      "people, police: số nhiều",
+                      "advice, information, homework: không đếm được"
+                    ]
+                  },
+                  "Chưa chắc -> tra từ điển: [C] / [U]"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "Danh từ đếm được (countable): đếm trực tiếp bằng 1, 2, 3... được, có dạng số ít và số nhiều",
+                "c": [
+                  "a book -> two books"
+                ]
+              },
+              {
+                "t": "Danh từ không đếm được (uncountable): không đếm trực tiếp, không thêm -s, luôn coi là số ít",
+                "c": [
+                  "water, advice, information"
+                ]
+              },
+              {
+                "t": "Hiểu đơn giản: tự hỏi \"có nói được two ___ không?\"",
+                "c": [
+                  "two books ✓ -> đếm được",
+                  "two waters ✗ -> không đếm được (phải nói two glasses of water)"
+                ]
+              },
+              {
+                "t": "Vì sao phải phân biệt? Vì nó quyết định cách chọn:",
+                "c": [
+                  "Mạo từ: a / an hay Ø (nhớ lại bài mạo từ)",
+                  "Từ chỉ số lượng: some / any, many / much, few / little",
+                  "Động từ: is hay are"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "1. Danh từ đếm được",
+            "c": [
+              {
+                "t": "1.1. Số ít: a / an + N, động từ chia số ít",
+                "c": [
+                  "a book, an apple",
+                  "This book is interesting."
+                ]
+              },
+              {
+                "t": "1.2. Số nhiều: N + s / es, động từ chia số nhiều",
+                "c": [
+                  "books, buses, babies, knives (nhớ lại bài đuôi s / es)",
+                  "These books are interesting."
+                ]
+              },
+              {
+                "t": "1.3. Số nhiều bất quy tắc",
+                "c": [
+                  "man -> men",
+                  "woman -> women",
+                  "child -> children",
+                  "person -> people",
+                  "foot -> feet",
+                  "tooth -> teeth",
+                  "mouse -> mice",
+                  "Không đổi: fish, sheep, deer"
+                ]
+              },
+              {
+                "t": "1.4. Đi kèm với",
+                "c": [
+                  "a / an (số ít), the, số đếm (two, three...), Ø (số nhiều, nói chung)",
+                  "some / any / many / a few / a lot of (số nhiều)"
+                ]
+              },
+              {
+                "t": "1.5. Ví dụ",
+                "c": [
+                  "I have two brothers.",
+                  "There is a cat under the table.",
+                  "There are three cats under the table."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "2. Danh từ không đếm được",
+            "c": [
+              {
+                "t": "2.1. Đặc điểm",
+                "c": [
+                  "Không có a / an, không thêm -s",
+                  {
+                    "t": "Động từ chia số ít",
+                    "c": [
+                      "Water is important",
+                      "Information is useful."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Nhóm thường gặp",
+                "c": [
+                  "Chất lỏng, chất liệu, thức ăn dạng khối: water, milk, coffee, rice, sugar, wood",
+                  "Khái niệm trừu tượng: love, time, advice, information, knowledge, music, news",
+                  "Tên gọi chung của một nhóm đồ vật: furniture, luggage, equipment, money, traffic",
+                  "Thời tiết: weather, rain, snow"
+                ]
+              },
+              {
+                "t": "2.3. Cạm bẫy: tiếng Việt đếm được nhưng tiếng Anh thì không",
+                "c": [
+                  "advice (lời khuyên)",
+                  "information (thông tin)",
+                  "furniture (đồ đạc)",
+                  "luggage (hành lý)",
+                  "homework (bài tập về nhà)",
+                  "equipment (thiết bị)",
+                  "news (tin tức)"
+                ]
+              },
+              {
+                "t": "2.4. Ví dụ",
+                "c": [
+                  "I need some advice.",
+                  "The weather is nice today.",
+                  "Money is not everything."
+                ]
+              },
+              {
+                "t": "Có ngoại lệ: một số từ vừa đếm được vừa không",
+                "c": [
+                  "coffee (cà phê) / a coffee (một tách cà phê)",
+                  "paper (giấy) / a paper (một bài báo, một tờ báo)",
+                  "hair (tóc) / a hair (một sợi tóc)",
+                  "experience (kinh nghiệm) / an experience (một trải nghiệm)",
+                  "time (thời gian) / three times (ba lần)",
+                  "chicken (thịt gà) / a chicken (một con gà)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "3. Đếm danh từ không đếm được bằng đơn vị",
+            "c": [
+              {
+                "t": "3.1. Công thức: số + đơn vị + of + danh từ không đếm được",
+                "c": [
+                  "Đơn vị thêm -s khi số nhiều, danh từ chính giữ nguyên",
+                  "two glasses of water (KHÔNG PHẢI two glass of waters)"
+                ]
+              },
+              {
+                "t": "3.2. Các đơn vị hay dùng",
+                "c": [
+                  "Đồ chứa: a glass of water, a cup of coffee, a bottle of milk, a bowl of rice",
+                  "Mảnh, mẩu: a piece of advice, a piece of information, a piece of furniture, a piece of paper",
+                  "Lát, ổ, thanh: a slice of bread, a loaf of bread, a bar of chocolate",
+                  "Đo lường: a kilo of rice, a litre of milk, a metre of cloth"
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  "Can I have a glass of water?",
+                  "She gave me two pieces of advice."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Hỏi số lượng của danh từ không đếm được: How much...? -> A glass. / Two kilos.",
+                  "Nói \"a piece of\" là cách an toàn nhất khi không nhớ đơn vị riêng"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "4. SOME / ANY (Một vài, một ít / Nào, bất kỳ)",
+            "c": [
+              {
+                "t": "4.1. Công thức: some / any + danh từ đếm được số nhiều HOẶC danh từ không đếm được",
+                "c": [
+                  "some books, some water",
+                  "any books, any water"
+                ]
+              },
+              {
+                "t": "4.2. SOME: câu khẳng định",
+                "c": [
+                  "I have some books.",
+                  "I need some water.",
+                  {
+                    "t": "Có ngoại lệ: câu mời, đề nghị, xin phép mà người nói mong nhận được \"có\" thì vẫn dùng some",
+                    "c": [
+                      "Would you like some tea?",
+                      "Can I have some water?"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.3. ANY: câu phủ định và câu hỏi",
+                "c": [
+                  "I don't have any books.",
+                  "Do you have any water?",
+                  {
+                    "t": "Có ngoại lệ: any trong câu khẳng định = bất kỳ",
+                    "c": [
+                      "You can choose any book."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  {
+                    "t": "Câu có not, never, hardly -> any (hardly any = gần như không)",
+                    "c": [
+                      {
+                        "t": "Bản gốc: \"not, never, hardly, **no** -> any\" → **no** không đi với any: I have no money. = I don't have any money. (không nói \"no any\")",
+                        "k": "fix"
+                      }
+                    ]
+                  },
+                  "Câu hỏi Yes / No -> any (trừ lời mời, đề nghị)"
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  "Something / someone / somewhere (khẳng định)",
+                  "Anything / anyone / anywhere (phủ định, nghi vấn)",
+                  "Everyone / Anyone / Someone + IS (động từ số ít, như đã ghi ở bài hiện tại đơn)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "5. MANY / MUCH / A LOT OF / LOTS OF (Nhiều)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "many + danh từ đếm được SỐ NHIỀU",
+                  "much + danh từ KHÔNG đếm được",
+                  "a lot of / lots of + cả hai loại"
+                ]
+              },
+              {
+                "t": "5.2. Cách dùng",
+                "c": [
+                  "many, much: chủ yếu dùng trong câu phủ định và câu hỏi",
+                  "Câu khẳng định: ưu tiên a lot of / lots of (tự nhiên hơn)"
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  "How many students are in your class?",
+                  "I don't have much time.",
+                  "She has a lot of friends.",
+                  "We have lots of homework."
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "How many...? hỏi số lượng đếm được",
+                  "How much...? hỏi số lượng không đếm được (hoặc hỏi giá: How much is it?)",
+                  "too many / too much, so many / so much dùng được cả trong câu khẳng định"
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  {
+                    "t": "Có ngoại lệ: very much, so much, too much đứng một mình sau động từ vẫn dùng được",
+                    "c": [
+                      "Thank you very much."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "6. FEW / A FEW / LITTLE / A LITTLE (Ít)",
+            "c": [
+              {
+                "t": "6.1. Công thức",
+                "c": [
+                  "(a) few + danh từ đếm được số nhiều",
+                  "(a) little + danh từ không đếm được"
+                ]
+              },
+              {
+                "t": "6.2. Có \"a\" hay không có \"a\" khác nhau hoàn toàn về nghĩa",
+                "c": [
+                  "a few / a little = một vài, một ít (nhưng đủ dùng) -> nghĩa tích cực",
+                  "few / little = rất ít, gần như không có (không đủ) -> nghĩa tiêu cực"
+                ]
+              },
+              {
+                "t": "6.3. Ví dụ",
+                "c": [
+                  "I have a few friends here. -> ổn rồi",
+                  "I have few friends here. -> buồn",
+                  "There is a little milk in the fridge. -> đủ dùng",
+                  "There is little milk in the fridge."
+                ]
+              },
+              {
+                "t": "6.4. Mẹo nhớ",
+                "c": [
+                  "Có \"a\" = có chút để dùng. Không có \"a\" = gần như không còn gì."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "quite a few = khá nhiều (nghĩa ngược với few)",
+                  "fewer + đếm được, less + không đếm được: fewer cars, less traffic"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "7. Bảng tổng hợp từ chỉ số lượng",
+            "c": [
+              {
+                "t": "a / an",
+                "c": [
+                  "Đếm được số ít",
+                  "Hay dùng trong: Khẳng định"
+                ]
+              },
+              {
+                "t": "some",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Không đếm được",
+                  "Hay dùng trong: Khẳng định, lời mời"
+                ]
+              },
+              {
+                "t": "any",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Không đếm được",
+                  "Hay dùng trong: Phủ định, nghi vấn"
+                ]
+              },
+              {
+                "t": "many",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Hay dùng trong: Phủ định, nghi vấn"
+                ]
+              },
+              {
+                "t": "much",
+                "c": [
+                  "Không đếm được",
+                  "Hay dùng trong: Phủ định, nghi vấn"
+                ]
+              },
+              {
+                "t": "a lot of / lots of",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Không đếm được",
+                  "Hay dùng trong: Khẳng định"
+                ]
+              },
+              {
+                "t": "a few / few",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Hay dùng trong: Khẳng định"
+                ]
+              },
+              {
+                "t": "a little / little",
+                "c": [
+                  "Không đếm được",
+                  "Hay dùng trong: Khẳng định"
+                ]
+              },
+              {
+                "t": "enough",
+                "c": [
+                  "Đếm được số nhiều",
+                  "Không đếm được",
+                  "Hay dùng trong: Mọi loại câu"
+                ]
+              },
+              "Liên hệ với bài mạo từ: a / an chỉ đi với đếm được số ít; số nhiều và không đếm được khi nói chung thì dùng Ø (Dogs are loyal. Water is essential.)."
+            ]
+          },
+          {
+            "t": "8. Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "Không thêm -s và không dùng a / an với danh từ không đếm được",
+                "c": [
+                  "informations (SAI) -> information",
+                  "an advice (SAI) -> a piece of advice / some advice",
+                  "furnitures (SAI) -> furniture / pieces of furniture"
+                ]
+              },
+              {
+                "t": "Nhầm many với much",
+                "c": [
+                  "much books (SAI) -> many books",
+                  "many water (SAI) -> much water / a lot of water"
+                ]
+              },
+              {
+                "t": "Nhầm few với little",
+                "c": [
+                  "a few water (SAI) -> a little water",
+                  "a little friends (SAI) -> a few friends"
+                ]
+              },
+              {
+                "t": "Động từ đi theo loại danh từ",
+                "c": [
+                  "The information is useful. (không đếm được -> số ít)",
+                  "The books are useful. (đếm được số nhiều -> số nhiều)"
+                ]
+              },
+              {
+                "t": "Danh từ có đuôi -s nhưng KHÔNG phải số nhiều",
+                "c": [
+                  "news, mathematics, physics, economics -> chia động từ số ít: The news is good."
+                ]
+              },
+              {
+                "t": "Danh từ luôn là số nhiều",
+                "c": [
+                  {
+                    "t": "people, police -> chia động từ số nhiều",
+                    "c": [
+                      "The police are here."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Không dịch thẳng từ tiếng Việt",
+                "c": [
+                  "Đếm được: \"nhiều bạn bè\" = many friends",
+                  "Không đếm được: \"nhiều tiền\" = a lot of money (phủ định = don't have much money)",
+                  "Tiếng Việt dùng chung \"nhiều\", tiếng Anh phải chọn theo loại danh từ"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "I need ___ advice about my CV.",
+          "a": "some",
+          "opts": [
+            "an",
+            "many",
+            "a few"
+          ],
+          "ex": "advice không đếm được → some advice (không dùng an / many / a few)."
+        },
+        {
+          "lv": 1,
+          "q": "How ___ money do you have left until payday?",
+          "a": "much",
+          "opts": [
+            "many",
+            "few",
+            "a few"
+          ],
+          "ex": "money không đếm được → How much."
+        },
+        {
+          "lv": 1,
+          "q": "How ___ cups of coffee did you drink today?",
+          "a": "many",
+          "opts": [
+            "much",
+            "little",
+            "a little"
+          ],
+          "ex": "cups đếm được số nhiều → How many."
+        },
+        {
+          "lv": 1,
+          "q": "There ___ a lot of traffic on the bridge this morning.",
+          "a": "is",
+          "opts": [
+            "are",
+            "were",
+            "be"
+          ],
+          "ex": "traffic không đếm được → động từ số ít: is."
+        },
+        {
+          "lv": 1,
+          "q": "The news ___ not good: my rent is going up again.",
+          "a": "is",
+          "opts": [
+            "are",
+            "were",
+            "be"
+          ],
+          "ex": "news có đuôi -s nhưng không đếm được → is."
+        },
+        {
+          "lv": 1,
+          "q": "The police ___ outside our building.",
+          "a": "are",
+          "opts": [
+            "is",
+            "was",
+            "has"
+          ],
+          "ex": "police luôn là số nhiều → are."
+        },
+        {
+          "lv": 1,
+          "q": "Can I have a ___ of water, please?",
+          "a": "glass",
+          "opts": [
+            "glasses",
+            "piece",
+            "waters"
+          ],
+          "ex": "Đơn vị + of + danh từ không đếm được: a glass of water."
+        },
+        {
+          "lv": 1,
+          "q": "My nephew lost two ___ (tooth) this week, and now he's richer than me.",
+          "a": "teeth",
+          "opts": [],
+          "ex": "Số nhiều bất quy tắc: tooth → teeth."
+        },
+        {
+          "lv": 1,
+          "q": "We don't have ___ eggs, so no bánh xèo tonight.",
+          "a": "any",
+          "opts": [
+            "some",
+            "much",
+            "a little"
+          ],
+          "ex": "Câu phủ định + đếm được số nhiều → any."
+        },
+        {
+          "lv": 1,
+          "q": "Would you like ___ tea?",
+          "a": "some",
+          "opts": [
+            "any",
+            "many",
+            "a few"
+          ],
+          "ex": "Lời mời mong người nghe nói \"có\" → vẫn dùng some."
+        },
+        {
+          "lv": 1,
+          "q": "She gave me three ___ of advice.",
+          "a": "pieces",
+          "opts": [
+            "piece",
+            "advices",
+            "a piece"
+          ],
+          "ex": "Đơn vị thêm -s, danh từ chính giữ nguyên: three pieces of advice."
+        },
+        {
+          "lv": 1,
+          "q": "I bought some new ___ for my apartment.",
+          "a": "furniture",
+          "opts": [
+            "furnitures",
+            "a furniture",
+            "furniture's"
+          ],
+          "ex": "furniture không đếm được → không thêm -s, không dùng a."
+        },
+        {
+          "lv": 2,
+          "q": "I have ___ friends in Da Nang, so I'm never bored there.",
+          "a": "a few",
+          "opts": [
+            "few",
+            "a little",
+            "little"
+          ],
+          "ex": "a few + đếm được số nhiều, nghĩa tích cực (có vài người, đủ vui)."
+        },
+        {
+          "lv": 2,
+          "q": "There's ___ milk left — just enough for one coffee.",
+          "a": "a little",
+          "opts": [
+            "a few",
+            "few",
+            "many"
+          ],
+          "ex": "milk không đếm được; còn chút, đủ dùng → a little."
+        },
+        {
+          "lv": 2,
+          "q": "He has ___ patience, so don't keep him waiting.",
+          "a": "little",
+          "opts": [
+            "a little",
+            "few",
+            "a few"
+          ],
+          "ex": "little = gần như không có (tiêu cực); patience không đếm được."
+        },
+        {
+          "lv": 2,
+          "q": "I'm trying to spend ___ money on bubble tea this month.",
+          "a": "less",
+          "opts": [
+            "fewer",
+            "little",
+            "few"
+          ],
+          "ex": "less + không đếm được (money); fewer + đếm được."
+        },
+        {
+          "lv": 2,
+          "q": "There are ___ cars on the road at 6 a.m. than at 8 a.m.",
+          "a": "fewer",
+          "opts": [
+            "less",
+            "little",
+            "much"
+          ],
+          "ex": "fewer + đếm được số nhiều (cars)."
+        },
+        {
+          "lv": 2,
+          "q": "We had ___ homework that I didn't go to bed until 2 a.m.",
+          "a": "so much",
+          "opts": [
+            "so many",
+            "so few",
+            "a few"
+          ],
+          "ex": "homework không đếm được → so much … that."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is there ___ information about the trip? — B: Yes, it's all in the group chat.",
+          "a": "any",
+          "opts": [
+            "an",
+            "many",
+            "a few"
+          ],
+          "ex": "Câu hỏi + không đếm được → any information (không nói an information)."
+        },
+        {
+          "lv": 3,
+          "q": "A: How much luggage do you have? — B: Just ___.",
+          "a": "two bags",
+          "opts": [
+            "two luggages",
+            "two luggage",
+            "a luggage"
+          ],
+          "ex": "luggage không đếm được → đếm bằng bags / suitcases."
+        },
+        {
+          "lv": 3,
+          "q": "A: Are you rich now? — B: Not really. I don't have ___ money left after paying rent.",
+          "a": "much",
+          "opts": [
+            "many",
+            "few",
+            "a few"
+          ],
+          "ex": "Phủ định + không đếm được → much."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you so happy? — B: My boss gave me ___ good news today!",
+          "a": "some",
+          "opts": [
+            "a",
+            "many",
+            "a few"
+          ],
+          "ex": "news không đếm được → some good news / a piece of good news, không dùng a."
+        },
+        {
+          "lv": 3,
+          "q": "A: Want to grab a coffee? — B: I've already had three ___ today. My heart is doing cardio.",
+          "a": "coffees",
+          "opts": [
+            "coffee",
+            "cup of coffees",
+            "coffee's"
+          ],
+          "ex": "coffee khi chỉ số tách thì đếm được: three coffees (= three cups of coffee)."
+        },
+        {
+          "lv": 3,
+          "q": "A: How was your trip to Hoi An? — B: Amazing. It was ___ I'll never forget.",
+          "a": "an experience",
+          "opts": [
+            "experience",
+            "a experience",
+            "experiences"
+          ],
+          "ex": "experience = một trải nghiệm (đếm được) → an experience; experience = kinh nghiệm thì không đếm được."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "Can I have a glass of water, please?",
+          "vi": "Cho mình xin một ly nước nhé?"
+        },
+        {
+          "lv": 1,
+          "en": "I don't have much time today.",
+          "vi": "Hôm nay mình không có nhiều thời gian."
+        },
+        {
+          "lv": 1,
+          "en": "How many people are coming to the party?",
+          "vi": "Bao nhiêu người sẽ đến bữa tiệc?"
+        },
+        {
+          "lv": 1,
+          "en": "There's a little rice left in the pot.",
+          "vi": "Trong nồi còn một ít cơm."
+        },
+        {
+          "lv": 1,
+          "en": "The news is on at seven.",
+          "vi": "Thời sự chiếu lúc 7 giờ."
+        },
+        {
+          "lv": 1,
+          "en": "Could you give me some advice?",
+          "vi": "Bạn cho mình vài lời khuyên được không?"
+        },
+        {
+          "lv": 3,
+          "en": "I have a lot of plans for the weekend, but very little energy.",
+          "vi": "Mình có cả đống kế hoạch cho cuối tuần, nhưng năng lượng thì gần như bằng không."
+        },
+        {
+          "lv": 3,
+          "en": "My aunt always gives me a lot of advice about marriage, even though nobody asked.",
+          "vi": "Dì lúc nào cũng cho mình cả đống lời khuyên chuyện chồng con, dù chẳng ai hỏi."
+        },
+        {
+          "lv": 3,
+          "en": "We don't have any furniture yet, so we eat banh mi on the floor.",
+          "vi": "Nhà chưa có đồ đạc gì nên tụi mình ngồi bệt dưới sàn ăn bánh mì."
+        },
+        {
+          "lv": 3,
+          "en": "There were too many people at the café, so we took our coffee to go.",
+          "vi": "Quán cà phê đông quá nên tụi mình mua mang đi."
+        },
+        {
+          "lv": 3,
+          "en": "I spent so much money on Black Friday that my wallet needs a vacation.",
+          "vi": "Mình tiêu nhiều tiền dịp Black Friday đến mức cái ví cũng cần đi nghỉ dưỡng."
+        },
+        {
+          "lv": 3,
+          "en": "Only a few people know that my quick nap usually lasts three hours.",
+          "vi": "Chỉ vài người biết \"giấc ngủ ngắn\" của mình thường kéo dài ba tiếng."
+        }
+      ]
     }
   ]
 };
