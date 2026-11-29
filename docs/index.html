@@ -304,9 +304,9 @@ kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border
 </div>
 <div id="toast" role="status" hidden></div>
 <a id="dictpop" class="dictpop" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span></span></a>
-<script>window.BUILD="20261129-140256";</script>
-<script src="data/content.js?v=20261129-140256"></script>
-<script src="data/vocab3000.js?v=20261129-140256"></script>
+<script>window.BUILD="20261129-142638";</script>
+<script src="data/content.js?v=20261129-142638"></script>
+<script src="data/vocab3000.js?v=20261129-142638"></script>
 <script>
 (function(){
 "use strict";
@@ -334,8 +334,8 @@ const SOURCES=SESS.filter(s=>(s.vocab||[]).length).map(s=>({id:s.id,title:s.titl
 const T={
 vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
  lessonsHint:"Lịch học Thứ 2 và Thứ 5 hằng tuần, từ {0}. Bấm vào tên bài để học.",session:"Buổi {0}",notUploaded:"Chưa có bài",
- stUpcoming:"Sắp tới",stToday:"Hôm nay",stOntime:"Đúng lịch",stLate:"Học muộn",stMakeup:"Đã học bù",stMissed:"Chưa học",stNoContent:"Chưa có bài",
- actual:"Học thực tế",makeup:"Học bù",makeupOn:"Ngày học bù",makeupDone:"Đã học bù",mkPick:"Chọn ngày học bù trước",mkAfter:"Ngày học bù phải sau ngày học {0}",mkWait:"Tick khi đã học bù xong (từ ngày học bù trở đi)",stPlanned:"Hẹn học bù",monthOf:"Tháng {0}",monthSum:"{0}/{1} buổi",
+ stUpcoming:"Sắp tới",stToday:"Hôm nay",stOntime:"Đúng lịch",stLate:"Học muộn – chưa tính",stEarly:"Học sớm – chưa tính",stMakeup:"Đã học",stMissed:"Chưa học",stNoContent:"Chưa có bài",
+ actual:"Học thực tế",makeup:"Học bù",makeupOn:"Ngày học",makeupDone:"Đã học",mkPick:"Chọn ngày học trước",mkAfter:"Ngày học phải sau ngày dự kiến {0}",mkWait:"Tick khi đã học xong (từ ngày học trở đi)",stPlanned:"Hẹn học bù",monthOf:"Tháng {0}",monthSum:"{0}/{1} buổi",
  theory:"Lý thuyết",practice:"Bài tập",speaking:"Luyện nói",back:"Quay lại",
  partsDone:"Đã xong {0}/3 phần. Làm xong cả Lý thuyết, Bài tập và Luyện nói để hoàn thành buổi học.",partsDoneN:"Buổi này có {2} bài — đã xong {0}/{1} phần. Học xong cả {2} bài để hoàn thành buổi học.",lessonOf:"Bài {0}/{1} của buổi",lessonDoneMore:"Xong bài này! Buổi học còn bài khác cần làm.",fixTag:"Đã sửa",sessDone:"Đã hoàn thành buổi học lúc {0}",
  expand:"Mở hết",collapse:"Thu gọn",markDone:"Đã ôn xong lý thuyết",theoryDone:"Đã ôn lý thuyết",
@@ -351,7 +351,7 @@ vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
  allSessions:"Tất cả buổi",search:"Tìm từ, nghĩa, gia đình từ, đồng nghĩa…",all:"Tất cả",stNew:"Chưa học",stLearning:"Cần ôn",stKnown:"Đã nhớ",learnCards:"Học flashcard",dueN:"{0} từ cần ôn",noVocab:"Chưa có từ vựng. Giáo viên sẽ thêm theo từng buổi.",noMatch:"Không có từ nào khớp.",nWords:"{0} từ",
  schedThis:"Buổi theo lịch",studied:"Ngày đã học",makeups:"Học bù",missed:"Chưa học",soFar:"tính đến hôm nay",ofMonth:"cả tháng {0}",
  teacher:"Giáo viên",tLoginHint:"Nhập mật khẩu giáo viên (đặt trong Google Apps Script) để xem tiến độ người học và cập nhật học bù.",tKey:"Mật khẩu giáo viên",tLogin:"Vào chế độ Giáo viên",tBadKey:"Sai mật khẩu giáo viên.",tNoConn:"Không kết nối được Google Sheet. Kiểm tra mạng hoặc link Apps Script.",tNoSync:"Chưa kết nối Google Sheet (syncUrl trong data/content.js đang trống).",
- tIntro:"Bấm Xem để mở tiến độ của người học: mọi tab sẽ hiện dữ liệu của họ, và bạn có thể nhập ngày học bù / tick Đã học bù ở tab Bài học — người học sẽ thấy ngay lần mở trang tiếp theo.",tLearner:"Người học",tSessions:"Buổi đã học",tLessons:"Bài hoàn thành",tQuizAvg:"Bài tập TB",tUpdated:"Cập nhật",tView:"Xem",tRefresh:"Làm mới",tLogout:"Thoát chế độ GV",loadingT:"Đang tải…",tNoLearners:"Chưa có người học nào. Người học sẽ hiện ở đây sau khi mở web và nhập tên.",
+ tIntro:"Bấm Xem để mở tiến độ của người học: mọi tab sẽ hiện dữ liệu của họ, và bạn có thể nhập ngày học / tick Đã học ở tab Bài học — người học sẽ thấy ngay lần mở trang tiếp theo.",tLearner:"Người học",tSessions:"Buổi đã học",tLessons:"Bài hoàn thành",tQuizAvg:"Bài tập TB",tUpdated:"Cập nhật",tView:"Xem",tRefresh:"Làm mới",tLogout:"Thoát chế độ GV",loadingT:"Đang tải…",tNoLearners:"Chưa có người học nào. Người học sẽ hiện ở đây sau khi mở web và nhập tên.",
  tLinkTitle:"Tạo link cho người học",tLinkHint:"Mỗi người học dùng link riêng có sẵn tên — bấm vào là vào đúng tiến độ của mình trên mọi thiết bị, không phải gõ tên.",tLinkPh:"Tên người học, ví dụ: Lan",tLinkMake:"Tạo & sao chép link",tCopyLink:"Sao chép link",
  swTitle:"Người học trên thiết bị này",swCurrent:"Đang học với tên",swNone:"Thiết bị này chưa gắn với người học nào.",swHint:"Dùng khi đổi sang người khác hoặc khi giáo viên thử trên máy mình. Tiến độ trên Google Sheet không bị mất.",swDo:"Đổi người học",swQ:"Thiết bị này sẽ quên tên và tiến độ đang lưu, rồi hỏi tên mới. Dữ liệu trên Google Sheet vẫn giữ nguyên.",swDone:"Đã đổi — hãy nhập tên người học",
  tDel:"Xoá",tDelQ:"Xoá người học này?",cancelBtn:"Huỷ",tDeleted:"Đã xoá người học",tDelFail:"Chưa xoá được — hãy cập nhật script mới trong Apps Script (Triển khai → Phiên bản mới)",tDelHint:"Xoá tiến độ và dữ liệu học bù của người học này khỏi Google Sheet, không khôi phục được. Nếu người học mở lại web trên trình duyệt cũ, tiến độ lưu trên máy họ sẽ được gửi lên lại.",
@@ -361,7 +361,7 @@ vi:{lessons:"Bài học",vocab:"Từ vựng",progress:"Tiến độ",
  wd:["CN","T2","T3","T4","T5","T6","T7"],wdl:["Chủ nhật","Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7"],whoTitle:"Chào bạn! Bạn tên gì?",whoGo:"Bắt đầu học",skip:"Bỏ qua",prevM:"Tháng trước",nextM:"Tháng sau"},
 en:{lessons:"Lessons",vocab:"Vocabulary",progress:"Progress",
  lessonsHint:"Every Monday and Thursday from {0}. Tap a lesson title to study.",session:"Session {0}",notUploaded:"Not uploaded yet",
- stUpcoming:"Upcoming",stToday:"Today",stOntime:"On time",stLate:"Late",stMakeup:"Made up",stMissed:"Not done",stNoContent:"No lesson",
+ stUpcoming:"Upcoming",stToday:"Today",stOntime:"On time",stLate:"Late – not counted",stEarly:"Early – not counted",stMakeup:"Made up",stMissed:"Not done",stNoContent:"No lesson",
  actual:"Studied",makeup:"Make-up",makeupOn:"Make-up date",makeupDone:"Made up",mkPick:"Pick a make-up date first",mkAfter:"The make-up date must be after {0}",mkWait:"Tick once the make-up is done (on or after the date)",stPlanned:"Make-up planned",monthOf:"Month {0}",monthSum:"{0}/{1} sessions",
  theory:"Theory",practice:"Exercises",speaking:"Speaking",back:"Back",
  partsDone:"{0}/3 parts done. Finish Theory, Exercises and Speaking to complete the session.",partsDoneN:"This session has {2} lessons — {0}/{1} parts done. Finish all {2} lessons to complete it.",lessonOf:"Lesson {0}/{1} of this session",lessonDoneMore:"Lesson done! This session has another lesson.",fixTag:"Fixed",sessDone:"Session completed at {0}",
@@ -468,7 +468,8 @@ function backToOwn(){
 }
 function learnerSummary(l){
   const pr=l.progress||{},mk=(l.admin&&l.admin.makeup)||{};
-  const dates=new Set(Object.keys(pr.done||{}));Object.keys(mk).forEach(k=>{if(mk[k]&&mk[k].on)dates.add(k)});
+  // same rule as slotInfo: finished on the scheduled day, or made up
+  const dates=new Set(Object.keys(pr.done||{}).filter(k=>dayStr(new Date(pr.done[k]))===k));Object.keys(mk).forEach(k=>{if(mk[k]&&mk[k].on)dates.add(k)});
   const ids=new Set(SOURCES.flatMap(s=>s.words.map(v=>v.id)));
   const vs=Object.entries(pr.vs||{}).filter(([id])=>ids.has(id)).map(([,v])=>v);
   const lessons=SESS.filter(s=>(pr.theory||{})[s.id]&&(pr.quiz||{})[s.id]&&(pr.speak||{})[s.id]).length;
@@ -509,19 +510,21 @@ const slotParts=x=>x.ls.flatMap(l=>partsOf(l.id));
 function slotInfo(x){
   const td=today();const done=P.done[x.key];const mk=P.makeup[x.key];const mkOn=!!(mk&&mk.on);
   let st;
-  if(done){const ad=dayStr(new Date(done));st=mkOn?"makeup":ad===x.date?"ontime":"late"}
+  // counted only when finished ON the scheduled day, or when the teacher ticked "Đã học bù" (teacher's rule, 29/11/2026)
+  const ad=done?dayStr(new Date(done)):null;
+  if(done)st=mkOn?"makeup":ad===x.date?"ontime":ad<x.date?"early":"late";
   else if(mkOn)st="makeup";
   else if(mk&&mk.date)st="planned";
   else if(!x.s)st=x.date>td?"upcoming":"nocontent";
   else if(x.date>td)st="upcoming";
   else if(x.date===td)st="today";
   else st="missed";
-  const counted=!!done||mkOn;
+  const counted=mkOn||(!!done&&ad===x.date);
   const actual=mkOn&&mk.date?mk.date:done?dayStr(new Date(done)):null;
   return{st,counted,done,mk,mkOn,actual};
 }
-const ST_CHIP={planned:"warn",upcoming:"",today:"acc",ontime:"good",late:"warn",makeup:"info",missed:"bad",nocontent:""};
-const ST_LABEL={planned:"stPlanned",upcoming:"stUpcoming",today:"stToday",ontime:"stOntime",late:"stLate",makeup:"stMakeup",missed:"stMissed",nocontent:"stNoContent"};
+const ST_CHIP={planned:"warn",upcoming:"",today:"acc",ontime:"good",late:"warn",early:"warn",makeup:"info",missed:"bad",nocontent:""};
+const ST_LABEL={planned:"stPlanned",upcoming:"stUpcoming",today:"stToday",ontime:"stOntime",late:"stLate",early:"stEarly",makeup:"stMakeup",missed:"stMissed",nocontent:"stNoContent"};
 function maybeComplete(sid){
   const x=slotOf(sid);if(!x||P.done[x.key])return;
   if(slotParts(x).every(Boolean)){P.done[x.key]=new Date().toISOString();save();sync("complete",{session:x.title,date:x.date,actual:today()});setTimeout(()=>toast(t("completedT")),300)}

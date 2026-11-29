@@ -31,7 +31,8 @@ docs/version.json        số phiên bản hiện tại
 - **Tên file `NPxx` = Buổi xx** (NP01 → Buổi 1 = 02/11, NP02 → 05/11, NP03 → 09/11, NP04 → 12/11, NP05 → 16/11, NP07 → Buổi 7 = 23/11). Buổi 6 (19/11) hiện chưa có bài (file "NP06 - Mạo từ.mm" thực ra là NP07, giáo viên đã đổi tên 23/11). Nếu tên file và buổi không khớp → hỏi giáo viên.
 - File phụ cùng số (ví dụ `NP03.02`) = **bài thứ 2 trong cùng buổi**: thêm một mục `sessions` riêng có cùng `date` (id kiểu `np03-02`). Buổi chỉ "Hoàn thành" khi xong mọi phần của mọi bài trong buổi.
 - Một buổi **hoàn thành** khi xong cả 3 phần: Lý thuyết + Bài tập + Luyện nói. Ngày học thực tế = lúc xong phần cuối.
-- **Học bù**: chỉ giáo viên nhập (chế độ xem người học → tab Bài học): chọn ngày bù (phải **sau** ngày học) → tick "Đã học bù". Buổi đã bù được tính vào số ngày học.
+- **Tính "Ngày đã học"** (giáo viên chốt 29/11/2026): chỉ tính khi **ngày học thực tế = ngày dự kiến**, hoặc giáo viên đã **tick "Đã học"** (ô học bù) (không cần trùng ngày bù). Xong **sau** ngày dự kiến mà chưa tick → "Học muộn – chưa tính"; xong **trước** → "Học sớm – chưa tính". Áp dụng cả bảng Tiến độ lẫn cột "Buổi đã học" ở trang giáo viên (`slotInfo`, `learnerSummary`).
+- **Học bù** (trên web ô nhập ghi **"Ngày học"**, ô tick ghi **"Đã học"**, trạng thái "Đã học" — giáo viên đổi chữ 29/11/2026): chỉ giáo viên nhập (chế độ xem người học → tab Bài học): chọn ngày bù (phải **sau** ngày học) → tick "Đã học bù". Buổi đã bù được tính vào số ngày học.
 - **Học phí**: đã bỏ khỏi web theo yêu cầu (17/11/2026) — không hiển thị học phí.
 
 ## Soạn một bài mới từ file `.mm` (FreeMind/XMind)
@@ -99,6 +100,7 @@ python3 tools/mock_sheet.py --seed        # kho giả lập, mật khẩu GV: te
 python3 -m http.server 8765 --directory docs
 ```
 - Tạm đổi `syncUrl` trong `docs/data/content.js` thành `"http://127.0.0.1:8766/"`; xong **khôi phục link thật** (sao lưu trước khi sửa).
+- ⚠️ **Sau khi đổi `syncUrl`, chạy `python3 tools/bump_version.py`** để đổi `?v=` (trình duyệt hay giữ `content.js?v=…` cũ — đã từng khiến trang thử ghi người học "Lan" lên Sheet thật, 29/11/2026). **Mở trang KHÔNG có `?hv=` trước, kiểm tra `CONTENT.syncUrl` là máy giả lập** rồi mới đặt tên người học thử.
 - Mở `http://localhost:8765/` (người học) và `http://localhost:8765/#giaovien` (giáo viên). Trình duyệt hay giữ bản cũ của `content.js`: `fetch(url,{cache:'reload'})` rồi tải lại.
 - Kiểm tra cả màn hình hẹp (điện thoại ~375px), không lỗi console. Xoá localStorage thử nghiệm sau khi test.
 
