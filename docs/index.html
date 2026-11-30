@@ -304,9 +304,9 @@ kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border
 </div>
 <div id="toast" role="status" hidden></div>
 <a id="dictpop" class="dictpop" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span></span></a>
-<script>window.BUILD="20261129-145419";</script>
-<script src="data/content.js?v=20261129-145419"></script>
-<script src="data/vocab3000.js?v=20261129-145419"></script>
+<script>window.BUILD="20261130-095934";</script>
+<script src="data/content.js?v=20261130-095934"></script>
+<script src="data/vocab3000.js?v=20261130-095934"></script>
 <script>
 (function(){
 "use strict";
@@ -559,9 +559,15 @@ function filteredVocab(){const q=S.vq.trim().toLowerCase();return allVocab(S.vfi
 
 /* ---------- speech ---------- */
 let voice=null;
-function pickVoice(){try{const vs=speechSynthesis.getVoices();voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Samantha|Google|Natural|Aria|Jenny/i.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch(e){}}
+/* Giọng đọc: ưu tiên giọng có sẵn trong máy (localService) — giọng tải qua mạng (Google…, …Online/Natural) phải chờ vài trăm ms mới phát */
+function pickVoice(){try{const vs=speechSynthesis.getVoices();if(!vs.length)return;const us=v=>/en[-_]US/i.test(v.lang),en=v=>/^en/i.test(v.lang),loc=v=>v.localService!==false,good=v=>/Samantha|Alex|Ava|Allison|Susan|Zira|David|Mark|Aria|Jenny|Google|Natural/i.test(v.name);
+voice=vs.find(v=>us(v)&&loc(v)&&good(v))||vs.find(v=>us(v)&&loc(v))||vs.find(v=>en(v)&&loc(v))||vs.find(v=>us(v)&&good(v))||vs.find(us)||vs.find(en)||null}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
-function speak(text,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";if(voice)u.voice=voice;u.rate=rate||0.95;speechSynthesis.speak(u)}catch(e){}}
+/* "Làm nóng" bộ đọc ở lần chạm đầu tiên để lần bấm nghe đầu không bị trễ */
+let ttsWarm=false;function warmTTS(){if(ttsWarm)return;ttsWarm=true;try{if(!voice)pickVoice();const u=new SpeechSynthesisUtterance(" ");u.volume=0;if(voice)u.voice=voice;speechSynthesis.speak(u)}catch(e){}}
+["pointerdown","keydown","touchstart"].forEach(ev=>addEventListener(ev,warmTTS,{once:true,passive:true,capture:true}));
+function speak(text,rate){try{if(!voice)pickVoice();const busy=speechSynthesis.speaking||speechSynthesis.pending;if(busy)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice?voice.lang:"en-US";if(voice)u.voice=voice;u.rate=rate||0.95;
+if(busy)setTimeout(()=>speechSynthesis.speak(u),30);else speechSynthesis.speak(u);if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}}
 const CONTR={"i'm":"i am","you're":"you are","we're":"we are","they're":"they are","he's":"he is","she's":"she is","it's":"it is","that's":"that is","there's":"there is","what's":"what is","i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will","we'll":"we will","i'd":"i would","don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot","won't":"will not","isn't":"is not","aren't":"are not","wasn't":"was not","haven't":"have not","hasn't":"has not","couldn't":"could not","shouldn't":"should not","let's":"let us"};
 /* numbers and times are compared as spoken words: "8:00" = "eight" = "eight o'clock", "120,000" = "one hundred and twenty thousand" */
 const ONES=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"],TENS=["","","twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
