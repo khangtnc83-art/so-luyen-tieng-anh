@@ -5828,6 +5828,965 @@ window.CONTENT = {
           "vi": "Cả hai căn hộ này đều đẹp, mà mình chẳng thuê nổi căn nào."
         }
       ]
+    },
+    {
+      "id": "np12",
+      "date": "2026-12-10",
+      "title": "NP12 - So / such / too / enough",
+      "level": "B1",
+      "grammar": {
+        "t": "NP12 - So / such / too / enough",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Cả bốn từ đều nói về MỨC ĐỘ",
+                  "so = rất, đến mức (nhấn mạnh, đi với tính từ / trạng từ)",
+                  "such = rất, nhưng đi với DANH TỪ",
+                  "too = quá mức cần thiết (mang nghĩa tiêu cực)",
+                  "enough = đủ",
+                  {
+                    "t": "Hai cấu trúc kết quả hay gặp:",
+                    "c": [
+                      "so / such ... that = đến mức mà",
+                      "too / enough ... to = quá / đủ để làm gì"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "so = rất, “quá trời”, nói theo cảm xúc",
+                  "such = giống so nhưng câu có danh từ",
+                  "too = quá, vượt mức nên gây vấn đề",
+                  "enough = vừa đủ, không thiếu",
+                  "Mẹo nhớ: too = quá nên KHÔNG ổn. enough = đủ nên ổn"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  {
+                    "t": "Cả bốn đều dịch ra “rất / quá / đủ” nên dễ lẫn:",
+                    "c": [
+                      "so với such",
+                      "too với very"
+                    ]
+                  },
+                  {
+                    "t": "Mỗi từ đứng ở một chỗ khác nhau trong câu:",
+                    "c": [
+                      "so + tính từ: so long",
+                      "such + a / an + tính từ + danh từ: such a long flight",
+                      "too + tính từ: too long",
+                      "tính từ + enough: long enough"
+                    ]
+                  },
+                  "Lỗi hay gặp nhất là dịch thẳng “quá” thành too, trong khi “đẹp quá!” thực ra là so"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại bài tính từ, trạng từ (NP10): so / too đi với tính từ và trạng từ, enough đứng SAU chúng",
+                  "Nhớ lại bài mạo từ: such a / such an đứng trước tính từ",
+                  {
+                    "t": "Nhớ lại bài danh từ đếm được:",
+                    "c": [
+                      "such + danh từ số nhiều: such nice people",
+                      "such + danh từ không đếm được: such good weather"
+                    ]
+                  },
+                  "Nhớ lại bài NP11: either ở cuối câu phủ định = cũng không. Còn too ở cuối câu khẳng định = cũng"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "SO (rất, đến mức)",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "so + tính từ: so tired",
+                  "so + trạng từ: so quickly",
+                  {
+                    "t": "so + lượng từ + danh từ:",
+                    "c": [
+                      "so many + danh từ đếm được số nhiều: so many students",
+                      "so much + danh từ không đếm được: so much traffic"
+                    ]
+                  },
+                  "so + tính từ / trạng từ + that + mệnh đề (kết quả): The simulator was so hard that I felt exhausted."
+                ]
+              },
+              {
+                "t": "3.2. Khi nào dùng?",
+                "c": [
+                  "so = rất, nhấn mạnh cảm xúc (thân mật)",
+                  "so ... that = đến mức mà (nguyên nhân → kết quả)",
+                  "so KHÔNG đi trực tiếp với danh từ, trừ khi có many / much / few / little",
+                  "that có thể bỏ khi nói: so tired (that) I fell asleep"
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  "I’m so tired after the flight. (Mình mệt quá sau chuyến bay.)",
+                  "The instructor talks so fast that I can’t follow. (Thầy nói nhanh đến mức mình không theo kịp.)",
+                  "There are so many mosquitoes in the dorm. (Ký túc xá muỗi nhiều quá.)",
+                  "I miss home so much. (Mình nhớ nhà quá.)"
+                ]
+              },
+              {
+                "t": "3.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “rất / quá / đến mức” + tính từ → so",
+                  "Sau chỗ trống là tính từ hoặc trạng từ, không có danh từ → so",
+                  "Có that + mệnh đề kết quả → so ... that"
+                ]
+              },
+              {
+                "t": "3.5. Dùng trong Speaking",
+                "c": [
+                  "It’s so humid today.",
+                  "I was so nervous that I forgot the checklist.",
+                  "There’s so much to learn."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "so that = để mà (mục đích), KHÁC so ... that:",
+                    "c": [
+                      "I study hard so that I can pass the exam."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "many / much / few / little là lượng từ nên so đứng trước được: so many students"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "SUCH (rất, đi với danh từ)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "such + a / an + tính từ + danh từ số ít: such a long flight",
+                  "such + tính từ + danh từ số nhiều: such nice people",
+                  "such + tính từ + danh từ không đếm được: such good weather",
+                  "such + a / an + danh từ (không tính từ): such a pity",
+                  "such + cụm danh từ + that + mệnh đề (kết quả): It was such a hard exam that nobody passed."
+                ]
+              },
+              {
+                "t": "4.2. Khi nào dùng?",
+                "c": [
+                  "such = rất, nhưng đi với cả CỤM DANH TỪ",
+                  "such ... that = đến mức mà (nguyên nhân → kết quả)",
+                  "Nhớ lại bài mạo từ: a / an đứng SAU such, và TRƯỚC tính từ"
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  "It’s such a long flight. (Chuyến bay dài ghê.)",
+                  "They’re such kind people. (Họ tốt bụng ghê.)",
+                  "It was such a hot day that we stopped the lesson. (Hôm đó nóng đến mức tụi mình dừng buổi học.)",
+                  "We have such good weather here. (Ở đây thời tiết đẹp ghê.)"
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Sau chỗ trống có DANH TỪ (có thể kèm tính từ) → such",
+                  "Có a / an ngay sau từ cần điền → such a / such an",
+                  "Có that + mệnh đề kết quả → such ... that"
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "It’s such a long way from Saigon.",
+                  "He’s such a good instructor.",
+                  "We had such a busy week that I forgot to call home."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "such as = chẳng hạn như (KHÁC such):",
+                    "c": [
+                      "I like tropical fruits such as mangoes."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  {
+                    "t": "such a + danh từ không cần tính từ khi danh từ đã mang sắc thái mạnh:",
+                    "c": [
+                      "such a pity",
+                      "such a shame"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "TOO (quá mức)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "too + tính từ: too hot",
+                  "too + trạng từ: too fast",
+                  {
+                    "t": "too + tính từ + to + V: quá ... để làm gì",
+                    "c": [
+                      "too hot to drink",
+                      {
+                        "t": "Không lặp lại tân ngữ ở cuối: The coffee is too hot to drink it (SAI) → too hot to drink",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "too + tính từ + for + người + to + V: quá ... đối với ai để làm gì",
+                    "c": [
+                      "too fast for me to follow"
+                    ]
+                  },
+                  {
+                    "t": "Trước danh từ phải có many / much: too many + đếm được (too many cars), too much + không đếm được (too much sugar)",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Khi nào dùng?",
+                "c": [
+                  "too = quá mức cần thiết, nên gây vấn đề",
+                  "too ... to = quá ... nên KHÔNG làm được",
+                  "too đã mang nghĩa phủ định ngầm nên KHÔNG thêm not",
+                  {
+                    "t": "not đặt trước too thì được, nhưng nghĩa khác: It’s not too hot to fly = không quá nóng, vẫn bay được",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  "The coffee is too hot to drink. (Cà phê nóng quá, uống không được.)",
+                  "It’s too humid to fly today. (Hôm nay ẩm quá, không bay được.)",
+                  "The lesson was too fast for me to follow. (Buổi học nhanh quá, mình không theo kịp.)",
+                  "I was too tired to cook. (Mình mệt quá nên không nấu nổi.)"
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “quá ... nên không ...” / “quá ... để ...” → too ... to",
+                  "Có to + động từ sau tính từ, và ý là không làm được → too ... to",
+                  "Nghĩa tiêu cực, vượt mức → too"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "It’s too hot to study in the afternoon.",
+                  "I’m too tired to talk right now.",
+                  "That’s too good to be true."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "too ở cuối câu khẳng định = cũng (nhớ lại NP11: câu phủ định dùng either):",
+                    "c": [
+                      "I miss home too.",
+                      "I don’t like the heat either."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Bỏ for + người khi nói chung chung: It’s too late to change."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "ENOUGH (đủ)",
+            "c": [
+              {
+                "t": "6.1. Công thức",
+                "c": [
+                  "tính từ + enough: tall enough",
+                  "trạng từ + enough: carefully enough",
+                  "enough + danh từ: enough time",
+                  {
+                    "t": "tính từ + enough + to + V: đủ ... để làm gì",
+                    "c": [
+                      "old enough to fly"
+                    ]
+                  },
+                  {
+                    "t": "tính từ + enough + for + người + to + V: đủ ... đối với ai để làm gì",
+                    "c": [
+                      "easy enough for me to understand"
+                    ]
+                  },
+                  "not + tính từ + enough + to + V: không đủ ... để làm gì"
+                ]
+              },
+              {
+                "t": "6.2. Khi nào dùng?",
+                "c": [
+                  "enough = đủ, không thiếu",
+                  {
+                    "t": "Vị trí của enough khác hẳn so, such, too:",
+                    "c": [
+                      "Đứng SAU tính từ / trạng từ",
+                      "Đứng TRƯỚC danh từ"
+                    ]
+                  },
+                  "enough ... to = đủ ... để làm gì"
+                ]
+              },
+              {
+                "t": "6.3. Ví dụ",
+                "c": [
+                  "He’s old enough to fly alone. (Anh ấy đủ tuổi để bay một mình.)",
+                  "The runway is long enough for a safe landing. (Đường băng đủ dài để hạ cánh an toàn.)",
+                  "Do we have enough time to finish? (Tụi mình có đủ thời gian để xong không?)",
+                  "I’m not experienced enough to teach yet. (Mình chưa đủ kinh nghiệm để dạy.)"
+                ]
+              },
+              {
+                "t": "6.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “đủ” / “chưa đủ” → enough",
+                  "Đứng sau tính từ → adj + enough. Đứng trước danh từ → enough + N",
+                  "Có to + động từ theo sau → enough ... to"
+                ]
+              },
+              {
+                "t": "6.5. Dùng trong Speaking",
+                "c": [
+                  "My English is good enough to talk with the instructors.",
+                  "Do we have enough time to eat before the briefing?",
+                  "I’m not brave enough to try the spicy sambal."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "enough có thể đứng một mình như đại từ:",
+                    "c": [
+                      "That’s enough.",
+                      "I’ve had enough."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "enough đôi khi đứng sau danh từ (time enough), nhưng ít gặp. Nói thì cứ dùng enough + danh từ"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "PHÂN BIỆT CÁC CẶP DỄ NHẦM",
+            "c": [
+              {
+                "t": "7.1. so / such",
+                "c": [
+                  {
+                    "t": "so + tính từ / trạng từ (không có danh từ):",
+                    "c": [
+                      "so long",
+                      "so fast"
+                    ]
+                  },
+                  {
+                    "t": "such + (a / an) + tính từ + DANH TỪ:",
+                    "c": [
+                      "such a long flight",
+                      "such nice people"
+                    ]
+                  },
+                  "Mẹo: có danh từ → such. Không có danh từ → so"
+                ]
+              },
+              {
+                "t": "7.2. too / very",
+                "c": [
+                  {
+                    "t": "very = rất, mức cao nhưng VẪN ổn:",
+                    "c": [
+                      "It’s very hot, but I can study."
+                    ]
+                  },
+                  {
+                    "t": "too = quá, vượt mức nên KHÔNG ổn:",
+                    "c": [
+                      "It’s too hot to study."
+                    ]
+                  },
+                  "Nhớ “quá nên không” là too. Chỉ “rất” thì dùng very"
+                ]
+              },
+              {
+                "t": "7.3. too / enough",
+                "c": [
+                  {
+                    "t": "too + tính từ = quá, nên không làm được:",
+                    "c": [
+                      "He is too young to drive."
+                    ]
+                  },
+                  {
+                    "t": "not + tính từ (trái nghĩa) + enough = không đủ, nên cũng không làm được:",
+                    "c": [
+                      "He isn’t old enough to drive."
+                    ]
+                  },
+                  "Hai câu trên cùng một ý, chỉ khác cách nói"
+                ]
+              },
+              {
+                "t": "7.4. so ... that / too ... to / enough ... to",
+                "c": [
+                  {
+                    "t": "so ... that = đến mức mà (mệnh đề có chủ ngữ riêng):",
+                    "c": [
+                      "It was so hot that we couldn’t fly."
+                    ]
+                  },
+                  {
+                    "t": "too ... to = quá ... để (cùng chủ ngữ, không thêm not):",
+                    "c": [
+                      "It was too hot to fly.",
+                      {
+                        "t": "Khác chủ ngữ thì thêm for + người: It was too hot for us to fly.",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "enough ... to = đủ ... để:",
+                    "c": [
+                      "It was cool enough to fly."
+                    ]
+                  },
+                  "Mẹo: that + mệnh đề → so / such. to + động từ → too / enough"
+                ]
+              },
+              {
+                "t": "7.5. Dùng trong Speaking",
+                "c": [
+                  "It’s too humid to run outside, so I’m going to the gym.",
+                  "I’m not good enough at landing yet, but I’m improving.",
+                  "It was such a long day that I fell asleep right away."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "8.1. Nhầm so với such",
+                "c": [
+                  "It’s so a long flight (SAI) → It’s such a long flight",
+                  "It’s so nice weather (SAI) → It’s such nice weather",
+                  "The flight is such long (SAI) → The flight is so long"
+                ]
+              },
+              {
+                "t": "8.2. Thiếu a / an sau such",
+                "c": [
+                  "such long flight (SAI) → such a long flight"
+                ]
+              },
+              {
+                "t": "8.3. Nhầm very với too",
+                "c": [
+                  "It’s very hot to fly (SAI) → It’s too hot to fly"
+                ]
+              },
+              {
+                "t": "8.4. Đặt enough sai chỗ",
+                "c": [
+                  "enough tall (SAI) → tall enough",
+                  "time enough to finish (ít gặp) → enough time to finish"
+                ]
+              },
+              {
+                "t": "8.5. Nhầm that với to",
+                "c": [
+                  "It was too hot that we couldn’t fly (SAI) → It was too hot to fly / It was so hot that we couldn’t fly",
+                  "It was so hot to fly (SAI) → It was so hot that we couldn’t fly / It was too hot to fly"
+                ]
+              },
+              {
+                "t": "8.6. Thêm not vào too ... to",
+                "c": [
+                  "too ... to đã mang nghĩa không làm được: I was too tired to cook (KHÔNG thêm not)"
+                ]
+              },
+              {
+                "t": "8.7. Không dịch thẳng từ tiếng Việt",
+                "c": [
+                  "“Đẹp quá!” → It’s so beautiful! (KHÔNG phải too beautiful)",
+                  "“Quá đắt (nên không mua)” → It’s too expensive",
+                  "“Chưa đủ” → not enough",
+                  "“Quá” chỉ là too khi nghĩa là vượt mức, gây vấn đề"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "Khen thì dùng so, không dùng too: Your baby is so cute! (đừng dịch chữ “quá” thành too)",
+              "Đừng nói so much trước tính từ: I’m so much tired (SAI) → I’m so tired",
+              "enough đọc là /ɪˈnʌf/, chữ “gh” đọc thành /f/",
+              "such a nói nối liền: such a → /ˈsʌtʃə/",
+              "Từ chối nhẹ nhàng: I’m not hungry enough for dessert. / That’s enough for me, thanks."
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "I'm ___ tired today. Please don't ask me to think.",
+          "a": "so",
+          "opts": [
+            "such",
+            "enough",
+            "such a"
+          ],
+          "ex": "so + tính từ (không có danh từ)."
+        },
+        {
+          "lv": 1,
+          "q": "It was ___ long day.",
+          "a": "such a",
+          "opts": [
+            "so",
+            "such",
+            "too"
+          ],
+          "ex": "such + a / an + tính từ + danh từ số ít."
+        },
+        {
+          "lv": 1,
+          "q": "My neighbours are ___ kind people. They even like my singing.",
+          "a": "such",
+          "opts": [
+            "so",
+            "such a",
+            "too"
+          ],
+          "ex": "such + tính từ + danh từ số nhiều (không có a)."
+        },
+        {
+          "lv": 1,
+          "q": "This coffee is ___ hot to drink.",
+          "a": "too",
+          "opts": [
+            "so",
+            "such",
+            "enough"
+          ],
+          "ex": "too + tính từ + to V = quá ... nên không làm được."
+        },
+        {
+          "lv": 1,
+          "q": "I'm not tall ___ to reach the top shelf.",
+          "a": "enough",
+          "opts": [
+            "too",
+            "so",
+            "such"
+          ],
+          "ex": "tính từ + enough + to V."
+        },
+        {
+          "lv": 1,
+          "q": "We don't have ___ time for breakfast.",
+          "a": "enough",
+          "opts": [
+            "so",
+            "too",
+            "such"
+          ],
+          "ex": "enough + danh từ."
+        },
+        {
+          "lv": 1,
+          "q": "There are ___ people in this lift.",
+          "a": "so many",
+          "opts": [
+            "so much",
+            "such a",
+            "such many"
+          ],
+          "ex": "people đếm được, số nhiều → so many."
+        },
+        {
+          "lv": 1,
+          "q": "I have ___ work this week that I've forgotten what my sofa feels like.",
+          "a": "so much",
+          "opts": [
+            "so many",
+            "such a",
+            "so"
+          ],
+          "ex": "work không đếm được → so much."
+        },
+        {
+          "lv": 1,
+          "q": "We had ___ good weather in Nha Trang.",
+          "a": "such",
+          "opts": [
+            "so",
+            "such a",
+            "too"
+          ],
+          "ex": "weather không đếm được → such + tính từ + danh từ, không có a."
+        },
+        {
+          "lv": 1,
+          "q": "He speaks ___ fast that I only understand “hello”.",
+          "a": "so",
+          "opts": [
+            "such",
+            "too",
+            "enough"
+          ],
+          "ex": "so + trạng từ + that + kết quả."
+        },
+        {
+          "lv": 1,
+          "q": "It's ___ a pity you can't come.",
+          "a": "such",
+          "opts": [
+            "so",
+            "too",
+            "very"
+          ],
+          "ex": "such a pity = tiếc ghê."
+        },
+        {
+          "lv": 1,
+          "q": "Wow, this dress is ___ beautiful! I love it.",
+          "a": "so",
+          "opts": [
+            "such",
+            "enough",
+            "such a"
+          ],
+          "ex": "Khen → so + tính từ, không dùng too."
+        },
+        {
+          "lv": 1,
+          "q": "The box is ___ heavy for me to carry, so it lives in the hallway now.",
+          "a": "too",
+          "opts": [],
+          "ex": "too + tính từ + for + người + to V."
+        },
+        {
+          "lv": 1,
+          "q": "My English is good ___ to order food, but not to argue.",
+          "a": "enough",
+          "opts": [],
+          "ex": "tính từ + enough + to V."
+        },
+        {
+          "lv": 2,
+          "q": "The bag was ___ expensive that I just took a photo of it.",
+          "a": "so",
+          "opts": [
+            "too",
+            "such",
+            "very"
+          ],
+          "ex": "Có that + kết quả → so ... that."
+        },
+        {
+          "lv": 2,
+          "q": "It was ___ boring film that I paid more attention to the popcorn.",
+          "a": "such a",
+          "opts": [
+            "so",
+            "such",
+            "too"
+          ],
+          "ex": "Có danh từ đếm được số ít (film) → such a ... that."
+        },
+        {
+          "lv": 2,
+          "q": "The teacher speaks too fast ___.",
+          "a": "for me to follow",
+          "opts": [
+            "that I can't follow",
+            "for me follow",
+            "to me follow"
+          ],
+          "ex": "too + trạng từ + for + người + to V."
+        },
+        {
+          "lv": 2,
+          "q": "He's only sixteen, so he isn't ___ to sign the contract.",
+          "a": "old enough",
+          "opts": [
+            "enough old",
+            "too old",
+            "so old"
+          ],
+          "ex": "enough đứng sau tính từ."
+        },
+        {
+          "lv": 2,
+          "q": "There's ___ sugar in this milk tea. My teeth are filing a complaint.",
+          "a": "too much",
+          "opts": [
+            "too many",
+            "too",
+            "much too"
+          ],
+          "ex": "sugar không đếm được → too much."
+        },
+        {
+          "lv": 2,
+          "q": "I have ___ problems of my own to worry about his haircut.",
+          "a": "too many",
+          "opts": [
+            "too much",
+            "too",
+            "so much"
+          ],
+          "ex": "problems đếm được → too many."
+        },
+        {
+          "lv": 2,
+          "q": "I'm saving money ___ I can travel to Da Lat.",
+          "a": "so that",
+          "opts": [
+            "such that",
+            "too",
+            "enough"
+          ],
+          "ex": "so that = để mà (mục đích), khác so ... that."
+        },
+        {
+          "lv": 2,
+          "q": "I've worked here ___ to know that a “quick meeting” is never quick.",
+          "a": "long enough",
+          "opts": [
+            "enough long",
+            "so long",
+            "such long"
+          ],
+          "ex": "long enough + to V = đủ lâu để ..."
+        },
+        {
+          "lv": 2,
+          "q": "It was cool enough ___ (walk) home, so we did.",
+          "a": "to walk",
+          "opts": [],
+          "ex": "enough + to V."
+        },
+        {
+          "lv": 3,
+          "q": "A: Do you want to go running? — B: It's ___ hot to go outside, and I'm ___ lazy to find my shoes.",
+          "a": "too / too",
+          "opts": [
+            "so / such",
+            "such / so",
+            "enough / too"
+          ],
+          "ex": "Hai vế đều là too + tính từ + to V."
+        },
+        {
+          "lv": 3,
+          "q": "“He is too young to drive.” = ___",
+          "a": "He isn't old enough to drive.",
+          "opts": [
+            "He is old enough to drive.",
+            "He isn't young enough to drive.",
+            "He is so young that he can drive."
+          ],
+          "ex": "too + tính từ = not + tính từ trái nghĩa + enough."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why didn't you reply? — B: Sorry, I had ___ busy day ___ I forgot I owned a phone.",
+          "a": "such a / that",
+          "opts": [
+            "so / that",
+            "such / that",
+            "such a / to"
+          ],
+          "ex": "such a + tính từ + danh từ + that + kết quả."
+        },
+        {
+          "lv": 3,
+          "q": "A: I miss home. — B: I do, ___. Mostly the food.",
+          "a": "too",
+          "opts": [
+            "either",
+            "so",
+            "enough"
+          ],
+          "ex": "“Cũng” trong câu khẳng định → too."
+        },
+        {
+          "lv": 3,
+          "q": "A: I don't like the heat. — B: I don't, ___. Why do we live here?",
+          "a": "either",
+          "opts": [
+            "too",
+            "so",
+            "enough"
+          ],
+          "ex": "“Cũng không” trong câu phủ định → either."
+        },
+        {
+          "lv": 3,
+          "q": "A: Did you buy the apartment? — B: Buy it? I'm not ___ to even look at it.",
+          "a": "rich enough",
+          "opts": [
+            "enough rich",
+            "so rich",
+            "such rich"
+          ],
+          "ex": "not + tính từ + enough + to V."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "It was so hot that we stayed inside.",
+          "opts": [
+            "It was too hot that we stayed inside.",
+            "It was such hot that we stayed inside.",
+            "It was enough hot that we stayed inside."
+          ],
+          "ex": "that + mệnh đề đi với so / such, không đi với too / enough."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you still single? — B: I'm ___ to go on dates. Also, I really like my sofa.",
+          "a": "too busy",
+          "opts": [
+            "so busy",
+            "busy too",
+            "such busy"
+          ],
+          "ex": "Có to V, ý là không làm được → too ... to."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is the soup OK? — B: It's ___ salty, but I can still eat it.",
+          "a": "very",
+          "opts": [
+            "such",
+            "enough",
+            "too much"
+          ],
+          "ex": "very = rất nhưng vẫn ổn; too much không đi với tính từ."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "It's so hot today.",
+          "vi": "Hôm nay nóng quá."
+        },
+        {
+          "lv": 1,
+          "en": "This coffee is too hot to drink.",
+          "vi": "Cà phê này nóng quá, chưa uống được."
+        },
+        {
+          "lv": 1,
+          "en": "We don't have enough time.",
+          "vi": "Tụi mình không đủ thời gian."
+        },
+        {
+          "lv": 1,
+          "en": "It was such a long day.",
+          "vi": "Hôm nay đúng là một ngày dài."
+        },
+        {
+          "lv": 1,
+          "en": "There are so many people here.",
+          "vi": "Ở đây đông người quá."
+        },
+        {
+          "lv": 1,
+          "en": "I'm not hungry enough to eat all of this.",
+          "vi": "Mình không đủ đói để ăn hết chỗ này."
+        },
+        {
+          "lv": 3,
+          "en": "I was so tired that I fell asleep on the bus and missed my stop.",
+          "vi": "Mình mệt đến mức ngủ quên trên xe buýt và lỡ trạm."
+        },
+        {
+          "lv": 3,
+          "en": "It was such a boring meeting that I started planning my retirement.",
+          "vi": "Cuộc họp chán đến mức mình bắt đầu lên kế hoạch nghỉ hưu."
+        },
+        {
+          "lv": 3,
+          "en": "My salary is big enough to pay the rent, but too small to enjoy the weekend.",
+          "vi": "Lương mình đủ trả tiền nhà, nhưng ít quá nên không tận hưởng nổi cuối tuần."
+        },
+        {
+          "lv": 3,
+          "en": "This apartment is too expensive for me to rent on my own.",
+          "vi": "Căn hộ này đắt quá, mình không thuê một mình nổi."
+        },
+        {
+          "lv": 3,
+          "en": "I'm old enough to get married, according to every aunt in my family.",
+          "vi": "Theo lời tất cả các cô dì trong nhà thì mình đủ tuổi lập gia đình rồi."
+        },
+        {
+          "lv": 3,
+          "en": "I have so much work that even my coffee is tired.",
+          "vi": "Mình nhiều việc đến mức ly cà phê của mình cũng thấy mệt."
+        }
+      ]
     }
   ]
 };
