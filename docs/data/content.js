@@ -3764,6 +3764,1237 @@ window.CONTENT = {
           "vi": "Tụi mình đi taxi vì trời mưa, rốt cuộc vẫn trễ."
         }
       ]
+    },
+    {
+      "id": "np10",
+      "date": "2026-12-03",
+      "title": "NP10 - Tính từ, trạng từ & các dạng so sánh",
+      "level": "B1",
+      "grammar": {
+        "t": "NP10 - Tính từ, trạng từ & các dạng so sánh",
+        "c": [
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "1.1. Bản chất",
+                "c": [
+                  "Tính từ = bổ nghĩa cho danh từ",
+                  {
+                    "t": "Trạng từ = bổ nghĩa cho:",
+                    "c": [
+                      "động từ",
+                      "tính từ",
+                      "trạng từ khác",
+                      "cả câu"
+                    ]
+                  },
+                  {
+                    "t": "So sánh = dùng chính hai loại từ này để đặt hai thứ cạnh nhau:",
+                    "c": [
+                      "hơn",
+                      "nhất",
+                      "bằng",
+                      "càng... càng..."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "1.2. Hiểu đơn giản",
+                "c": [
+                  "Tính từ trả lời “như thế nào?” cho CÁI GÌ → a fast plane",
+                  "Trạng từ trả lời “như thế nào?” cho VIỆC GÌ → flies fast",
+                  "So sánh → hỏi thêm một câu: “so với cái gì?” → than / as / the"
+                ]
+              },
+              {
+                "t": "1.3. Vì sao phải phân biệt?",
+                "c": [
+                  "Chọn sai loại từ là lỗi nhỏ nhưng lộ ngay: He drives very careful (SAI) → carefully",
+                  {
+                    "t": "Loại từ quyết định đuôi và cách so sánh:",
+                    "c": [
+                      "“-ly”",
+                      "“-er” / “-est”",
+                      "more / most"
+                    ]
+                  },
+                  "Tiếng Việt dùng một chữ cho cả hai (“nhanh”), tiếng Anh thì phải chọn"
+                ]
+              },
+              {
+                "t": "1.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại ghi chú ở NP01: Tính - Danh - Động - Trạng. Bài này học kỹ hai đầu “Tính” và “Trạng”",
+                  "Nhớ lại bài đuôi “s / es”: tính từ KHÔNG thêm “-s” khi đi với danh từ số nhiều (two expensive books)",
+                  {
+                    "t": "Nhớ lại bài danh từ đếm được: dùng lại ở phần so sánh",
+                    "c": [
+                      "fewer + đếm được",
+                      "less + không đếm được"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "TÍNH TỪ (Adjectives)",
+            "c": [
+              {
+                "t": "2.1. Đứng ở đâu?",
+                "c": [
+                  "Trước danh từ: a heavy rain",
+                  {
+                    "t": "Sau động từ nối:",
+                    "c": [
+                      "be",
+                      "look",
+                      "feel",
+                      "seem",
+                      "sound",
+                      "get",
+                      "become",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The sky looks dark."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Sau một số đại từ bất định:",
+                    "c": [
+                      "something important",
+                      "anyone interested"
+                    ]
+                  },
+                  {
+                    "t": "Chỉ đứng trước danh từ:",
+                    "c": [
+                      "main → the main runway",
+                      "only → my only chance",
+                      "former → my former classmate"
+                    ]
+                  },
+                  {
+                    "t": "Thường chỉ đứng sau động từ nối (be, feel, fall, stay...):",
+                    "c": [
+                      "asleep",
+                      "afraid",
+                      "alive",
+                      "alone",
+                      "awake",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "He is asleep. (KHÔNG nói an asleep student → a sleeping student)"
+                        ]
+                      },
+                      {
+                        "t": "Không chỉ đi với “to be” (bản gốc ghi: động từ nối “tobe”): I feel alone. / He fell asleep. / She stayed awake all night.",
+                        "k": "fix"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Thứ tự tính từ: OSASCOMP",
+                "c": [
+                  "Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose + danh từ",
+                  {
+                    "t": "a nice old leather flight jacket",
+                    "c": [
+                      "nice = ý kiến",
+                      "old = tuổi",
+                      "leather = chất liệu",
+                      "flight = mục đích"
+                    ]
+                  },
+                  {
+                    "t": "a small red Indonesian trainer plane",
+                    "c": [
+                      "small = cỡ",
+                      "red = màu",
+                      "Indonesian = xuất xứ",
+                      "trainer = mục đích"
+                    ]
+                  },
+                  "Mẹo nhớ: ý kiến của người nói đứng xa danh từ nhất, mục đích / chất liệu dính sát danh từ",
+                  "Thực tế chỉ xếp 2 - 3 tính từ một lúc, nhiều hơn nghe rất nặng"
+                ]
+              },
+              {
+                "t": "2.3. “-ED” hay “-ING”?",
+                "c": [
+                  "“-ing” = cái GÂY RA cảm giác: The briefing was boring.",
+                  "“-ed” = người NHẬN cảm giác: I was bored.",
+                  {
+                    "t": "Cặp hay gặp:",
+                    "c": [
+                      "bored / boring",
+                      "tired / tiring",
+                      "excited / exciting",
+                      "confused / confusing",
+                      "annoyed / annoying",
+                      "exhausted / exhausting"
+                    ]
+                  },
+                  {
+                    "t": "Có ngoại lệ: người cũng có thể là nguồn gây ra cảm giác",
+                    "c": [
+                      "He is bored = anh ấy thấy chán",
+                      "He is boring = anh ấy nhàm chán (khác hẳn!)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.4. Ví dụ",
+                "c": [
+                  "The check flight was exhausting, so I was exhausted by noon. (Chuyến bay kiểm tra mệt kinh khủng, tới trưa là mình kiệt sức.)",
+                  "It’s a really interesting plane, and I’m interested in how it handles turbulence. (Máy bay này hay lắm, và mình tò mò xem nó xử lý nhiễu động ra sao.)",
+                  "The humidity here was annoying at first, but I’m not annoyed anymore. (Độ ẩm ở đây lúc đầu bực lắm, giờ thì hết bực rồi.)"
+                ]
+              },
+              {
+                "t": "2.5. Dấu hiệu nhận biết",
+                "c": [
+                  "Ngay sau be / feel / look / seem → tính từ",
+                  "Có very / really / quite đứng trước và danh từ đứng sau → tính từ",
+                  "Tự hỏi: “cái gì gây ra cảm giác?” → “-ing”. “Ai đang cảm thấy?” → “-ed”"
+                ]
+              },
+              {
+                "t": "2.6. Dùng trong Speaking",
+                "c": [
+                  "The food here is really spicy, but I’m getting used to it.",
+                  "I was surprised by how humid it is in Indonesia.",
+                  "The simulator was exhausting, but the lesson was really interesting."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Tính từ KHÔNG đổi theo số nhiều: two expensive books (nhớ lại bài đuôi s / es)",
+                  "Tính từ ghép có số thì phần số KHÔNG thêm “-s”: a five-hour flight (KHÔNG phải a five-hours flight)",
+                  {
+                    "t": "the + tính từ = nhóm người (nhớ lại bài mạo từ):",
+                    "c": [
+                      "the rich",
+                      "the elderly"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "TRẠNG TỪ (Adverbs)",
+            "c": [
+              {
+                "t": "3.1. Cách tạo: tính từ + “-ly”",
+                "c": [
+                  {
+                    "t": "Thông thường thêm “-ly”:",
+                    "c": [
+                      "slow → slowly",
+                      "careful → carefully"
+                    ]
+                  },
+                  {
+                    "t": "Kết thúc bằng “-y”: “y” → “-ily”:",
+                    "c": [
+                      "easy → easily",
+                      "heavy → heavily"
+                    ]
+                  },
+                  {
+                    "t": "Kết thúc bằng “-le”: bỏ “e”, thêm “-y”:",
+                    "c": [
+                      "possible → possibly",
+                      "simple → simply"
+                    ]
+                  },
+                  "Kết thúc bằng “-ic”: thêm “-ally”: basic → basically",
+                  {
+                    "t": "Có ngoại lệ",
+                    "c": [
+                      "public → publicly (KHÔNG phải publically)",
+                      "true → truly",
+                      "whole → wholly"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.2. Đứng ở đâu trong câu?",
+                "c": [
+                  "Sau động từ thường, hoặc sau tân ngữ: She drives carefully. / She drove the car carefully.",
+                  {
+                    "t": "Trước tính từ / trạng từ khác để tăng giảm mức độ:",
+                    "c": [
+                      "really tired",
+                      "extremely well"
+                    ]
+                  },
+                  "Đầu câu, có dấu phẩy (bình luận cả câu): Fortunately, the weather cleared.",
+                  {
+                    "t": "Trạng từ tần suất (nhớ lại bài hiện tại đơn):",
+                    "c": [
+                      "Trước động từ thường: He always arrives early.",
+                      "Sau be: He is always early."
+                    ]
+                  },
+                  "KHÔNG chen giữa động từ và tân ngữ: I like very much music (SAI) → I like music very much"
+                ]
+              },
+              {
+                "t": "3.3. Trạng từ viết giống hệt tính từ",
+                "c": [
+                  {
+                    "t": "Các từ hay gặp:",
+                    "c": [
+                      "fast",
+                      "hard",
+                      "late",
+                      "early",
+                      "high",
+                      "low",
+                      "straight",
+                      "far",
+                      "daily",
+                      "weekly"
+                    ]
+                  },
+                  {
+                    "t": "early, daily, weekly vẫn có “-ly” ở cuối, chỉ là tính từ và trạng từ giống hệt nhau (bản gốc ghi tiêu đề: Trạng từ KHÔNG có đuôi “-ly”)",
+                    "k": "fix"
+                  },
+                  "a fast plane (tính từ) / The plane flew fast (trạng từ)",
+                  "a hard exam / He works hard",
+                  "Có cặp thêm “-ly” nhưng nghĩa khác hẳn (xem mục 6)"
+                ]
+              },
+              {
+                "t": "3.4. Ví dụ",
+                "c": [
+                  "He landed the plane smoothly. (Anh ấy hạ cánh rất êm.)",
+                  "It rained heavily all night. (Cả đêm mưa nặng hạt.)",
+                  "Luckily, the engine started on the first try. (May là máy nổ ngay lần đầu.)"
+                ]
+              },
+              {
+                "t": "3.5. Dấu hiệu nhận biết",
+                "c": [
+                  "Chỗ trống bổ nghĩa cho động từ thường (không phải be / look / feel) → trạng từ",
+                  {
+                    "t": "Đứng trước tính từ / trạng từ để chỉ mức độ → trạng từ:",
+                    "c": [
+                      "very",
+                      "quite",
+                      "extremely"
+                    ]
+                  },
+                  "Tự hỏi: “làm như thế nào?” → trạng từ. “Trông như thế nào?” → tính từ"
+                ]
+              },
+              {
+                "t": "3.6. Dùng trong Speaking",
+                "c": [
+                  "I usually get up early, but I stay up late on weekends.",
+                  "The instructor explained the procedure very clearly.",
+                  "Fortunately, the storm passed before we took off."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Sau look / feel / sound / taste / smell là tính từ: The soup tastes good. She looks tired.",
+                  {
+                    "t": "Bổ nghĩa cả câu, hay đứng đầu và có dấu phẩy:",
+                    "c": [
+                      "fortunately",
+                      "honestly",
+                      "obviously"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "SO SÁNH HƠN VÀ NHẤT (Comparatives & Superlatives)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  {
+                    "t": "Ngắn (1 âm tiết): adj + “-er” + than / the + adj + “-est”",
+                    "c": [
+                      "fast → faster → the fastest",
+                      {
+                        "t": "Nhớ lại bài đuôi ed: gấp đôi phụ âm cuối:",
+                        "c": [
+                          "big → bigger → biggest",
+                          "hot → hotter → hottest"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Dài (từ 2 âm tiết trở lên): more + adj + than / the most + adj",
+                    "c": [
+                      "more expensive → the most expensive"
+                    ]
+                  },
+                  {
+                    "t": "2 âm tiết kết thúc bằng “-y”: “y” → “-ier” / “-iest”",
+                    "c": [
+                      "easy → easier → the easiest"
+                    ]
+                  },
+                  {
+                    "t": "2 âm tiết khác: thường được cả hai, chọn more / most là an toàn",
+                    "c": [
+                      "quiet",
+                      "narrow",
+                      "simple",
+                      "clever",
+                      {
+                        "t": "Khi nói, người bản xứ hay dùng quieter, narrower, simpler, cleverer hơn là more quiet, more simple",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Trạng từ ngắn thêm “-er” / “-est”:",
+                    "c": [
+                      "fast",
+                      "hard",
+                      "late",
+                      "early"
+                    ]
+                  },
+                  {
+                    "t": "Trạng từ còn lại dùng more / most",
+                    "c": [
+                      "more carefully (KHÔNG phải carefullier)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.2. Bất quy tắc",
+                "c": [
+                  "good / well → better → the best",
+                  "bad / badly → worse → the worst",
+                  "far → farther / further → the farthest / the furthest",
+                  "little → less → the least",
+                  "many / much → more → the most",
+                  "old → older / elder → the oldest / the eldest (elder / eldest chỉ dùng cho người trong gia đình)"
+                ]
+              },
+              {
+                "t": "4.3. Cách dùng",
+                "c": [
+                  "So sánh hơn: hai đối tượng, đi với than",
+                  "So sánh nhất: từ ba đối tượng trở lên, có the (nhớ lại bài mạo từ: so sánh nhất → the)",
+                  {
+                    "t": "Nhấn mạnh so sánh hơn: much / far / a lot / a bit / slightly + so sánh hơn",
+                    "c": [
+                      "It’s much cheaper. (KHÔNG nói very cheaper)",
+                      {
+                        "t": "much / far / a lot = hơn nhiều. a bit / slightly = hơn một chút: It’s a bit cheaper.",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Nhấn mạnh so sánh nhất:",
+                    "c": [
+                      "by far the best",
+                      "easily the best"
+                    ]
+                  },
+                  {
+                    "t": "less / fewer (nhớ lại bài danh từ đếm được):",
+                    "c": [
+                      "less + không đếm được: less traffic",
+                      "fewer + đếm được: fewer cars"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Ví dụ",
+                "c": [
+                  "The simulator is easier than the real plane. (Simulator dễ hơn máy bay thật.)",
+                  "Flying in the morning is smoother than flying in the afternoon. (Bay buổi sáng êm hơn bay buổi chiều.)",
+                  "It was the most stressful check flight I’ve ever had. (Đó là chuyến bay kiểm tra căng nhất mình từng trải qua.)"
+                ]
+              },
+              {
+                "t": "4.5. Dấu hiệu nhận biết",
+                "c": [
+                  "Có than → so sánh hơn",
+                  "Có the + ... + in / of + nhóm, hoặc ever → so sánh nhất",
+                  "Sau so sánh nhất hay là hiện tại hoàn thành: the best ... I’ve ever had (nhớ lại bài hiện tại hoàn thành)"
+                ]
+              },
+              {
+                "t": "4.6. Dùng trong Speaking",
+                "c": [
+                  "It’s much cheaper than I expected.",
+                  "That was one of the most interesting lessons I’ve had.",
+                  "I feel more confident than I did a month ago.",
+                  "The food here is spicier than what I used to eat in Saigon."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "one of the + so sánh nhất + danh từ số nhiều: one of the best pilots",
+                  {
+                    "t": "most (đa số) khác the most (nhất):",
+                    "c": [
+                      "Most students passed.",
+                      "He is the most talented."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Trạng từ so sánh nhất có thể bỏ the: She works (the) hardest.",
+                  "So sánh nhất trong cùng một đối tượng thì bỏ the: The lake is deepest here."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "SO SÁNH BẰNG VÀ SO SÁNH KÉP (as ... as, the more ... the more)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "(+) S + be + as + adj + as + N / đại từ",
+                  "(-) S + be + not as + adj + as + N / đại từ",
+                  "Với trạng từ: as + adv + as → He flies as smoothly as his instructor.",
+                  {
+                    "t": "Với số lượng:",
+                    "c": [
+                      "as many + đếm được + as",
+                      "as much + không đếm được + as"
+                    ]
+                  },
+                  "Gấp số lần: twice / three times / half + as + adj + as",
+                  "So sánh kép: The + so sánh hơn + S + V, the + so sánh hơn + S + V",
+                  {
+                    "t": "Thay đổi dần: so sánh hơn + and + so sánh hơn",
+                    "c": [
+                      "louder and louder",
+                      "more and more expensive"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Khi nào dùng?",
+                "c": [
+                  "as ... as = ngang bằng. not as ... as = kém hơn",
+                  "the more ... the more = hai việc cùng tăng (hoặc cùng giảm) theo nhau",
+                  "... and ... = đang thay đổi dần theo thời gian"
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  "The simulator is not as scary as the real plane. (Simulator không đáng sợ bằng máy bay thật.)",
+                  "The more I fly, the more relaxed I feel. (Càng bay mình càng thấy thoải mái.)",
+                  "The weather is getting hotter and hotter. (Thời tiết ngày càng nóng.)",
+                  "This plane burns twice as much fuel as the old one. (Chiếc này tốn nhiên liệu gấp đôi chiếc cũ.)"
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Có as ... as → so sánh bằng",
+                  "Hai vế đều bắt đầu bằng The + so sánh hơn → so sánh kép",
+                  "Hai so sánh hơn giống nhau nối bằng and → thay đổi dần"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "It’s not as hot here as I expected.",
+                  "The more I practise, the more confident I get.",
+                  "Things are getting easier and easier.",
+                  "My English is not as good as I want it to be, but it’s improving."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "the same as / different from:",
+                    "c": [
+                      "the same size as mine",
+                      "different from mine"
+                    ]
+                  },
+                  "Phủ định có thể dùng so ... as (not so tall as) nhưng nghe cũ và trang trọng. Nói thì cứ dùng as"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "So sánh kép ở dạng rút gọn có thể bỏ S + V: The sooner, the better. (Càng sớm càng tốt.)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "PHÂN BIỆT CÁC CẶP DỄ NHẦM",
+            "c": [
+              {
+                "t": "6.1. good / well",
+                "c": [
+                  {
+                    "t": "good = tính từ:",
+                    "c": [
+                      "A good pilot",
+                      "The food is good."
+                    ]
+                  },
+                  {
+                    "t": "well = trạng từ:",
+                    "c": [
+                      "He flies well."
+                    ]
+                  },
+                  {
+                    "t": "well còn là tính từ khi nói về sức khỏe:",
+                    "c": [
+                      "I don’t feel well."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.2. hard / hardly",
+                "c": [
+                  {
+                    "t": "hard = chăm chỉ, vất vả (hay là khó):",
+                    "c": [
+                      "work hard",
+                      "a hard exam"
+                    ]
+                  },
+                  {
+                    "t": "hardly = hầu như không (đã gặp ở NP01: hardly ever):",
+                    "c": [
+                      "I hardly know him."
+                    ]
+                  },
+                  {
+                    "t": "hardly đã mang nghĩa phủ định, KHÔNG thêm not:",
+                    "c": [
+                      "I don’t hardly know him (SAI)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.3. late / lately",
+                "c": [
+                  {
+                    "t": "late = trễ:",
+                    "c": [
+                      "arrive late"
+                    ]
+                  },
+                  {
+                    "t": "lately = gần đây (= recently), hay đi với hiện tại hoàn thành:",
+                    "c": [
+                      "I’ve been tired lately."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.4. Cặp còn lại",
+                "c": [
+                  {
+                    "t": "near / nearly",
+                    "c": [
+                      "near = gần",
+                      {
+                        "t": "nearly = gần như (= almost):",
+                        "c": [
+                          "nearly finished"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "high / highly",
+                    "c": [
+                      {
+                        "t": "high = cao (vị trí):",
+                        "c": [
+                          "fly high"
+                        ]
+                      },
+                      {
+                        "t": "highly = rất, ở mức cao:",
+                        "c": [
+                          "highly recommended"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "close / closely",
+                    "c": [
+                      {
+                        "t": "close = gần (khoảng cách):",
+                        "c": [
+                          "sit close"
+                        ]
+                      },
+                      {
+                        "t": "closely = sát sao:",
+                        "c": [
+                          "watch closely"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "most / mostly",
+                    "c": [
+                      "most = nhất",
+                      {
+                        "t": "mostly = chủ yếu:",
+                        "c": [
+                          "I mostly eat rice at the canteen."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.5. Tính từ hay trạng từ sau động từ nối?",
+                "c": [
+                  "Mô tả CHỦ NGỮ → tính từ: She looks angry. (cô ấy trông giận)",
+                  "Mô tả CÁCH LÀM → trạng từ: She looked at me angrily. (cô ấy nhìn tôi giận dữ)",
+                  "Mẹo: thay look bằng be được thì dùng tính từ (She is angry). Không thay được thì thường là trạng từ"
+                ]
+              },
+              {
+                "t": "6.6. Tính từ có đuôi “-ly” (KHÔNG phải trạng từ)",
+                "c": [
+                  {
+                    "t": "Các từ hay gặp:",
+                    "c": [
+                      "friendly",
+                      "lovely",
+                      "lonely",
+                      "likely",
+                      "silly",
+                      "elderly",
+                      "costly"
+                    ]
+                  },
+                  "He is friendly. / He spoke in a friendly way. (KHÔNG nói friendlily)"
+                ]
+              },
+              {
+                "t": "6.7. So sánh hơn, nhất, bằng: chọn cái nào?",
+                "c": [
+                  "Hai đối tượng, khác nhau → so sánh hơn + than",
+                  "Ba đối tượng trở lên, chọn ra một → the + so sánh nhất",
+                  "Ngang nhau → as ... as",
+                  "Hai vế cùng thay đổi → the + so sánh, the + so sánh"
+                ]
+              },
+              {
+                "t": "6.8. Dùng trong Speaking",
+                "c": [
+                  "I’ve been really busy lately, so I hardly have time to cook.",
+                  "She looks tired, but she works hard.",
+                  "I’m doing well, but I’m not as good as I want to be at landing."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "7.1. Nhầm tính từ với trạng từ",
+                "c": [
+                  "He drives very careful (SAI) → carefully",
+                  "She speaks English fluent (SAI) → fluently"
+                ]
+              },
+              {
+                "t": "7.2. Nhầm good với well",
+                "c": [
+                  "He plays the guitar good (SAI) → well",
+                  "I’m well at maths (SAI) → I’m good at maths"
+                ]
+              },
+              {
+                "t": "7.3. So sánh thừa",
+                "c": [
+                  "more faster (SAI) → faster",
+                  "most easiest (SAI) → easiest",
+                  "more better (SAI) → better"
+                ]
+              },
+              {
+                "t": "7.4. Nhầm than với then",
+                "c": [
+                  "I’m taller then him (SAI) → than",
+                  "than = so sánh. then = rồi, lúc đó"
+                ]
+              },
+              {
+                "t": "7.5. Dùng very với so sánh hơn",
+                "c": [
+                  "very better (SAI) → much better / a lot better"
+                ]
+              },
+              {
+                "t": "7.6. So sánh với đại từ",
+                "c": [
+                  "He is taller than me (thân mật)",
+                  "He is taller than I am (trang trọng hơn)"
+                ]
+              },
+              {
+                "t": "7.7. Nhầm -ed với -ing",
+                "c": [
+                  "The lesson was excited (SAI) → exciting",
+                  "I’m boring (SAI nếu ý là mình thấy chán) → I’m bored"
+                ]
+              },
+              {
+                "t": "7.8. Không dịch thẳng từ tiếng Việt",
+                "c": [
+                  "“Nhanh” làm cả tính từ lẫn trạng từ: a fast plane / flies fast (hay flies quickly)",
+                  "“Rất” không phải lúc nào cũng là very: so sánh hơn dùng much / far / a lot",
+                  "“Hơn” không phải lúc nào cũng là more: tính từ ngắn dùng -er",
+                  "“Càng ... càng ...” = the + so sánh, the + so sánh. Đừng dịch từng chữ"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "Hỏi thăm: How are you? - I’m good. / I’m well. (cả hai đều được, nói chuyện thường ngày hay dùng I’m good)",
+              "than thường đọc lướt thành /ðən/: cheaper than, better than",
+              "as ... as cũng đọc lướt thành /əz/: as big as, as soon as possible",
+              "Nói thiếu “-er” là lỗi rất dễ mắc: This one is cheap than that one (SAI) → cheaper than",
+              "Đừng quên the khi nói “nhất”: She is best cook (SAI) → the best cook"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "She sings ___, but never before 10 p.m.",
+          "a": "beautifully",
+          "opts": [
+            "beautiful",
+            "beauty",
+            "more beautiful"
+          ],
+          "ex": "Bổ nghĩa cho động từ sings → trạng từ."
+        },
+        {
+          "lv": 1,
+          "q": "The soup smells ___. Who cooked it?",
+          "a": "good",
+          "opts": [
+            "well",
+            "goodly",
+            "best"
+          ],
+          "ex": "Sau smell / taste / look là tính từ."
+        },
+        {
+          "lv": 1,
+          "q": "He speaks English very ___.",
+          "a": "well",
+          "opts": [
+            "good",
+            "better",
+            "best"
+          ],
+          "ex": "Bổ nghĩa cho speaks → well, không dùng good."
+        },
+        {
+          "lv": 1,
+          "q": "I was ___ during the meeting, so I counted the ceiling tiles.",
+          "a": "bored",
+          "opts": [
+            "boring",
+            "bore",
+            "boredom"
+          ],
+          "ex": "-ed = người nhận cảm giác."
+        },
+        {
+          "lv": 1,
+          "q": "The meeting was so ___ that even my boss yawned.",
+          "a": "boring",
+          "opts": [
+            "bored",
+            "bore",
+            "boredom"
+          ],
+          "ex": "-ing = thứ gây ra cảm giác."
+        },
+        {
+          "lv": 1,
+          "q": "This apartment is ___ than my old one, but the rent isn't.",
+          "a": "smaller",
+          "opts": [
+            "small",
+            "more small",
+            "smallest"
+          ],
+          "ex": "Tính từ ngắn + -er + than."
+        },
+        {
+          "lv": 1,
+          "q": "Today is ___ day of the year. Even my fan has given up.",
+          "a": "the hottest",
+          "opts": [
+            "hotter",
+            "the most hot",
+            "the hotter"
+          ],
+          "ex": "So sánh nhất: the + -est, gấp đôi phụ âm cuối (hot → hottest)."
+        },
+        {
+          "lv": 1,
+          "q": "The bus is ___ than a taxi, but much slower.",
+          "a": "cheaper",
+          "opts": [
+            "more cheap",
+            "cheap",
+            "the cheapest"
+          ],
+          "ex": "Có than → so sánh hơn; cheap là tính từ ngắn."
+        },
+        {
+          "lv": 1,
+          "q": "My rent is as ___ as my salary. That's the problem.",
+          "a": "high",
+          "opts": [
+            "higher",
+            "highest",
+            "highly"
+          ],
+          "ex": "as + tính từ nguyên mẫu + as."
+        },
+        {
+          "lv": 1,
+          "q": "I bought two ___ shirts for the interview.",
+          "a": "white",
+          "opts": [
+            "whites",
+            "whitely",
+            "a white"
+          ],
+          "ex": "Tính từ không thêm -s theo danh từ số nhiều."
+        },
+        {
+          "lv": 1,
+          "q": "My coffee is getting stronger and ___. So are my deadlines.",
+          "a": "stronger",
+          "opts": [
+            "strong",
+            "strongest",
+            "more strong"
+          ],
+          "ex": "So sánh hơn + and + so sánh hơn = ngày càng."
+        },
+        {
+          "lv": 1,
+          "q": "This exam is ___ (difficult) than the last one.",
+          "a": "more difficult",
+          "opts": [],
+          "ex": "Tính từ dài → more + tính từ."
+        },
+        {
+          "lv": 1,
+          "q": "He is the ___ (bad) cook in my family, but the most confident one.",
+          "a": "worst",
+          "opts": [],
+          "ex": "Bất quy tắc: bad → worse → the worst."
+        },
+        {
+          "lv": 1,
+          "q": "She closed the door ___ (quiet) because the baby was asleep.",
+          "a": "quietly",
+          "opts": [],
+          "ex": "Bổ nghĩa cho closed → trạng từ quietly."
+        },
+        {
+          "lv": 2,
+          "q": "It's a ___ flight, so bring a pillow.",
+          "a": "five-hour",
+          "opts": [
+            "five-hours",
+            "five hours",
+            "fives-hour"
+          ],
+          "ex": "Tính từ ghép có số: danh từ không thêm -s."
+        },
+        {
+          "lv": 2,
+          "q": "My new boss is ___ nicer than the old one.",
+          "a": "much",
+          "opts": [
+            "very",
+            "more",
+            "so"
+          ],
+          "ex": "Nhấn mạnh so sánh hơn dùng much / far / a lot, không dùng very."
+        },
+        {
+          "lv": 2,
+          "q": "She bought a ___ bag at the night market.",
+          "a": "nice small black",
+          "opts": [
+            "black nice small",
+            "small black nice",
+            "black small nice"
+          ],
+          "ex": "Ý kiến → cỡ → màu."
+        },
+        {
+          "lv": 2,
+          "q": "There are ___ cars on the road at 5 a.m., so I can finally breathe.",
+          "a": "fewer",
+          "opts": [
+            "less",
+            "little",
+            "much"
+          ],
+          "ex": "cars đếm được → fewer."
+        },
+        {
+          "lv": 2,
+          "q": "I've been working too much ___. Even my plants look worried.",
+          "a": "lately",
+          "opts": [
+            "late",
+            "later",
+            "latest"
+          ],
+          "ex": "lately = gần đây; late = trễ."
+        },
+        {
+          "lv": 2,
+          "q": "I ___ slept last night. My neighbour was singing karaoke again.",
+          "a": "hardly",
+          "opts": [
+            "hard",
+            "harder",
+            "hardest"
+          ],
+          "ex": "hardly = hầu như không."
+        },
+        {
+          "lv": 2,
+          "q": "This phone is twice as ___ as my old one, and I use it to do the same three things.",
+          "a": "expensive",
+          "opts": [
+            "more expensive",
+            "expensively",
+            "most expensive"
+          ],
+          "ex": "twice + as + tính từ nguyên mẫu + as."
+        },
+        {
+          "lv": 2,
+          "q": "The waiter spoke to us ___.",
+          "a": "in a friendly way",
+          "opts": [
+            "friendly",
+            "friendlily",
+            "with friendly"
+          ],
+          "ex": "friendly là tính từ, không có trạng từ friendlily."
+        },
+        {
+          "lv": 2,
+          "q": "It was one of the most boring ___ (movie) I've ever seen.",
+          "a": "movies",
+          "opts": [],
+          "ex": "one of the + so sánh nhất + danh từ số nhiều."
+        },
+        {
+          "lv": 3,
+          "q": "A: You look ___. — B: I know. I slept three hours and I have a deadline at nine.",
+          "a": "tired",
+          "opts": [
+            "tiredly",
+            "tiring",
+            "tiringly"
+          ],
+          "ex": "look + tính từ; người cảm thấy → -ed."
+        },
+        {
+          "lv": 3,
+          "q": "A: How was your date? — B: He's very ___. He talked about his car for two hours.",
+          "a": "boring",
+          "opts": [
+            "bored",
+            "bore",
+            "boredom"
+          ],
+          "ex": "Anh ấy gây chán → boring. He is bored = anh ấy thấy chán."
+        },
+        {
+          "lv": 3,
+          "q": "The ___ I earn, the ___ I spend. It's a talent.",
+          "a": "more / more",
+          "opts": [
+            "most / most",
+            "much / much",
+            "more / most"
+          ],
+          "ex": "The + so sánh hơn, the + so sánh hơn = càng ... càng ..."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is the new manager good? — B: Yes. She works ___, and she ___ ever shouts.",
+          "a": "hard / hardly",
+          "opts": [
+            "hardly / hard",
+            "hard / hard",
+            "hardly / hardly"
+          ],
+          "ex": "work hard = làm chăm; hardly ever = hiếm khi."
+        },
+        {
+          "lv": 3,
+          "q": "A: Was the simulator easy? — B: No, but it wasn't as scary ___ the real plane.",
+          "a": "as",
+          "opts": [
+            "than",
+            "like",
+            "so"
+          ],
+          "ex": "not as ... as = không bằng."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why did she leave? — B: No idea. She looked at me ___ and walked out.",
+          "a": "angrily",
+          "opts": [
+            "angry",
+            "anger",
+            "angrier"
+          ],
+          "ex": "look at = hành động nhìn → trạng từ. Khác với She looks angry."
+        },
+        {
+          "lv": 3,
+          "q": "My cousin is taller ___ me and earns twice as much ___ me. My mother mentions it every Tet.",
+          "a": "than / as",
+          "opts": [
+            "then / as",
+            "than / than",
+            "as / than"
+          ],
+          "ex": "Có -er → than; twice as much ... as."
+        },
+        {
+          "lv": 3,
+          "q": "A: Which pho place is the best? — B: This one. It's by far the ___ (tasty) in the city.",
+          "a": "tastiest/most tasty",
+          "opts": [],
+          "ex": "by far + the + so sánh nhất; tasty → tastiest."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "I usually drive slowly when it rains.",
+          "vi": "Trời mưa thì mình thường chạy xe chậm."
+        },
+        {
+          "lv": 1,
+          "en": "I'm tired, but the movie was really interesting.",
+          "vi": "Mình mệt, nhưng phim hay thật."
+        },
+        {
+          "lv": 1,
+          "en": "The bus is much cheaper than a taxi.",
+          "vi": "Đi xe buýt rẻ hơn taxi nhiều."
+        },
+        {
+          "lv": 1,
+          "en": "She speaks English very well.",
+          "vi": "Cô ấy nói tiếng Anh rất tốt."
+        },
+        {
+          "lv": 1,
+          "en": "This is the best coffee in the city.",
+          "vi": "Đây là cà phê ngon nhất thành phố."
+        },
+        {
+          "lv": 1,
+          "en": "My room is not as big as yours.",
+          "vi": "Phòng mình không to bằng phòng bạn."
+        },
+        {
+          "lv": 3,
+          "en": "I work hard, but I can hardly pay my rent.",
+          "vi": "Mình làm việc chăm chỉ mà hầu như không trả nổi tiền nhà."
+        },
+        {
+          "lv": 3,
+          "en": "The more I sleep, the more tired I feel.",
+          "vi": "Càng ngủ mình càng thấy mệt."
+        },
+        {
+          "lv": 3,
+          "en": "I've been really busy lately, so my dog has a better social life than I do.",
+          "vi": "Dạo này mình bận quá, nên con chó nhà mình còn giao du nhiều hơn mình."
+        },
+        {
+          "lv": 3,
+          "en": "That was one of the most awkward dates I've ever had.",
+          "vi": "Đó là một trong những buổi hẹn hò gượng gạo nhất mình từng có."
+        },
+        {
+          "lv": 3,
+          "en": "My boss explained the extra work very clearly, which made it even more depressing.",
+          "vi": "Sếp giải thích phần việc thêm rất rõ ràng, nên nghe càng nản hơn."
+        },
+        {
+          "lv": 3,
+          "en": "My rent is getting higher and higher, but my salary is surprisingly calm.",
+          "vi": "Tiền nhà ngày càng tăng, còn lương mình thì bình thản đến lạ."
+        }
+      ]
     }
   ]
 };
