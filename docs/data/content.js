@@ -9648,6 +9648,2319 @@ window.CONTENT = {
           "vi": "Mọi quyết định là do sếp đưa ra, còn mọi sai sót là do mình gây ra."
         }
       ]
+    },
+    {
+      "id": "np16",
+      "date": "2026-12-24",
+      "title": "NP16 - Câu điều kiện (loại 0, 1, 2, 3, mixed)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP16 - Câu điều kiện (loại 0, 1, 2, 3, mixed)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Câu điều kiện = mệnh đề If (điều kiện) + mệnh đề chính (kết quả)",
+                  {
+                    "t": "Có thể đảo vị trí hai mệnh đề:",
+                    "c": [
+                      "If + điều kiện, kết quả (có dấu phẩy)",
+                      "Kết quả + if + điều kiện (không dấu phẩy)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  {
+                    "t": "Loại càng cao, điều kiện càng xa thực tế:",
+                    "c": [
+                      "Loại 0: luôn đúng",
+                      "Loại 1: có thể xảy ra",
+                      "Loại 2: không có thật ở hiện tại",
+                      "Loại 3: đã qua rồi, không sửa được"
+                    ]
+                  },
+                  "Mẹo nhớ: lùi thì mỗi lần đi xa thêm một bước (hiện tại → quá khứ → quá khứ hoàn thành)"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  "Tiếng Việt chỉ nói “nếu”, tiếng Anh phải chọn thì theo mức độ thật của điều kiện"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại NP13: would, could, might dùng nhiều ở mệnh đề kết quả",
+                  "Nhớ lại NP05: will cho tương lai khả thi"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "LOẠI 0 (sự thật luôn đúng)",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "If + hiện tại đơn, hiện tại đơn"
+                ]
+              },
+              {
+                "t": "3.2. Khi nào dùng?",
+                "c": [
+                  "Chân lý, quy luật khoa học",
+                  "Thói quen: lúc nào cũng thế",
+                  "When có thể thay If mà nghĩa không đổi"
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If you heat ice, it melts. (Đun nóng đá thì nó chảy.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I miss home, I call my mom. (Lúc nào nhớ nhà là mình gọi mẹ.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Hễ mà ... là ...” / “cứ ... là ...” → loại 0"
+                ]
+              },
+              {
+                "t": "3.5. Dùng trong Speaking",
+                "c": [
+                  "If it rains here, the roads flood quickly."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "LOẠI 1 (có thể xảy ra ở tương lai)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "If + hiện tại đơn, will + V",
+                  {
+                    "t": "Mệnh đề kết quả có thể dùng:",
+                    "c": [
+                      "can",
+                      "may",
+                      "should",
+                      "câu mệnh lệnh"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.2. Khi nào dùng?",
+                "c": [
+                  "Điều kiện thật sự có thể xảy ra",
+                  "Không dùng will trong mệnh đề If",
+                  {
+                    "t": "if = có thể xảy ra, when = chắc chắn xảy ra: If she calls, ... (chưa chắc gọi) / When she calls, ... (biết là sẽ gọi)",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If the weather is good tomorrow, I will fly solo. (Mai trời đẹp thì mình bay một mình.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If you feel homesick, call your family. (Nếu nhớ nhà thì gọi về đi.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Nếu ... thì sẽ ...” về tương lai có khả năng xảy ra"
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "If I pass the test, I’ll celebrate with my friends."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "LOẠI 2 (không có thật ở hiện tại)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "If + quá khứ đơn, would + V",
+                  "Với be, dùng were cho mọi ngôi: If I were you",
+                  {
+                    "t": "Mệnh đề kết quả cũng dùng được could / might + V: If I had a car, I could drive you home.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Khi nào dùng?",
+                "c": [
+                  "Điều giả định trái thực tế hiện tại",
+                  "Lời khuyên: If I were you, I would ...",
+                  "Giả sử ít có khả năng xảy ra ở tương lai"
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      {
+                        "t": "If I had more time, I would visit Bali. (Giả sử có thêm thời gian thì mình sẽ đi Bali.)",
+                        "k": "fix",
+                        "c": [
+                          "Bản gốc dịch “thì mình đã đi Bali”, dễ nhầm sang loại 3 (chuyện đã qua)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I were you, I would call home more often. (Nếu là bạn, mình sẽ gọi về nhà nhiều hơn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Nếu bây giờ mà ... thì sẽ ...” nhưng sự thật không phải vậy"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "If I lived closer to home, I’d see my family every weekend."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "LOẠI 3 (đã qua, không sửa được)",
+            "c": [
+              {
+                "t": "6.1. Công thức",
+                "c": [
+                  "If + quá khứ hoàn thành, would have + V3",
+                  {
+                    "t": "Mệnh đề kết quả có thể dùng:",
+                    "c": [
+                      "could have + V3",
+                      "might have + V3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.2. Khi nào dùng?",
+                "c": [
+                  "Giả sử ngược lại điều đã xảy ra trong quá khứ",
+                  "Tiếc nuối, trách, nhận xét việc đã rồi"
+                ]
+              },
+              {
+                "t": "6.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I had studied harder, I would have passed. (Giả sử học chăm hơn thì đã đỗ rồi.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If we had left earlier, we wouldn’t have missed the flight. (Nếu đi sớm hơn thì tụi mình đã không lỡ chuyến bay.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Giả sử hồi đó ... thì đã ...” kèm sự tiếc nuối"
+                ]
+              },
+              {
+                "t": "6.5. Dùng trong Speaking",
+                "c": [
+                  "If I had known, I would have told you."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "MIXED (trộn hai loại)",
+            "c": [
+              {
+                "t": "7.1. Mixed A: điều kiện QUÁ KHỨ, kết quả HIỆN TẠI",
+                "c": [
+                  "Công thức: If + quá khứ hoàn thành, would + V",
+                  "Ý nghĩa: việc trong quá khứ đã khác thì bây giờ cũng khác",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I had saved more money, I would be on vacation now. (Giả sử đã dành dụm nhiều hơn thì giờ mình đang đi nghỉ.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I had chosen another school, I wouldn’t be in Indonesia now. (Nếu đã chọn trường khác thì giờ mình không ở Indonesia.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "7.2. Mixed B: điều kiện HIỆN TẠI (luôn đúng), kết quả QUÁ KHỨ",
+                "c": [
+                  "Công thức: If + quá khứ đơn, would have + V3",
+                  "Ý nghĩa: vì bản chất hoặc hoàn cảnh hiện tại nên việc trong quá khứ đã khác",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If I weren’t so shy, I would have talked to him yesterday. (Nếu không nhút nhát thì hôm qua mình đã nói chuyện với anh ấy.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If he were a better pilot, he would have landed smoothly. (Nếu anh ấy bay giỏi hơn thì đã hạ cánh mượt.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "7.3. Cách chọn nhanh",
+                "c": [
+                  "Hỏi: điều kiện thuộc thời nào, kết quả thuộc thời nào?",
+                  "Mixed A: if (quá khứ) + now / today / these days (kết quả hiện tại)",
+                  "Mixed B: if (tính cách, trạng thái hiện tại) + yesterday / last week (kết quả quá khứ)"
+                ]
+              },
+              {
+                "t": "7.4. Dùng trong Speaking",
+                "c": [
+                  "If I had stayed home, I’d be with my family now."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "8.1. Dùng will trong mệnh đề If",
+                "c": [
+                  "If it will rain, I stay home (SAI) → If it rains, I will stay home"
+                ]
+              },
+              {
+                "t": "8.2. Dùng would trong mệnh đề If",
+                "c": [
+                  "If I would have time, I would go (SAI) → If I had time, I would go"
+                ]
+              },
+              {
+                "t": "8.3. Nhầm loại 2 và loại 3",
+                "c": [
+                  "If I knew, I would have told you (SAI) → If I had known, I would have told you",
+                  "Còn thời gian để sửa hay không sửa được, đó là cách chọn loại",
+                  {
+                    "t": "If + quá khứ đơn, would have + V3 vẫn đúng khi là Mixed B (mục 7.2). Ở đây sai vì “không biết” là chuyện lúc đó, không phải tính cách hay hoàn cảnh hiện tại",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "8.4. If I was thay vì If I were",
+                "c": [
+                  "Trang trọng và đúng ngữ pháp: If I were you",
+                  "Nói thông thường có người nói was, nhưng dùng were là an toàn"
+                ]
+              },
+              {
+                "t": "8.5. Nhầm unless",
+                "c": [
+                  "unless = if ... not: Unless you hurry, you’ll be late. (= If you don’t hurry)",
+                  "Không dùng not sau unless: Unless you don’t hurry (SAI)"
+                ]
+              },
+              {
+                "t": "8.6. Dịch thẳng “nếu”",
+                "c": [
+                  "Tiếng Việt chỉ có “nếu”, tiếng Anh phải xem điều kiện có thật hay không để chọn loại"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "’d có hai nghĩa: ’d + V = would (I’d go), ’d + V3 = had (If I’d known)",
+              "would have nói nhanh nghe như /ˈwʊdəv/, could have như /ˈkʊdəv/. Khi viết vẫn là have, KHÔNG viết would of",
+              "Nói chuyện hay dùng mỗi vế if là đủ: “Are you coming?” - “If I finish early.”",
+              "Khuyên nhẹ nhàng: If I were you, I’d ... nghe dễ chịu hơn You should ...",
+              "What if ...? = lỡ mà / nhỡ đâu: What if it rains?"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "If you heat ice, it ___.",
+          "a": "melts",
+          "opts": [
+            "melted",
+            "would melt",
+            "melting"
+          ],
+          "ex": "Sự thật luôn đúng → loại 0: hiện tại đơn ở cả hai vế."
+        },
+        {
+          "lv": 1,
+          "q": "If it ___ tomorrow, we will stay home.",
+          "a": "rains",
+          "opts": [
+            "will rain",
+            "rained",
+            "would rain"
+          ],
+          "ex": "Loại 1: vế if dùng hiện tại đơn, không dùng will."
+        },
+        {
+          "lv": 1,
+          "q": "If I ___ you, I would take the job.",
+          "a": "were",
+          "opts": [
+            "am",
+            "be",
+            "will be"
+          ],
+          "ex": "Lời khuyên loại 2: If I were you."
+        },
+        {
+          "lv": 1,
+          "q": "If you don't hurry, you ___ the bus.",
+          "a": "will miss",
+          "opts": [
+            "missed",
+            "would have missed",
+            "missing"
+          ],
+          "ex": "Loại 1: will + V ở vế kết quả."
+        },
+        {
+          "lv": 1,
+          "q": "If I had a million dollars, I ___ my job tomorrow.",
+          "a": "would quit",
+          "opts": [
+            "will quit",
+            "quit",
+            "would have quit"
+          ],
+          "ex": "Giả định không thật ở hiện tại → would + V."
+        },
+        {
+          "lv": 1,
+          "q": "If I ___ more time, I would cook every day.",
+          "a": "had",
+          "opts": [
+            "have",
+            "will have",
+            "would have"
+          ],
+          "ex": "Loại 2: vế if dùng quá khứ đơn."
+        },
+        {
+          "lv": 1,
+          "q": "If she had studied, she would ___ the test.",
+          "a": "have passed",
+          "opts": [
+            "pass",
+            "passed",
+            "has passed"
+          ],
+          "ex": "Loại 3: would have + V3."
+        },
+        {
+          "lv": 1,
+          "q": "If I ___ about the meeting, I would have come.",
+          "a": "had known",
+          "opts": [
+            "know",
+            "have known",
+            "would know"
+          ],
+          "ex": "Loại 3: vế if dùng had + V3."
+        },
+        {
+          "lv": 1,
+          "q": "If you feel tired, ___ some rest.",
+          "a": "get",
+          "opts": [
+            "getting",
+            "got",
+            "to get"
+          ],
+          "ex": "Loại 1: vế kết quả có thể là câu mệnh lệnh."
+        },
+        {
+          "lv": 1,
+          "q": "___ you work harder, you'll fail the exam.",
+          "a": "Unless",
+          "opts": [
+            "If",
+            "When",
+            "Because"
+          ],
+          "ex": "unless = if ... not: nếu không chăm hơn thì trượt."
+        },
+        {
+          "lv": 1,
+          "q": "If my boss calls, I ___ my phone is dead.",
+          "a": "will say",
+          "opts": [
+            "said",
+            "would have said",
+            "saying"
+          ],
+          "ex": "Chuyện có thể xảy ra → loại 1."
+        },
+        {
+          "lv": 1,
+          "q": "If I drink coffee at night, I ___ (not / sleep) at all. It happens every time.",
+          "a": "don't sleep",
+          "opts": [],
+          "ex": "Lần nào cũng vậy → loại 0: hiện tại đơn."
+        },
+        {
+          "lv": 1,
+          "q": "If she ___ (call) me tonight, I will tell her everything.",
+          "a": "calls",
+          "opts": [],
+          "ex": "Loại 1, chủ ngữ she → calls."
+        },
+        {
+          "lv": 1,
+          "q": "If I were rich, I would ___ (buy) my mom a house.",
+          "a": "buy",
+          "opts": [],
+          "ex": "would + V nguyên mẫu."
+        },
+        {
+          "lv": 2,
+          "q": "If we had left earlier, we ___ the flight.",
+          "a": "wouldn't have missed",
+          "opts": [
+            "wouldn't miss",
+            "won't miss",
+            "didn't miss"
+          ],
+          "ex": "Việc đã qua → loại 3."
+        },
+        {
+          "lv": 2,
+          "q": "If I ___ his number, I would call him. But I don't have it.",
+          "a": "had",
+          "opts": [
+            "have",
+            "had had",
+            "would have"
+          ],
+          "ex": "But I don't have it → trái với hiện tại → loại 2."
+        },
+        {
+          "lv": 2,
+          "q": "If I had saved more money last year, I ___ on vacation now.",
+          "a": "would be",
+          "opts": [
+            "would have been",
+            "will be",
+            "am"
+          ],
+          "ex": "Điều kiện quá khứ, kết quả now → Mixed A: would + V."
+        },
+        {
+          "lv": 2,
+          "q": "If I weren't so shy, I ___ to him at the party last night.",
+          "a": "would have talked",
+          "opts": [
+            "would talk",
+            "will talk",
+            "had talked"
+          ],
+          "ex": "Tính cách hiện tại, kết quả last night → Mixed B: would have + V3."
+        },
+        {
+          "lv": 2,
+          "q": "Unless you ___ now, you'll be late.",
+          "a": "leave",
+          "opts": [
+            "don't leave",
+            "won't leave",
+            "will leave"
+          ],
+          "ex": "unless đã có nghĩa phủ định, không thêm not."
+        },
+        {
+          "lv": 2,
+          "q": "If you ___ me earlier, I could have helped you.",
+          "a": "had told",
+          "opts": [
+            "told",
+            "tell",
+            "would have told"
+          ],
+          "ex": "could have helped → loại 3 → had + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I ___ so tired today if I had gone to bed before 3 a.m.",
+          "a": "wouldn't be",
+          "opts": [
+            "wouldn't have been",
+            "won't be",
+            "am not"
+          ],
+          "ex": "Kết quả ở hiện tại (today) → Mixed A."
+        },
+        {
+          "lv": 2,
+          "q": "What would you do if you ___ your job?",
+          "a": "lost",
+          "opts": [
+            "lose",
+            "will lose",
+            "would lose"
+          ],
+          "ex": "would ... if + quá khứ đơn."
+        },
+        {
+          "lv": 2,
+          "q": "If he had asked me nicely, I might ___ yes.",
+          "a": "have said",
+          "opts": [
+            "say",
+            "said",
+            "had said"
+          ],
+          "ex": "Loại 3: might have + V3."
+        },
+        {
+          "lv": 2,
+          "q": "If I ___ (know) the answer, I would tell you. Sadly, I don't.",
+          "a": "knew",
+          "opts": [],
+          "ex": "Trái với hiện tại → loại 2: quá khứ đơn."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why didn't you come to my party? — B: I didn't know about it. If I ___, I ___.",
+          "a": "had known / would have come",
+          "opts": [
+            "knew / would come",
+            "had known / would come",
+            "would know / would have come"
+          ],
+          "ex": "Cả hai vế đều là chuyện đã qua → loại 3."
+        },
+        {
+          "lv": 3,
+          "q": "A: Are you going out tonight? — B: Maybe. If I ___ early, I ___ you.",
+          "a": "finish / will call",
+          "opts": [
+            "will finish / call",
+            "finished / will call",
+            "finish / would have called"
+          ],
+          "ex": "Có thể xảy ra tối nay → loại 1."
+        },
+        {
+          "lv": 3,
+          "q": "A: Should I text my ex? — B: If I ___ you, I ___ the phone away.",
+          "a": "were / would throw",
+          "opts": [
+            "am / will throw",
+            "were / will throw",
+            "had been / would throw"
+          ],
+          "ex": "Lời khuyên → loại 2: were, would + V."
+        },
+        {
+          "lv": 3,
+          "q": "A: You look exhausted. — B: If my neighbor ___ karaoke until 2 a.m., I ___ fine now.",
+          "a": "hadn't sung / would be",
+          "opts": [
+            "didn't sing / would have been",
+            "hadn't sung / will be",
+            "doesn't sing / would be"
+          ],
+          "ex": "Chuyện đêm qua, kết quả now → Mixed A."
+        },
+        {
+          "lv": 3,
+          "q": "A: He forgot our anniversary again. — B: If he ___ about dates, he ___ it yesterday.",
+          "a": "cared / wouldn't have forgotten",
+          "opts": [
+            "cares / won't forget",
+            "had cared / wouldn't forget",
+            "would care / wouldn't have forgotten"
+          ],
+          "ex": "Tính cách hiện tại, kết quả yesterday → Mixed B."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "If I had time, I would go.",
+          "opts": [
+            "If I would have time, I would go.",
+            "If I have time, I would have gone.",
+            "If I will have time, I will go."
+          ],
+          "ex": "Không dùng will / would trong vế if."
+        },
+        {
+          "lv": 3,
+          "q": "“I didn't bring an umbrella, so I got wet.” = If I ___.",
+          "a": "had brought an umbrella, I wouldn't have got wet",
+          "opts": [
+            "brought an umbrella, I wouldn't get wet",
+            "had brought an umbrella, I would have got wet",
+            "bring an umbrella, I won't get wet"
+          ],
+          "ex": "Chuyện đã qua → loại 3, đảo ngược sự thật."
+        },
+        {
+          "lv": 3,
+          "q": "If I ___ (be) born rich, I would be sleeping right now instead of answering emails.",
+          "a": "had been",
+          "opts": [],
+          "ex": "Sinh ra là chuyện quá khứ, kết quả right now → Mixed A: had been."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "If it rains, I will stay home.",
+          "vi": "Nếu trời mưa thì mình ở nhà."
+        },
+        {
+          "lv": 1,
+          "en": "If I were you, I would take the job.",
+          "vi": "Nếu là bạn thì mình nhận việc đó."
+        },
+        {
+          "lv": 1,
+          "en": "If I miss home, I call my mom.",
+          "vi": "Hễ nhớ nhà là mình gọi cho mẹ."
+        },
+        {
+          "lv": 1,
+          "en": "Call me if you need anything.",
+          "vi": "Cần gì thì gọi mình nhé."
+        },
+        {
+          "lv": 1,
+          "en": "If I had more time, I would travel more.",
+          "vi": "Nếu có nhiều thời gian hơn thì mình sẽ đi du lịch nhiều hơn."
+        },
+        {
+          "lv": 1,
+          "en": "If I had known, I would have told you.",
+          "vi": "Nếu biết thì mình đã nói với bạn rồi."
+        },
+        {
+          "lv": 3,
+          "en": "If I got paid for overthinking, I would be a millionaire by now.",
+          "vi": "Nếu nghĩ nhiều mà được trả tiền thì giờ mình thành triệu phú rồi."
+        },
+        {
+          "lv": 3,
+          "en": "If I had gone to bed earlier, I wouldn't be on my third coffee now.",
+          "vi": "Nếu tối qua ngủ sớm hơn thì giờ mình đâu phải uống tới ly cà phê thứ ba."
+        },
+        {
+          "lv": 3,
+          "en": "If my aunt asks about marriage again, I will ask about her pension.",
+          "vi": "Dì mà hỏi chuyện cưới xin nữa thì mình hỏi lại chuyện lương hưu của dì."
+        },
+        {
+          "lv": 3,
+          "en": "If I weren't so polite, I would have left that meeting an hour ago.",
+          "vi": "Nếu mình không lịch sự thế này thì mình đã bỏ họp ra về từ một tiếng trước rồi."
+        },
+        {
+          "lv": 3,
+          "en": "If we had left on time, we wouldn't have missed the flight.",
+          "vi": "Nếu đi đúng giờ thì tụi mình đã không lỡ chuyến bay."
+        },
+        {
+          "lv": 3,
+          "en": "Unless the salary goes up, my motivation will stay exactly where it is.",
+          "vi": "Lương mà không tăng thì động lực của mình cũng đứng yên tại chỗ."
+        }
+      ]
+    },
+    {
+      "id": "np17",
+      "date": "2026-12-28",
+      "title": "NP17 - Câu ước (wish, if only)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP17 - Câu ước (wish, if only)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Câu ước = nói về điều KHÔNG có thật, hoặc rất khó xảy ra",
+                  "Giống câu điều kiện loại 2, 3: lùi thì về sau một bậc"
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "Ước về hiện tại → dùng quá khứ đơn",
+                  "Ước về quá khứ → dùng quá khứ hoàn thành",
+                  "Ước về tương lai → dùng would",
+                  "Mẹo nhớ: ước điều gì cũng “lùi một bậc” so với thời điểm đang nói"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  "Tiếng Việt chỉ nói “ước gì”, tiếng Anh phải chọn thì theo mốc thời gian của điều ước"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại NP16: loại 2, 3 dùng cùng cách lùi thì"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "WISH (ước)",
+            "c": [
+              {
+                "t": "3.1. Ước về hiện tại",
+                "c": [
+                  "Công thức: S + wish + S + quá khứ đơn",
+                  "Với be dùng were: I wish I were",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I wish I lived closer to home. (Giá mà mình ở gần nhà hơn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.2. Ước về quá khứ",
+                "c": [
+                  "Công thức: S + wish + S + had + V3",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I wish I had studied English earlier. (Giá mà hồi đó mình học tiếng Anh sớm hơn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.3. Ước về tương lai / mong thay đổi",
+                "c": [
+                  "Công thức: S + wish + S + would / could + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I wish it would stop raining. (Giá mà trời tạnh mưa.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Giá mà / ước gì” + điều hiện tại không như mong muốn → wish"
+                ]
+              },
+              {
+                "t": "3.5. Dùng trong Speaking",
+                "c": [
+                  "I wish I could go home for the holidays."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "wish + would dùng khi muốn người khác hoặc sự việc thay đổi, KHÔNG dùng với chính mình"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Chủ ngữ hai vế giống nhau thì dùng could: I wish I could swim better. (KHÔNG: I wish I would swim)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "IF ONLY (giá mà chỉ cần)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "If only + quá khứ đơn (hiện tại)",
+                  "If only + had + V3 (quá khứ)",
+                  "If only + would / could + V (tương lai)"
+                ]
+              },
+              {
+                "t": "4.2. Khi nào dùng?",
+                "c": [
+                  "Giống wish nhưng cảm xúc mạnh hơn, tiếc nuối hơn"
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If only I had more time here. (Giá mà mình có thêm thời gian ở đây.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "If only I had called her earlier. (Giá mà mình gọi cho cô ấy sớm hơn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dùng trong Speaking",
+                "c": [
+                  "If only I could see my family right now."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "WOULD RATHER (thà ... còn hơn)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "Cùng chủ ngữ: S + would rather + V (+ than + V)",
+                  "Khác chủ ngữ, hiện tại: S + would rather + S + quá khứ đơn",
+                  "Khác chủ ngữ, quá khứ: S + would rather + S + had + V3",
+                  {
+                    "t": "Phủ định: would rather not + V: I’d rather not talk about it. (KHÔNG: I’d rather don’t talk)",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I would rather stay in than go out. (Mình thích ở nhà hơn là ra ngoài.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I’d rather you called me later. (Mình muốn bạn gọi sau hơn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.3. Dùng trong Speaking",
+                "c": [
+                  "I’d rather eat at home tonight."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "IT’S TIME (đã đến lúc)",
+            "c": [
+              {
+                "t": "6.1. Công thức",
+                "c": [
+                  "It’s time + S + quá khứ đơn",
+                  "It’s time + to V (nói chung, không nhắm chủ ngữ)",
+                  {
+                    "t": "Dùng quá khứ đơn nhưng nghĩa là BÂY GIỜ: việc này đáng lẽ phải làm rồi. Muốn nói rõ ai mà vẫn dùng to V: It’s time for us to go.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "6.2. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "It’s time we went home. (Đã đến lúc tụi mình về rồi.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "It’s time to go. (Đến giờ đi rồi.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.3. Dùng trong Speaking",
+                "c": [
+                  "It’s time you got some rest."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "AS IF / AS THOUGH (cứ như là)",
+            "c": [
+              {
+                "t": "7.1. Công thức",
+                "c": [
+                  "Không có thật, hiện tại: as if + quá khứ đơn",
+                  "Không có thật, quá khứ: as if + had + V3",
+                  {
+                    "t": "Có thật, có khả năng đúng: as if + thì bình thường (hiện tại đơn, hiện tại hoàn thành...)",
+                    "k": "fix",
+                    "c": [
+                      "Bản gốc chỉ ghi “hiện tại đơn”, nhưng ví dụ bên dưới dùng hiện tại hoàn thành (hasn’t slept, I’ve lived)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "7.2. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "He talks as if he were the boss. (Anh ấy nói như thể là sếp.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "She looks as if she hasn’t slept. (Trông cô ấy như chưa ngủ.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "7.3. Dùng trong Speaking",
+                "c": [
+                  "It feels as if I’ve lived here for years."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "8.1. Chia hiện tại sau wish",
+                "c": [
+                  "I wish I have more time (SAI) → I wish I had more time"
+                ]
+              },
+              {
+                "t": "8.2. Quên were",
+                "c": [
+                  "I wish I was taller (thường gặp khi nói) → I wish I were taller (chuẩn)"
+                ]
+              },
+              {
+                "t": "8.3. Nhầm wish hiện tại và quá khứ",
+                "c": [
+                  "I wish I studied harder last year (SAI) → I wish I had studied harder last year"
+                ]
+              },
+              {
+                "t": "8.4. Dùng wish + would cho chính mình",
+                "c": [
+                  "I wish I would pass (SAI) → I hope I pass"
+                ]
+              },
+              {
+                "t": "8.5. Nhầm wish và hope",
+                "c": [
+                  "hope = hy vọng điều có thể xảy ra, dùng thì thường: I hope you feel better.",
+                  "wish = tiếc vì không có thật, dùng thì lùi: I wish you felt better.",
+                  {
+                    "t": "wish + người + danh từ = lời chúc: I wish you luck. / We wish you a happy new year. Chúc bằng cả câu thì dùng hope: I hope you have a great trip.",
+                    "k": "tip"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "I wish! đứng một mình = ước gì được vậy: “Are you on holiday?” - “I wish!”",
+              "’d trong I’d rather là would, trong I wish I’d known là had",
+              "Từ chối khéo: I wish I could, but ... (Mình cũng muốn lắm, nhưng ...)",
+              "It’s about time! = cuối cùng cũng chịu làm rồi (hơi trách yêu)",
+              "Nói chuyện thường ngày hay dùng like thay as if: He talks like he’s the boss."
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "I wish I ___ more money.",
+          "a": "had",
+          "opts": [
+            "have",
+            "will have",
+            "having"
+          ],
+          "ex": "Ước về hiện tại → quá khứ đơn."
+        },
+        {
+          "lv": 1,
+          "q": "I wish I ___ taller.",
+          "a": "were",
+          "opts": [
+            "am",
+            "be",
+            "will be"
+          ],
+          "ex": "Ước về hiện tại, be → were."
+        },
+        {
+          "lv": 1,
+          "q": "I wish it ___ raining. My clothes have been wet since Monday.",
+          "a": "would stop",
+          "opts": [
+            "stops",
+            "will stop",
+            "stop"
+          ],
+          "ex": "Mong sự việc thay đổi → wish + would + V."
+        },
+        {
+          "lv": 1,
+          "q": "I ___ you feel better soon.",
+          "a": "hope",
+          "opts": [
+            "wish",
+            "would rather",
+            "if only"
+          ],
+          "ex": "Điều có thể xảy ra, dùng thì thường → hope."
+        },
+        {
+          "lv": 1,
+          "q": "If only I ___ closer to home.",
+          "a": "lived",
+          "opts": [
+            "live",
+            "will live",
+            "living"
+          ],
+          "ex": "If only về hiện tại → quá khứ đơn."
+        },
+        {
+          "lv": 1,
+          "q": "I would rather ___ at home tonight.",
+          "a": "stay",
+          "opts": [
+            "to stay",
+            "staying",
+            "stayed"
+          ],
+          "ex": "Cùng chủ ngữ: would rather + V nguyên mẫu."
+        },
+        {
+          "lv": 1,
+          "q": "It's time ___ to bed.",
+          "a": "to go",
+          "opts": [
+            "going",
+            "go",
+            "went"
+          ],
+          "ex": "It's time + to V."
+        },
+        {
+          "lv": 1,
+          "q": "It's time we ___ home.",
+          "a": "went",
+          "opts": [
+            "go",
+            "going",
+            "will go"
+          ],
+          "ex": "It's time + S + quá khứ đơn."
+        },
+        {
+          "lv": 1,
+          "q": "He talks as if he ___ the boss. He started on Tuesday.",
+          "a": "were",
+          "opts": [
+            "be",
+            "being",
+            "will be"
+          ],
+          "ex": "Không có thật → as if + quá khứ, be → were."
+        },
+        {
+          "lv": 1,
+          "q": "I'd rather eat at home ___ go out.",
+          "a": "than",
+          "opts": [
+            "then",
+            "that",
+            "or"
+          ],
+          "ex": "would rather + V + than + V."
+        },
+        {
+          "lv": 1,
+          "q": "I wish I ___ play the guitar.",
+          "a": "could",
+          "opts": [
+            "can",
+            "will",
+            "may"
+          ],
+          "ex": "Ước có khả năng ở hiện tại → could."
+        },
+        {
+          "lv": 1,
+          "q": "I wish I ___ (know) the answer.",
+          "a": "knew",
+          "opts": [],
+          "ex": "Ước về hiện tại → quá khứ đơn: knew."
+        },
+        {
+          "lv": 1,
+          "q": "If only today ___ (be) Friday.",
+          "a": "were/was",
+          "opts": [],
+          "ex": "If only về hiện tại; were là chuẩn, was gặp khi nói."
+        },
+        {
+          "lv": 1,
+          "q": "I would rather ___ (sleep) than go to that meeting.",
+          "a": "sleep",
+          "opts": [],
+          "ex": "would rather + V nguyên mẫu."
+        },
+        {
+          "lv": 2,
+          "q": "I wish I ___ harder last year.",
+          "a": "had studied",
+          "opts": [
+            "studied",
+            "study",
+            "would study"
+          ],
+          "ex": "last year → ước về quá khứ → had + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I wish my neighbor ___ singing at midnight. He won't.",
+          "a": "would stop",
+          "opts": [
+            "will stop",
+            "stops",
+            "had stopped"
+          ],
+          "ex": "Muốn người khác thay đổi → would + V."
+        },
+        {
+          "lv": 2,
+          "q": "I ate the whole cake. If only I ___ it.",
+          "a": "hadn't seen",
+          "opts": [
+            "didn't see",
+            "don't see",
+            "wouldn't see"
+          ],
+          "ex": "Tiếc việc đã qua → had + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I'd rather you ___ me after work, not during the meeting.",
+          "a": "called",
+          "opts": [
+            "call",
+            "to call",
+            "calling"
+          ],
+          "ex": "Khác chủ ngữ, hiện tại → quá khứ đơn."
+        },
+        {
+          "lv": 2,
+          "q": "I'd rather ___ about my salary at dinner.",
+          "a": "not talk",
+          "opts": [
+            "don't talk",
+            "not to talk",
+            "not talking"
+          ],
+          "ex": "Phủ định: would rather not + V."
+        },
+        {
+          "lv": 2,
+          "q": "It's high time you ___ looking for a job, said every aunt at Tet.",
+          "a": "started",
+          "opts": [
+            "start",
+            "to start",
+            "will start"
+          ],
+          "ex": "It's (high) time + S + quá khứ đơn."
+        },
+        {
+          "lv": 2,
+          "q": "She spends money as if she ___ rich. Her bank account disagrees.",
+          "a": "were",
+          "opts": [
+            "had been",
+            "be",
+            "will be"
+          ],
+          "ex": "Không có thật ở hiện tại → were."
+        },
+        {
+          "lv": 2,
+          "q": "I ___ I can come on Friday. I'll check my schedule.",
+          "a": "hope",
+          "opts": [
+            "wish",
+            "would rather",
+            "if only"
+          ],
+          "ex": "Còn khả năng xảy ra → hope + hiện tại."
+        },
+        {
+          "lv": 2,
+          "q": "He looks as if he ___ a ghost. It was just his electricity bill.",
+          "a": "had seen",
+          "opts": [
+            "sees",
+            "would see",
+            "see"
+          ],
+          "ex": "Không có thật, việc xảy ra trước đó → as if + had + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I wish I ___ (not / send) that message last night.",
+          "a": "hadn't sent/had not sent",
+          "opts": [],
+          "ex": "last night → had + V3, phủ định hadn't sent."
+        },
+        {
+          "lv": 3,
+          "q": "A: Can you come to Da Nang with us? — B: I wish I ___, but I have to work.",
+          "a": "could",
+          "opts": [
+            "can",
+            "would",
+            "had"
+          ],
+          "ex": "Từ chối khéo: I wish I could. Không dùng would cho chính mình."
+        },
+        {
+          "lv": 3,
+          "q": "A: How was the exam? — B: Terrible. I wish I ___ more and ___ less.",
+          "a": "had studied / slept",
+          "opts": [
+            "studied / slept",
+            "study / sleep",
+            "would study / sleep"
+          ],
+          "ex": "Bài thi đã xong → had + V3 (had studied and slept)."
+        },
+        {
+          "lv": 3,
+          "q": "A: Do you mind if I smoke? — B: I'd rather you ___.",
+          "a": "didn't",
+          "opts": [
+            "don't",
+            "not",
+            "won't"
+          ],
+          "ex": "Khác chủ ngữ, hiện tại → quá khứ đơn: didn't."
+        },
+        {
+          "lv": 3,
+          "q": "A: I have an interview tomorrow. — B: I ___ you get the job! I ___ you luck.",
+          "a": "hope / wish",
+          "opts": [
+            "wish / hope",
+            "wish / wish",
+            "hope / hope"
+          ],
+          "ex": "hope + câu (có thể xảy ra); wish + người + danh từ = chúc."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is he really a doctor? — B: No, he just talks as if he ___ everything.",
+          "a": "knew",
+          "opts": [
+            "had known",
+            "would know",
+            "know"
+          ],
+          "ex": "Không có thật ở hiện tại → quá khứ đơn."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "I wish I had more free time.",
+          "opts": [
+            "I wish I have more free time.",
+            "I wish I will have more free time.",
+            "I wish I would have more free time."
+          ],
+          "ex": "Ước về hiện tại → quá khứ đơn; không dùng would cho chính mình."
+        },
+        {
+          "lv": 3,
+          "q": "“I didn't buy that house in 2015, and I regret it.” = I wish I ___ it.",
+          "a": "had bought",
+          "opts": [
+            "bought",
+            "would buy",
+            "have bought"
+          ],
+          "ex": "Tiếc việc năm 2015 → had + V3."
+        },
+        {
+          "lv": 3,
+          "q": "A: You told Mom about my ex? — B: Sorry. — A: I'd rather you ___ her.",
+          "a": "hadn't told",
+          "opts": [
+            "don't tell",
+            "wouldn't tell",
+            "not tell"
+          ],
+          "ex": "Việc đã xảy ra, khác chủ ngữ → had + V3."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "I wish I had more time.",
+          "vi": "Ước gì mình có nhiều thời gian hơn."
+        },
+        {
+          "lv": 1,
+          "en": "I wish it would stop raining.",
+          "vi": "Giá mà trời tạnh mưa."
+        },
+        {
+          "lv": 1,
+          "en": "I hope you feel better soon.",
+          "vi": "Mong bạn mau khỏe."
+        },
+        {
+          "lv": 1,
+          "en": "I'd rather stay home tonight.",
+          "vi": "Tối nay mình thích ở nhà hơn."
+        },
+        {
+          "lv": 1,
+          "en": "It's time to go home.",
+          "vi": "Đến giờ về rồi."
+        },
+        {
+          "lv": 1,
+          "en": "If only I could sleep all day.",
+          "vi": "Giá mà mình được ngủ cả ngày."
+        },
+        {
+          "lv": 3,
+          "en": "I wish my salary grew as fast as my to-do list.",
+          "vi": "Ước gì lương mình tăng nhanh như danh sách việc phải làm."
+        },
+        {
+          "lv": 3,
+          "en": "I wish I hadn't checked my bank account before lunch.",
+          "vi": "Giá mà mình đừng xem số dư tài khoản trước bữa trưa."
+        },
+        {
+          "lv": 3,
+          "en": "He gives dating advice as if he weren't single.",
+          "vi": "Anh ấy tư vấn tình cảm cứ như thể mình không độc thân vậy."
+        },
+        {
+          "lv": 3,
+          "en": "I'd rather be alone than explain my life to my relatives.",
+          "vi": "Mình thà ở một mình còn hơn phải giải thích đời mình với họ hàng."
+        },
+        {
+          "lv": 3,
+          "en": "It's time we talked about who keeps eating my yogurt.",
+          "vi": "Đến lúc tụi mình phải nói chuyện xem ai cứ ăn sữa chua của mình rồi."
+        },
+        {
+          "lv": 3,
+          "en": "If only I had said that during the argument, not in the shower.",
+          "vi": "Giá mà mình nói được câu đó lúc đang cãi nhau, chứ không phải lúc đang tắm."
+        }
+      ]
+    },
+    {
+      "id": "np18",
+      "date": "2026-12-31",
+      "title": "NP18 - Mệnh đề quan hệ (xác định, không xác định, rút gọn)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP18 - Mệnh đề quan hệ (xác định, không xác định, rút gọn)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Mệnh đề quan hệ = mệnh đề phụ bổ sung thông tin cho danh từ đứng ngay trước",
+                  {
+                    "t": "Được nối bằng từ quan hệ:",
+                    "c": [
+                      "who",
+                      "whom",
+                      "which",
+                      "that",
+                      "whose",
+                      "where",
+                      "when",
+                      "why"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "Từ quan hệ = “keo dán” nối danh từ với phần giải thích nó",
+                  "Tiếng Việt hay dùng “mà / người / cái” để nối",
+                  "Mẹo nhớ: nhìn danh từ đứng trước là người, vật, nơi chốn hay thời gian để chọn từ"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  "Chọn sai từ quan hệ hoặc thừa tân ngữ là lỗi rất hay gặp"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại NP14 và NP15: V-ing và V3 có mặt trong phần rút gọn mệnh đề"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "ĐẠI TỪ QUAN HỆ (who, whom, which, that, whose)",
+            "c": [
+              {
+                "t": "3.1. WHO (thay người, làm chủ ngữ)",
+                "c": [
+                  "Công thức: người + who + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The instructor who teaches me is strict. (Thầy dạy mình rất nghiêm.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.2. WHOM (thay người, làm tân ngữ)",
+                "c": [
+                  "Công thức: người + whom + S + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The friend whom I met here is Indonesian. (Bạn mình gặp ở đây là người Indonesia.)"
+                    ]
+                  },
+                  {
+                    "t": "whom khá trang trọng. Nói thường ngày hay dùng who hoặc bỏ luôn: The friend (who) I met here is Indonesian.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "3.3. WHICH (thay vật)",
+                "c": [
+                  "Công thức: vật + which + V / S + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The plane which I fly is small. (Chiếc máy bay mình lái rất nhỏ.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.4. THAT (thay người hoặc vật)",
+                "c": [
+                  "Chỉ dùng trong mệnh đề xác định",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The food that she cooks is delicious. (Món cô ấy nấu rất ngon.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.5. WHOSE (sở hữu)",
+                "c": [
+                  "Công thức: danh từ + whose + danh từ + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The student whose bag was lost is upset. (Bạn học sinh mất túi đang rất buồn.)"
+                    ]
+                  },
+                  {
+                    "t": "whose dùng được cho cả vật, và sau danh từ có thể là S + V: a house whose roof is red / the friend whose car I borrowed",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "3.6. Dấu hiệu nhận biết",
+                "c": [
+                  "Trước là người → who / whom",
+                  "Trước là vật → which",
+                  "Có “của” → whose"
+                ]
+              },
+              {
+                "t": "3.7. Dùng trong Speaking",
+                "c": [
+                  "The people who live here are really friendly."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Khi từ quan hệ là tân ngữ, có thể bỏ trong mệnh đề xác định: The food (that) she cooks is good."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "TRẠNG TỪ QUAN HỆ (where, when, why)",
+            "c": [
+              {
+                "t": "4.1. WHERE (thay nơi chốn)",
+                "c": [
+                  "Công thức: nơi chốn + where + S + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The town where I live is very hot. (Thị trấn mình ở rất nóng.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.2. WHEN (thay thời gian)",
+                "c": [
+                  "Công thức: thời gian + when + S + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I remember the day when I left home. (Mình nhớ ngày rời nhà.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.3. WHY (thay lý do)",
+                "c": [
+                  "Công thức: the reason + why + S + V",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "That’s the reason why I called. (Đó là lý do mình gọi.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Sau where / when / why là một câu đầy đủ (có chủ ngữ)",
+                  "Sau who / which thì thiếu chủ ngữ hoặc tân ngữ"
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "This is the place where I train every day."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "XÁC ĐỊNH vs KHÔNG XÁC ĐỊNH",
+            "c": [
+              {
+                "t": "5.1. Mệnh đề xác định",
+                "c": [
+                  {
+                    "t": "Nghĩa: không thể thiếu, vì phải có nó mới biết đang nói ai / cái nào (bản gốc ghi “cần thiếu để biết”)",
+                    "k": "fix"
+                  },
+                  "Không có dấu phẩy",
+                  "Dùng được that",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The man who sits there is my teacher. (Ông ngồi ở đó là thầy mình.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Mệnh đề không xác định",
+                "c": [
+                  "Nghĩa: chỉ thêm thông tin, bỏ đi câu vẫn đủ nghĩa",
+                  "Có dấu phẩy hai bên",
+                  "KHÔNG dùng that",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "My teacher, who is from Jakarta, is very kind. (Thầy mình, người Jakarta, rất tử tế.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.3. Which cả mệnh đề",
+                "c": [
+                  "which thay cả câu đứng trước, luôn có dấu phẩy",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The flight was delayed, which made me late. (Chuyến bay bị trễ, điều làm mình đến muộn.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.4. Cách phân biệt nhanh",
+                "c": [
+                  "Hỏi: bỏ mệnh đề đi có còn biết đang nói ai không? Còn biết → không xác định",
+                  "Tên riêng, my / his / her + danh từ, danh từ duy nhất → thường không xác định"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "My roommate, who is from Bali, cooks really well."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+            "c": [
+              {
+                "t": "6.1. Rút gọn bằng V-ing (chủ động)",
+                "c": [
+                  "Bỏ who / which / that, đổi động từ sang V-ing",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The man who sits there → The man sitting there. (Ông ngồi ở đó.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.2. Rút gọn bằng V3 (bị động)",
+                "c": [
+                  "Bỏ who / which / that + be, giữ V3",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The food which is cooked here → The food cooked here. (Món nấu ở đây.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.3. Rút gọn bằng to V",
+                "c": [
+                  "Dùng sau the first / the last / the only / số thứ tự",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      {
+                        "t": "He was the first person who landed → He was the first person to land. (Anh ấy là người đầu tiên hạ cánh.)",
+                        "k": "fix",
+                        "c": [
+                          "Bản gốc dịch “Anh phải là người đầu tiên hạ cánh”"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.4. Rút gọn bằng cụm danh từ",
+                "c": [
+                  "Khi mệnh đề có be + danh từ, bỏ who is, giữ cụm danh từ",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "My teacher, who is a pilot → My teacher, a pilot."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.5. Dùng trong Speaking",
+                "c": [
+                  "The people living here are friendly."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Chỉ rút gọn được khi từ quan hệ làm chủ ngữ của mệnh đề"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "7.1. Thừa đại từ sau từ quan hệ",
+                "c": [
+                  "The man who he sits there (SAI) → The man who sits there",
+                  {
+                    "t": "Tân ngữ cũng không được lặp lại: The food that she cooks it is good (SAI) → The food that she cooks is good",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "7.2. Chọn sai who / which",
+                "c": [
+                  "The plane who I fly (SAI) → The plane which I fly"
+                ]
+              },
+              {
+                "t": "7.3. Dùng that trong mệnh đề không xác định",
+                "c": [
+                  "My teacher, that is kind (SAI) → My teacher, who is kind"
+                ]
+              },
+              {
+                "t": "7.4. Quên dấu phẩy của mệnh đề không xác định",
+                "c": [
+                  "My roommate who is from Bali cooks well (SAI ý) → My roommate, who is from Bali, cooks well"
+                ]
+              },
+              {
+                "t": "7.5. Nhầm where với which",
+                "c": [
+                  "The town which I live (SAI) → The town where I live",
+                  "The town which I like (ĐÚNG, vì which làm tân ngữ)",
+                  {
+                    "t": "Thêm giới từ in thì which lại đúng: The town which I live in = The town where I live",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "7.6. Rút gọn sai",
+                "c": [
+                  "The food cooking here (SAI) → The food cooked here",
+                  "Chủ động dùng V-ing, bị động dùng V3"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "whose và who’s đọc giống hệt nhau /huːz/: whose = của người đó, who’s = who is / who has",
+              "that trong mệnh đề quan hệ đọc lướt /ðət/, không nhấn",
+              "Mệnh đề không xác định: khi nói phải ngắt hơi ở chỗ có dấu phẩy",
+              "Quên tên đồ vật thì tả: It’s the thing that you use to open bottles.",
+              "Nói chuyện hay bỏ luôn từ quan hệ làm tân ngữ: the guy I told you about, the movie we watched"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "The woman ___ lives next door is a nurse.",
+          "a": "who",
+          "opts": [
+            "which",
+            "whose",
+            "where"
+          ],
+          "ex": "Người, làm chủ ngữ → who."
+        },
+        {
+          "lv": 1,
+          "q": "The phone ___ I bought last week is already broken.",
+          "a": "which",
+          "opts": [
+            "who",
+            "whose",
+            "where"
+          ],
+          "ex": "Vật → which."
+        },
+        {
+          "lv": 1,
+          "q": "This is the café ___ we first met.",
+          "a": "where",
+          "opts": [
+            "which",
+            "who",
+            "whose"
+          ],
+          "ex": "Nơi chốn, sau đó là câu đủ → where."
+        },
+        {
+          "lv": 1,
+          "q": "I remember the day ___ I got my first salary. It was a short day.",
+          "a": "when",
+          "opts": [
+            "where",
+            "who",
+            "whose"
+          ],
+          "ex": "Thời gian → when."
+        },
+        {
+          "lv": 1,
+          "q": "That's the reason ___ I'm late.",
+          "a": "why",
+          "opts": [
+            "which",
+            "where",
+            "who"
+          ],
+          "ex": "the reason → why."
+        },
+        {
+          "lv": 1,
+          "q": "The man ___ car was stolen is very upset.",
+          "a": "whose",
+          "opts": [
+            "who",
+            "which",
+            "whom"
+          ],
+          "ex": "Xe của người đàn ông → whose + danh từ."
+        },
+        {
+          "lv": 1,
+          "q": "The food ___ she cooks is delicious.",
+          "a": "that",
+          "opts": [
+            "who",
+            "where",
+            "whose"
+          ],
+          "ex": "Vật, mệnh đề xác định → that."
+        },
+        {
+          "lv": 1,
+          "q": "My mother, ___ is sixty, goes to the gym more than I do.",
+          "a": "who",
+          "opts": [
+            "that",
+            "which",
+            "whom"
+          ],
+          "ex": "Có dấu phẩy, chỉ người → who, không dùng that."
+        },
+        {
+          "lv": 1,
+          "q": "The man ___ there is my boss. Act busy.",
+          "a": "sitting",
+          "opts": [
+            "sits",
+            "sat",
+            "is sitting"
+          ],
+          "ex": "Rút gọn chủ động → V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "The bread ___ here is really good.",
+          "a": "made",
+          "opts": [
+            "making",
+            "makes",
+            "is made"
+          ],
+          "ex": "Rút gọn bị động → V3."
+        },
+        {
+          "lv": 1,
+          "q": "She was the first person ___.",
+          "a": "to arrive",
+          "opts": [
+            "arrive",
+            "arrived",
+            "arrives"
+          ],
+          "ex": "Sau the first → to V."
+        },
+        {
+          "lv": 1,
+          "q": "The people ___ (live) upstairs are very noisy. (rút gọn)",
+          "a": "living",
+          "opts": [],
+          "ex": "Chủ động → V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "The photos ___ (take) in Hoi An are beautiful. (rút gọn)",
+          "a": "taken",
+          "opts": [],
+          "ex": "Bị động → V3: taken."
+        },
+        {
+          "lv": 1,
+          "q": "He is always the last person ___ (leave) the office.",
+          "a": "to leave",
+          "opts": [],
+          "ex": "Sau the last → to V."
+        },
+        {
+          "lv": 2,
+          "q": "The town ___ I like most is Da Lat.",
+          "a": "which",
+          "opts": [
+            "where",
+            "who",
+            "when"
+          ],
+          "ex": "like thiếu tân ngữ → which, không phải where."
+        },
+        {
+          "lv": 2,
+          "q": "The hotel ___ we stayed last month was very clean.",
+          "a": "where",
+          "opts": [
+            "which",
+            "that",
+            "whose"
+          ],
+          "ex": "Sau đó là câu đủ, không có giới từ in / at → where."
+        },
+        {
+          "lv": 2,
+          "q": "He was late again, ___ surprised nobody.",
+          "a": "which",
+          "opts": [
+            "that",
+            "what",
+            "who"
+          ],
+          "ex": "Thay cả câu đứng trước, có dấu phẩy → which."
+        },
+        {
+          "lv": 2,
+          "q": "Da Nang, ___ is famous for its beaches, is getting crowded.",
+          "a": "which",
+          "opts": [
+            "that",
+            "where",
+            "who"
+          ],
+          "ex": "Tên riêng, có dấu phẩy, thiếu chủ ngữ → which."
+        },
+        {
+          "lv": 2,
+          "q": "The guy ___ I met on the app looks nothing like his photos.",
+          "a": "whom",
+          "opts": [
+            "which",
+            "whose",
+            "where"
+          ],
+          "ex": "Người, làm tân ngữ → whom (nói thường ngày hay dùng who)."
+        },
+        {
+          "lv": 2,
+          "q": "I have a friend ___ mother knows everyone in town.",
+          "a": "whose",
+          "opts": [
+            "who",
+            "whom",
+            "who's"
+          ],
+          "ex": "Mẹ của bạn mình → whose; who's = who is."
+        },
+        {
+          "lv": 2,
+          "q": "The documents ___ by the boss are still wrong.",
+          "a": "signed",
+          "opts": [
+            "signing",
+            "signed who",
+            "were signed"
+          ],
+          "ex": "Rút gọn which were signed → signed."
+        },
+        {
+          "lv": 2,
+          "q": "My roommate, ___, never washes the dishes.",
+          "a": "a chef",
+          "opts": [
+            "is a chef",
+            "who a chef",
+            "that is a chef"
+          ],
+          "ex": "who is a chef rút gọn thành cụm danh từ a chef."
+        },
+        {
+          "lv": 2,
+          "q": "The house ___ I grew up in has been sold.",
+          "a": "which",
+          "opts": [
+            "where",
+            "when",
+            "whose"
+          ],
+          "ex": "Đã có in nên dùng which, không dùng where."
+        },
+        {
+          "lv": 2,
+          "q": "The only person ___ (understand) this printer quit last month. (dùng who)",
+          "a": "who understands/who understood",
+          "opts": [],
+          "ex": "Người, làm chủ ngữ → who + V chia thì."
+        },
+        {
+          "lv": 3,
+          "q": "A: Which one is your brother? — B: The one ___ a red shirt.",
+          "a": "wearing",
+          "opts": [
+            "wears",
+            "worn",
+            "who wearing"
+          ],
+          "ex": "who is wearing rút gọn → wearing."
+        },
+        {
+          "lv": 3,
+          "q": "A: Who's Lan? — B: She's the girl ___ dog ate my homework. True story.",
+          "a": "whose",
+          "opts": [
+            "who",
+            "who's",
+            "which"
+          ],
+          "ex": "Con chó của cô ấy → whose."
+        },
+        {
+          "lv": 3,
+          "q": "A: How was the restaurant? — B: The food ___ was good, but the bill ___ made me cry.",
+          "a": "we ordered / that came after",
+          "opts": [
+            "we ordered it / that came after",
+            "we ordered / came after",
+            "who we ordered / that came after"
+          ],
+          "ex": "Bỏ được từ quan hệ khi làm tân ngữ, không bỏ được khi làm chủ ngữ; không thêm it."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "The man who sits there is my teacher.",
+          "opts": [
+            "The man who he sits there is my teacher.",
+            "The man which sits there is my teacher.",
+            "The man sits there is my teacher."
+          ],
+          "ex": "who đã là chủ ngữ, không thêm he; người không dùng which."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you so happy? — B: My ex, ___ said I would never succeed, just asked me for a job.",
+          "a": "who",
+          "opts": [
+            "that",
+            "which",
+            "whom"
+          ],
+          "ex": "Không xác định, chỉ người, làm chủ ngữ → who."
+        },
+        {
+          "lv": 3,
+          "q": "“The letter which was sent yesterday hasn't arrived.” = The letter ___ hasn't arrived.",
+          "a": "sent yesterday",
+          "opts": [
+            "sending yesterday",
+            "was sent yesterday",
+            "which sent yesterday"
+          ],
+          "ex": "Bị động → bỏ which was, giữ V3."
+        },
+        {
+          "lv": 3,
+          "q": "A: Do you like this city? — B: It's the place ___ I work, but not the place ___ I love.",
+          "a": "where / which",
+          "opts": [
+            "which / where",
+            "where / where",
+            "which / who"
+          ],
+          "ex": "I work là câu đủ → where; love thiếu tân ngữ → which."
+        },
+        {
+          "lv": 3,
+          "q": "Mình chỉ có một người chị. Câu nào đúng? ___",
+          "a": "My sister, who lives in Hue, is a teacher.",
+          "opts": [
+            "My sister who lives in Hue is a teacher.",
+            "My sister, that lives in Hue, is a teacher.",
+            "My sister, which lives in Hue, is a teacher."
+          ],
+          "ex": "Chỉ có một chị nên mệnh đề là thông tin thêm → có dấu phẩy, dùng who."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "This is the place where I work.",
+          "vi": "Đây là chỗ mình làm việc."
+        },
+        {
+          "lv": 1,
+          "en": "The people who live here are very friendly.",
+          "vi": "Người dân ở đây rất thân thiện."
+        },
+        {
+          "lv": 1,
+          "en": "That's the reason why I called.",
+          "vi": "Đó là lý do mình gọi."
+        },
+        {
+          "lv": 1,
+          "en": "The food that she cooks is delicious.",
+          "vi": "Món cô ấy nấu rất ngon."
+        },
+        {
+          "lv": 1,
+          "en": "I have a friend whose father is a pilot.",
+          "vi": "Mình có người bạn có bố là phi công."
+        },
+        {
+          "lv": 1,
+          "en": "The man sitting there is my boss.",
+          "vi": "Người ngồi ở kia là sếp mình."
+        },
+        {
+          "lv": 3,
+          "en": "My boss, who never answers emails, wants a quick reply from me.",
+          "vi": "Sếp mình, người chẳng bao giờ trả lời email, lại muốn mình trả lời thật nhanh."
+        },
+        {
+          "lv": 3,
+          "en": "I'm looking for a job that pays me to stay in bed.",
+          "vi": "Mình đang tìm một công việc trả lương cho mình nằm trên giường."
+        },
+        {
+          "lv": 3,
+          "en": "The meeting was cancelled, which was the best news of the week.",
+          "vi": "Cuộc họp bị hủy, đó là tin vui nhất tuần."
+        },
+        {
+          "lv": 3,
+          "en": "The diet I started on Monday was the first thing to end on Tuesday.",
+          "vi": "Chế độ ăn kiêng mình bắt đầu hôm thứ Hai là thứ đầu tiên kết thúc vào thứ Ba."
+        },
+        {
+          "lv": 3,
+          "en": "I miss the days when my biggest problem was homework.",
+          "vi": "Mình nhớ những ngày mà rắc rối lớn nhất chỉ là bài tập về nhà."
+        },
+        {
+          "lv": 3,
+          "en": "I'm always the last person to leave the party and the first to regret it.",
+          "vi": "Mình luôn là người cuối cùng rời bữa tiệc và là người đầu tiên hối hận."
+        }
+      ]
     }
   ]
 };
