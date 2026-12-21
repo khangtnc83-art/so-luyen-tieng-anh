@@ -6787,6 +6787,2867 @@ window.CONTENT = {
           "vi": "Mình nhiều việc đến mức ly cà phê của mình cũng thấy mệt."
         }
       ]
+    },
+    {
+      "id": "np13",
+      "date": "2026-12-14",
+      "title": "NP13 - Động từ khuyết thiếu (can, could, may, might, should, must, have to)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP13 - Động từ khuyết thiếu (can, could, may, might, should, must, have to)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  {
+                    "t": "Động từ khuyết thiếu (modal verbs) = động từ đứng trước động từ chính để thêm sắc thái:",
+                    "c": [
+                      "khả năng",
+                      "xin phép",
+                      "lời khuyên",
+                      "bắt buộc",
+                      "dự đoán"
+                    ]
+                  },
+                  {
+                    "t": "Các nhóm trong bài:",
+                    "c": [
+                      "can / could",
+                      "may / might",
+                      "should / ought to",
+                      "must / have to / need to",
+                      "would / shall"
+                    ]
+                  },
+                  {
+                    "t": "Ba đặc điểm chung của modal:",
+                    "c": [
+                      "KHÔNG thêm “-s” ở ngôi thứ ba: She can swim",
+                      "Động từ theo sau là nguyên mẫu KHÔNG có to: can go",
+                      "Phủ định thêm not trực tiếp, nghi vấn đảo lên trước chủ ngữ: Can I ...? / I can’t ..."
+                    ]
+                  },
+                  "Ba cụm ought to, have to, need to là bán modal: có to và (have to, need to) dùng do trong phủ định, nghi vấn"
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "Modal = “gia vị” thêm thái động của người nói lên động từ chính",
+                  "can = làm được / được phép",
+                  "may / might = có lẽ",
+                  "should = nên",
+                  "must = phải, hoặc chắc là",
+                  "would / shall = lịch sự, đề nghị",
+                  "Mẹo nhớ: could / might / would là bản “mềm” và lịch sự hơn của can / may / will"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  {
+                    "t": "Cùng một câu, đổi modal là đổi hẳn nghĩa:",
+                    "c": [
+                      "You must go = bạn phải đi",
+                      "You should go = bạn nên đi",
+                      "You may go = bạn được phép đi"
+                    ]
+                  },
+                  "Tiếng Việt dùng các chữ “phải / nên / có thể / được” rất nhiều nghĩa, tiếng Anh phải chọn đúng modal theo ý",
+                  "Lỗi kinh điển: mustn’t và don’t have to có nghĩa trái ngược nhau (xem mục 8)"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại bài đuôi s / es: modal KHÔNG thêm “-s” (She can, KHÔNG phải She cans)",
+                  "Nhớ lại bài hiện tại đơn: have to lại chia theo ngôi (He has to go), còn must thì không",
+                  "Nhớ lại bài NP12: too ... to nghĩa là quá nên KHÔNG thể, gần với can’t"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "CAN / COULD (làm được, xin phép)",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "(+) S + can / could + V",
+                  "(-) S + can’t / cannot / couldn’t + V",
+                  "(?) Can / Could + S + V?",
+                  "Động từ theo sau là nguyên mẫu, KHÔNG có to: can fly",
+                  "could = quá khứ của can khi nói về khả năng chung: I could swim when I was five."
+                ]
+              },
+              {
+                "t": "3.2. Khi nào dùng?",
+                "c": [
+                  "can = khả năng, làm được: I can fly a small plane.",
+                  "can = xin phép, cho phép (thân mật): Can I sit here?",
+                  "could = khả năng chung trong quá khứ: I could run 5 km easily.",
+                  "could = nhờ vả hay xin phép lịch sự hơn can: Could you open the window?",
+                  "could = có thể xảy ra (khả năng thấp hơn): It could rain later."
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  "I can fly the trainer plane on my own now. (Giờ mình tự lái được chiếc máy bay tập rồi.)",
+                  "Can I use your phone to call home? (Cho mình mượn điện thoại gọi về nhà được không?)",
+                  "Could you speak a bit slower, please? (Thầy nói chậm hơn một chút được không ạ?)",
+                  "I couldn’t sleep because of the heat. (Mình không ngủ được vì nóng.)"
+                ]
+              },
+              {
+                "t": "3.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “có thể / biết / làm được” → can",
+                  "“Cho mình ... được không?” → Can / Could I ...?",
+                  "“Bạn ... giúp mình được không?” → Can / Could you ...?",
+                  "Mốc quá khứ chung + “hồi đó làm được” → could"
+                ]
+              },
+              {
+                "t": "3.5. Dùng trong Speaking",
+                "c": [
+                  "Can you help me with this checklist?",
+                  "Could I ask you a question about the briefing?",
+                  "I can’t sleep well here yet, but I’m getting used to it."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "can’t = không thể, hoặc không được phép tùy ngữ cảnh:",
+                    "c": [
+                      "I can’t fly in this storm.",
+                      "You can’t park here."
+                    ]
+                  },
+                  "cannot viết liền. can not (tách rời) rất hiếm"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  {
+                    "t": "Một việc đã làm được trong MỘT LẦN cụ thể ở quá khứ thì dùng was / were able to, KHÔNG dùng could:",
+                    "c": [
+                      "I was able to land smoothly yesterday."
+                    ]
+                  },
+                  "Phủ định thì couldn’t dùng được: I couldn’t land yesterday."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "MAY / MIGHT (có thể, có lẽ)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "(+) S + may / might + V",
+                  "(-) S + may not / might not + V",
+                  "(?) May I + V? (xin phép, trang trọng)",
+                  "Động từ theo sau là nguyên mẫu, KHÔNG có to: may go"
+                ]
+              },
+              {
+                "t": "4.2. Khi nào dùng?",
+                "c": [
+                  "may = có thể, khả năng khoảng một nửa: It may rain.",
+                  "might = có thể, khả năng thấp hơn: It might rain, but I doubt it.",
+                  "may = xin phép, cho phép (trang trọng): May I come in?",
+                  "Cả hai nói về hiện tại hoặc tương lai, might KHÔNG phải quá khứ của may"
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  "It may rain this afternoon, so we may not fly. (Chiều nay có thể mưa nên chắc tụi mình không bay.)",
+                  "I might call home tonight if I’m not too tired. (Tối nay mình có thể gọi về nhà nếu không quá mệt.)",
+                  "May I borrow your headset? (Cho mình mượn tai nghe được không ạ?)",
+                  "He might be in the simulator room. (Có thể anh ấy đang ở phòng mô phỏng.)"
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “có thể / có lẽ / biết đâu” (đoán, chưa chắc) → may / might",
+                  "“Xin phép ... ạ” trang trọng → May I ...?",
+                  "Đi kèm perhaps hoặc maybe: Maybe it may rain? không cần dùng cùng lúc, chỉ chọn một"
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "I might go to Bali this weekend if the weather is good.",
+                  "It may take a few weeks to get used to the food.",
+                  "May I ask a question?"
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "maybe và may be khác nhau:",
+                    "c": [
+                      "maybe (một từ) = có lẽ, đứng đầu câu: Maybe it will rain.",
+                      "may be (hai từ) = modal + be: It may be true."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "might + xin phép rất trang trọng và hiếm (Might I ...?), nói thì dùng May I hoặc Could I"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "SHOULD / OUGHT TO (nên)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "(+) S + should / ought to + V",
+                  "(-) S + shouldn’t / ought not to + V",
+                  "(?) Should + S + V?",
+                  "should + động từ nguyên mẫu, KHÔNG có to",
+                  "ought to LUÔN có to"
+                ]
+              },
+              {
+                "t": "5.2. Khi nào dùng?",
+                "c": [
+                  "should = lời khuyên, ý kiến cá nhân: You should rest more.",
+                  "should = điều hợp lý, đáng mong đợi: The flight should arrive at nine.",
+                  "ought to = giống should nhưng nghe hơi trang trọng, nhấn đạo lý hơn",
+                  "Hỏi xin lời khuyên: What should I do?"
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "You should call your family more often. = Bạn nên gọi về nhà thường xuyên hơn. (bản gốc dịch You là “Mình”)",
+                    "k": "fix"
+                  },
+                  "I shouldn’t skip breakfast before a flight. (Mình không nên bỏ bữa sáng trước giờ bay.)",
+                  "We ought to check the weather first. (Tụi mình nên kiểm tra thời tiết trước.)",
+                  "Should I tell the instructor about it? (Mình có nên nói với thầy về chuyện này không?)"
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “nên / không nên / chắc là sẽ” → should",
+                  "“Bạn thấy mình có nên ... không?” → Should I ...?",
+                  "Đi kèm I think / I don’t think / In my opinion"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "I think you should try the local food, it’s really good.",
+                  "What should I do if I miss home too much?",
+                  "You shouldn’t worry, it’s normal at the start."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "I think ... should: phủ định đặt ở mệnh đề đầu:",
+                    "c": [
+                      "I don’t think you should go. (ĐÚNG)",
+                      "I think you shouldn’t go. (nghe lạ)",
+                      {
+                        "t": "I think you shouldn’t go không sai ngữ pháp, chỉ là người bản xứ hay nói I don’t think you should go hơn",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  "Hỏi lời khuyên lịch sự: Do you think I should ...?"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "ought to ít dùng ở dạng phủ định và nghi vấn, nên nói thì ưu tiên should",
+                  "should còn mang nghĩa “chắc là” khi nói dự đoán: He should be there by now."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "MUST / HAVE TO / NEED TO (phải, cần)",
+            "c": [
+              {
+                "t": "6.1. Công thức",
+                "c": [
+                  "(+) S + must + V",
+                  "(+) S + have to / has to + V",
+                  "(+) S + need to + V",
+                  "(-) S + mustn’t + V",
+                  "(-) S + don’t / doesn’t have to + V",
+                  "(-) S + don’t / doesn’t need to + V",
+                  "(?) Do / Does + S + have to / need to + V?",
+                  "(?) Must + S + V? (rất trang trọng, ít dùng)",
+                  "must là modal thật: không thêm s, không chia thì. have to và need to chia như động từ thường"
+                ]
+              },
+              {
+                "t": "6.2. Khi nào dùng?",
+                "c": [
+                  "must = bắt buộc từ chính người nói (cảm giác của mình): I must call my mom tonight.",
+                  "must = suy đoán chắc chắn: You must be tired after the flight.",
+                  "have to = bắt buộc từ quy định, hoàn cảnh bên ngoài: We have to wear a seatbelt.",
+                  "need to = cần làm gì đó: I need to renew my visa."
+                ]
+              },
+              {
+                "t": "6.3. Ví dụ",
+                "c": [
+                  "I must remember to call home tonight. (Mình phải nhớ gọi về nhà tối nay.)",
+                  "We have to pass the medical check before flying. (Tụi mình phải qua kiểm tra sức khỏe trước khi bay.)",
+                  "You must be homesick, you’ve been quiet all day. (Chắc là nhớ nhà rồi, cả ngày nay im re.)",
+                  "Do we have to wear uniforms at the airfield? (Ở sân bay tụi mình có phải mặc đồng phục không?)"
+                ]
+              },
+              {
+                "t": "6.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “phải” + do quy định, luật, nội quy → have to",
+                  "“Phải” + do mình tự thấy cần → must",
+                  "“Chắc chắn là / chắc là” → must be",
+                  "“Cần phải / cần” → need to"
+                ]
+              },
+              {
+                "t": "6.5. Dùng trong Speaking",
+                "c": [
+                  "I have to get up at five tomorrow for the first flight.",
+                  "You don’t have to come, it’s totally up to you.",
+                  "I need to buy some more mosquito spray."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "must không có quá khứ riêng, quá khứ dùng had to: I had to wait for two hours.",
+                  "Tương lai dùng will have to: I’ll have to move to a new dorm.",
+                  "need to có hai kiểu: need to + V (động từ thường), need + V (modal, chỉ dùng phủ định, nghi vấn: You needn’t go.)"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Chắc chắn dự đoán chỉ dùng must, KHÔNG dùng have to: He must be at the airfield. (KHÔNG: He has to be ...)",
+                  "Phủ định của must (suy đoán) là can’t, KHÔNG phải mustn’t: That can’t be true."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "WOULD / SHALL (lịch sự, đề nghị)",
+            "c": [
+              {
+                "t": "7.1. Công thức",
+                "c": [
+                  "(+) S + would + V",
+                  "(?) Would you + V ...? / Would you like + N / to V?",
+                  "(?) Shall I / we + V ...?",
+                  "would và shall đều là modal thật: không thêm s, theo sau là động từ nguyên mẫu KHÔNG có to"
+                ]
+              },
+              {
+                "t": "7.2. Khi nào dùng?",
+                "c": [
+                  "would = nhờ vả lịch sự: Would you mind helping me?",
+                  "would = mời, đề nghị lịch sự: Would you like some tea?",
+                  "would = thói quen quá khứ: When I was little, I would visit my grandma every summer.",
+                  {
+                    "t": "would chỉ dùng cho hành động lặp lại. Trạng thái (live, have, be, know...) thì dùng used to: I used to live in Hue. (KHÔNG: I would live in Hue)",
+                    "k": "tip"
+                  },
+                  "would = điều giả định (câu điều kiện): I would go home if I could.",
+                  "shall = đề nghị, rủ rê (chỉ đi với I hoặc we): Shall we have lunch?",
+                  "shall = hỏi ý kiến: What shall I wear?"
+                ]
+              },
+              {
+                "t": "7.3. Ví dụ",
+                "c": [
+                  "Would you like some water before we start? (Bạn có muốn uống nước trước khi tụi mình bắt đầu không?)",
+                  "Would you mind closing the door? (Bạn đóng giúp mình cửa được không?)",
+                  "Shall we go to the market after class? (Sau giờ học tụi mình đi chợ nhé?)",
+                  "I would call my family every day if the signal were better. (Nếu sóng tốt hơn thì mình sẽ gọi về nhà mỗi ngày.)"
+                ]
+              },
+              {
+                "t": "7.4. Dấu hiệu nhận biết",
+                "c": [
+                  "“Bạn có muốn ... không?” lịch sự → Would you like ...?",
+                  "“Bạn vui lòng ... được không?” → Would you mind ...? / Would you ...?",
+                  "“Mình ... nhé?” (rủ, đề nghị) → Shall I / we ...?",
+                  "Có if ở mệnh đề kia → would (điều giả định)",
+                  {
+                    "t": "Chỉ dùng would khi giả định không thật (If I had time, I would go). Việc có thể xảy ra thật thì dùng will: If it rains, I will stay home.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "7.5. Dùng trong Speaking",
+                "c": [
+                  "Would you like to join us for dinner?",
+                  "Shall we start with the pre-flight checklist?",
+                  "I’d love to, but I have a lesson tomorrow."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "‘d là viết tắt của would hoặc had, nhìn động từ theo sau để biết: I’d go (would go) / I’d gone (had gone)",
+                  "Would you mind + V-ing: Would you mind waiting a minute?"
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  "shall ngày nay chủ yếu xuất hiện trong lời đề nghị Shall I / we ...? hoặc văn bản pháp lý",
+                  "Nói thường ngày dùng Should we ...? hoặc Let’s ... thay vì Shall we ... cũng được"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "PHÂN BIỆT CÁC CẶP DỄ NHẦM",
+            "c": [
+              {
+                "t": "8.1. MUST vs HAVE TO",
+                "c": [
+                  {
+                    "t": "must",
+                    "c": [
+                      "Nghĩa: phải, do chính người nói cảm thấy cần",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I must study harder. (Mình phải học chăm hơn, tự mình thấy vậy.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "have to",
+                    "c": [
+                      "Nghĩa: phải, do quy định hoặc hoàn cảnh bên ngoài",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I have to wear a headset in the cockpit. (Quy định bắt đeo.)"
+                        ]
+                      }
+                    ]
+                  },
+                  "Mẹo nhớ: must = “trong lòng mình bảo phải”, have to = “người ngoài bảo phải”",
+                  "Quá khứ và tương lai: must không có, dùng had to / will have to"
+                ]
+              },
+              {
+                "t": "8.2. MUSTN’T vs DON’T HAVE TO",
+                "c": [
+                  {
+                    "t": "mustn’t",
+                    "c": [
+                      "Nghĩa: CẤM, không được phép",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You mustn’t smoke near the fuel tank. (Cấm hút thuốc gần bình xăng.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "don’t have to",
+                    "c": [
+                      "Nghĩa: KHÔNG CẦN, muốn làm thì làm",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You don’t have to come early. (Không cần đến sớm, đến cũng được.)"
+                        ]
+                      }
+                    ]
+                  },
+                  "Mẹo nhớ: mustn’t = đèn đỏ (cấm), don’t have to = đèn xanh nhưng không bắt buộc"
+                ]
+              },
+              {
+                "t": "8.3. CAN’T vs MUSTN’T",
+                "c": [
+                  {
+                    "t": "can’t",
+                    "c": [
+                      "Nghĩa: không thể (khả năng) hoặc không được phép (quy định chung)",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You can’t park here. (Chỗ này không đậu được.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "mustn’t",
+                    "c": [
+                      "Nghĩa: cấm, nhấn mạnh quy định hay lời cảnh báo",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You mustn’t tell anyone. (Tuyệt đối không được nói với ai.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Suy đoán chắc chắn là không: dùng can’t, KHÔNG dùng mustn’t",
+                    "c": [
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "He can’t be at home, his lights are off. (Anh ấy chắc chắn không ở nhà.)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "8.4. CAN vs COULD vs MAY (xin phép)",
+                "c": [
+                  {
+                    "t": "can",
+                    "c": [
+                      "Nghĩa: xin phép thân mật",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "Can I sit here? (Mình ngồi đây được không?)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "could",
+                    "c": [
+                      "Nghĩa: xin phép lịch sự hơn",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "Could I borrow your pen? (Cho mình mượn bút được không ạ?)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "may",
+                    "c": [
+                      "Nghĩa: xin phép trang trọng nhất",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "May I come in? (Cho phép tôi vào ạ?)"
+                        ]
+                      }
+                    ]
+                  },
+                  "Mẹo nhớ: can < could < may, càng về sau càng trang trọng"
+                ]
+              },
+              {
+                "t": "8.5. SHOULD vs MUST",
+                "c": [
+                  {
+                    "t": "should",
+                    "c": [
+                      "Nghĩa: nên, lời khuyên (không làm cũng không sao)",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You should sleep earlier. (Nên ngủ sớm hơn.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "must",
+                    "c": [
+                      "Nghĩa: phải, bắt buộc hoặc rất cần",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You must sleep before the exam flight. (Phải ngủ trước chuyến bay thi.)"
+                        ]
+                      }
+                    ]
+                  },
+                  "Mẹo nhớ: should = bạn bè khuyên, must = thầy / luật yêu cầu"
+                ]
+              },
+              {
+                "t": "8.6. MAY vs MIGHT (khả năng)",
+                "c": [
+                  {
+                    "t": "may",
+                    "c": [
+                      "Nghĩa: có thể, khả năng khoảng 50%",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "It may rain tonight. (Tối nay có thể mưa.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "might",
+                    "c": [
+                      "Nghĩa: có thể, khả năng thấp hơn",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "It might rain, but the sky is clear. (Có thể mưa nhưng trời đang quang.)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "8.7. NEED TO vs NEEDN’T vs DON’T NEED TO",
+                "c": [
+                  {
+                    "t": "need to",
+                    "c": [
+                      "Nghĩa: cần phải làm",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I need to study tonight. (Tối nay mình cần học.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "needn’t / don’t need to",
+                    "c": [
+                      "Nghĩa: không cần",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "You needn’t wait for me. (Không cần chờ mình đâu.)"
+                        ]
+                      }
+                    ]
+                  },
+                  "needn’t (modal) + V thường dùng văn viết Anh Anh. don’t need to dùng phổ biến hơn khi nói"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "9.1. Thêm “to” sau modal",
+                "c": [
+                  "I can to swim (SAI) → I can swim",
+                  "She must to go (SAI) → She must go",
+                  "Ngoại lệ: ought to, have to, need to vốn đã có to"
+                ]
+              },
+              {
+                "t": "9.2. Thêm “-s” cho modal ở ngôi thứ ba",
+                "c": [
+                  "He cans fly (SAI) → He can fly",
+                  "She musts study (SAI) → She must study",
+                  "Ngoại lệ: have to chia theo ngôi: He has to go"
+                ]
+              },
+              {
+                "t": "9.3. Chia thì sau modal",
+                "c": [
+                  "She can goes (SAI) → She can go",
+                  "You should to rest (SAI) → You should rest",
+                  "Sau modal luôn là động từ nguyên mẫu"
+                ]
+              },
+              {
+                "t": "9.4. Hai modal đi liền nhau",
+                "c": [
+                  "I will can go (SAI) → I will be able to go",
+                  "You should must (SAI) → chọn một modal",
+                  "Cần hai nghĩa thì dùng be able to, have to cho phần cần chia thì"
+                ]
+              },
+              {
+                "t": "9.5. Dùng must cho quá khứ",
+                "c": [
+                  "I must go yesterday (SAI) → I had to go yesterday",
+                  "Tương lai: I will have to go"
+                ]
+              },
+              {
+                "t": "9.6. Nhầm mustn’t với don’t have to",
+                "c": [
+                  "You mustn’t come early (SAI nếu ý là không cần) → You don’t have to come early",
+                  "Cấm thật sự mới dùng mustn’t"
+                ]
+              },
+              {
+                "t": "9.7. Dịch thẳng “có thể” tiếng Việt",
+                "c": [
+                  "Tiếng Việt “có thể” gom cả khả năng, xin phép, dự đoán, tiếng Anh phải tách: can / could / may / might",
+                  "Xin phép lịch sự dùng Could I / May I, đừng dùng I can ... ?"
+                ]
+              },
+              {
+                "t": "9.8. Dùng did sai với modal",
+                "c": [
+                  "Did you can swim? (SAI) → Could you swim?",
+                  "Modal tự đảo lên đầu câu, không mượn do / does / did",
+                  "Ngoại lệ: have to và need to cần do: Do you have to go?"
+                ]
+              },
+              {
+                "t": "9.9. Phát âm mustn’t",
+                "c": [
+                  {
+                    "t": "Chữ t đầu tiên (của must) là âm câm: /ˈmʌsnt/ (bản gốc ghi: “Chữ t đầu âm “t” thứ hai im”)",
+                    "k": "fix"
+                  },
+                  "Nghe kỹ để không nhầm với must"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "Trả lời câu Could I ...? thì dùng can: “Could I use your phone?” - “Sure, you can.” (KHÔNG: Yes, you could)",
+              "can và can’t nghe rất giống nhau: can đọc lướt /kən/, can’t đọc rõ và nhấn mạnh /kɑːnt/ hoặc /kænt/",
+              "have to đọc là /ˈhæftə/, has to đọc là /ˈhæstə/",
+              "Would you mind ...? nghĩa là “bạn có phiền không”, nên đồng ý thì trả lời No, not at all. (không phải Yes)",
+              "Muốn khuyên nhẹ nhàng: Maybe you should ... nghe mềm hơn You must ..."
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "She ___ speak three languages, but she can't say no to her boss.",
+          "a": "can",
+          "opts": [
+            "cans",
+            "can to",
+            "is can"
+          ],
+          "ex": "can không thêm -s, không có to."
+        },
+        {
+          "lv": 1,
+          "q": "You ___ drink more water. That's your fifth coffee today.",
+          "a": "should",
+          "opts": [
+            "should to",
+            "shoulds",
+            "ought"
+          ],
+          "ex": "should + V nguyên mẫu; ought phải có to."
+        },
+        {
+          "lv": 1,
+          "q": "___ you open the window, please?",
+          "a": "Could",
+          "opts": [
+            "May",
+            "Should",
+            "Shall"
+          ],
+          "ex": "Nhờ vả lịch sự: Could you ...?"
+        },
+        {
+          "lv": 1,
+          "q": "I ___ swim when I was five.",
+          "a": "could",
+          "opts": [
+            "can",
+            "may",
+            "must"
+          ],
+          "ex": "Khả năng chung trong quá khứ → could."
+        },
+        {
+          "lv": 1,
+          "q": "He ___ to work on Saturdays. His boss calls it teamwork.",
+          "a": "has",
+          "opts": [
+            "must",
+            "have",
+            "should"
+          ],
+          "ex": "have to chia theo ngôi: he has to."
+        },
+        {
+          "lv": 1,
+          "q": "It ___ rain later, so take a raincoat.",
+          "a": "might",
+          "opts": [
+            "mights",
+            "might to",
+            "maybe"
+          ],
+          "ex": "might + V nguyên mẫu; maybe không đứng ở vị trí này."
+        },
+        {
+          "lv": 1,
+          "q": "We ___ wait for two hours yesterday.",
+          "a": "had to",
+          "opts": [
+            "must",
+            "have to",
+            "must to"
+          ],
+          "ex": "Quá khứ của must / have to là had to."
+        },
+        {
+          "lv": 1,
+          "q": "You don't ___ to come early. The meeting never starts on time.",
+          "a": "have",
+          "opts": [
+            "must",
+            "has",
+            "should"
+          ],
+          "ex": "don't have to = không cần."
+        },
+        {
+          "lv": 1,
+          "q": "___ you like some tea?",
+          "a": "Would",
+          "opts": [
+            "Do",
+            "Could",
+            "Should"
+          ],
+          "ex": "Mời lịch sự: Would you like ...?"
+        },
+        {
+          "lv": 1,
+          "q": "You must ___ tired after such a long day.",
+          "a": "be",
+          "opts": [
+            "are",
+            "being",
+            "to be"
+          ],
+          "ex": "must + be = chắc là."
+        },
+        {
+          "lv": 1,
+          "q": "___ we have lunch? I'm starving.",
+          "a": "Shall",
+          "opts": [
+            "Would",
+            "Ought",
+            "Must to"
+          ],
+          "ex": "Rủ rê: Shall we ...?"
+        },
+        {
+          "lv": 1,
+          "q": "She can ___ (cook) very well, but she never does the dishes.",
+          "a": "cook",
+          "opts": [],
+          "ex": "Sau modal là V nguyên mẫu."
+        },
+        {
+          "lv": 1,
+          "q": "Lan ___ (have to) get up at five every day.",
+          "a": "has to",
+          "opts": [],
+          "ex": "Ngôi thứ ba số ít → has to."
+        },
+        {
+          "lv": 1,
+          "q": "You ought ___ call your mother more often.",
+          "a": "to",
+          "opts": [],
+          "ex": "ought to luôn có to."
+        },
+        {
+          "lv": 2,
+          "q": "You ___ smoke here. There's a big red sign behind you.",
+          "a": "mustn't",
+          "opts": [
+            "don't have to",
+            "needn't",
+            "might not"
+          ],
+          "ex": "mustn't = cấm."
+        },
+        {
+          "lv": 2,
+          "q": "Tomorrow is a holiday, so I ___ get up early. My body will wake up at six anyway.",
+          "a": "don't have to",
+          "opts": [
+            "mustn't",
+            "can't",
+            "haven't to"
+          ],
+          "ex": "don't have to = không cần."
+        },
+        {
+          "lv": 2,
+          "q": "He ___ be at home. His lights are off and his motorbike is gone.",
+          "a": "can't",
+          "opts": [
+            "mustn't",
+            "doesn't have to",
+            "must"
+          ],
+          "ex": "Suy đoán chắc chắn là không → can't be."
+        },
+        {
+          "lv": 2,
+          "q": "___ it will rain, so let's stay in and order food.",
+          "a": "Maybe",
+          "opts": [
+            "May be",
+            "Might",
+            "May"
+          ],
+          "ex": "maybe (một từ) đứng đầu câu = có lẽ."
+        },
+        {
+          "lv": 2,
+          "q": "I'm afraid I ___ come to the party next week.",
+          "a": "won't be able to",
+          "opts": [
+            "won't can",
+            "will not can",
+            "can't to"
+          ],
+          "ex": "Không ghép hai modal → will be able to."
+        },
+        {
+          "lv": 2,
+          "q": "Did you ___ work last weekend?",
+          "a": "have to",
+          "opts": [
+            "must",
+            "had to",
+            "has to"
+          ],
+          "ex": "Did + S + have to + V?"
+        },
+        {
+          "lv": 2,
+          "q": "The traffic was awful, but I ___ get to the airport on time.",
+          "a": "was able to",
+          "opts": [
+            "could",
+            "can",
+            "must"
+          ],
+          "ex": "Làm được trong một lần cụ thể ở quá khứ → was able to."
+        },
+        {
+          "lv": 2,
+          "q": "Would you mind ___ the door?",
+          "a": "closing",
+          "opts": [
+            "to close",
+            "close",
+            "closed"
+          ],
+          "ex": "Would you mind + V-ing."
+        },
+        {
+          "lv": 2,
+          "q": "I don't think you ___ text your ex at 2 a.m.",
+          "a": "should",
+          "opts": [
+            "shouldn't",
+            "ought",
+            "must to"
+          ],
+          "ex": "Phủ định đặt ở I don't think, vế sau dùng should."
+        },
+        {
+          "lv": 2,
+          "q": "My phone died, so I ___ (must) borrow a stranger's charger last night.",
+          "a": "had to",
+          "opts": [],
+          "ex": "must không có quá khứ → had to."
+        },
+        {
+          "lv": 3,
+          "q": "A: I haven't slept for two days. — B: You ___ be exhausted. Go home.",
+          "a": "must",
+          "opts": [
+            "have to",
+            "can",
+            "mustn't"
+          ],
+          "ex": "Suy đoán chắc chắn → must be, không dùng have to."
+        },
+        {
+          "lv": 3,
+          "q": "A: ___ I bring anything to the party? — B: No, you ___. Just bring yourself.",
+          "a": "Should / don't have to",
+          "opts": [
+            "Must / mustn't",
+            "Would / can't",
+            "Should / mustn't"
+          ],
+          "ex": "Không cần mang → don't have to; mustn't là cấm."
+        },
+        {
+          "lv": 3,
+          "q": "A: Is Minh coming tonight? — B: I'm not sure. He ___ be working late.",
+          "a": "might",
+          "opts": [
+            "must",
+            "can",
+            "has to"
+          ],
+          "ex": "I'm not sure → might = có thể."
+        },
+        {
+          "lv": 3,
+          "q": "A: My soup is cold. — B: That ___ be right. It left the kitchen a minute ago.",
+          "a": "can't",
+          "opts": [
+            "mustn't",
+            "needn't",
+            "doesn't have to"
+          ],
+          "ex": "That can't be right = không thể nào."
+        },
+        {
+          "lv": 3,
+          "q": "A: Can I tell your sister? — B: No! You ___ tell her. She ___ keep a secret.",
+          "a": "mustn't / can't",
+          "opts": [
+            "don't have to / mustn't",
+            "needn't / can't",
+            "mustn't / doesn't have to"
+          ],
+          "ex": "mustn't = cấm; can't = không có khả năng."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "He has to work on Sunday.",
+          "opts": [
+            "He must to work on Sunday.",
+            "He have to work on Sunday.",
+            "He musts work on Sunday."
+          ],
+          "ex": "must không có to, không thêm -s; have to chia theo ngôi."
+        },
+        {
+          "lv": 3,
+          "q": "A: Could I use your phone? — B: Sure, you ___.",
+          "a": "can",
+          "opts": [
+            "could",
+            "might",
+            "would"
+          ],
+          "ex": "Hỏi bằng could, cho phép thì trả lời bằng can."
+        },
+        {
+          "lv": 3,
+          "q": "When I was a student, I ___ eat instant noodles every night. Now I have a job, and I still do.",
+          "a": "would",
+          "opts": [
+            "should",
+            "may",
+            "must"
+          ],
+          "ex": "Thói quen lặp lại trong quá khứ → would."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "Can you help me for a minute?",
+          "vi": "Bạn giúp mình một chút được không?"
+        },
+        {
+          "lv": 1,
+          "en": "You should get some sleep.",
+          "vi": "Bạn nên ngủ một chút đi."
+        },
+        {
+          "lv": 1,
+          "en": "I have to work on Saturday.",
+          "vi": "Thứ Bảy mình phải đi làm."
+        },
+        {
+          "lv": 1,
+          "en": "It might rain this afternoon.",
+          "vi": "Chiều nay có thể mưa."
+        },
+        {
+          "lv": 1,
+          "en": "Would you like some coffee?",
+          "vi": "Bạn uống cà phê không?"
+        },
+        {
+          "lv": 1,
+          "en": "Could you speak more slowly, please?",
+          "vi": "Bạn nói chậm hơn một chút được không?"
+        },
+        {
+          "lv": 3,
+          "en": "You don't have to finish everything today. That's what tomorrow is for.",
+          "vi": "Không cần làm xong hết hôm nay đâu. Ngày mai sinh ra để làm gì."
+        },
+        {
+          "lv": 3,
+          "en": "I must be getting old, because I was happy to stay home on Friday night.",
+          "vi": "Chắc mình già rồi, vì tối thứ Sáu được ở nhà mà mình thấy vui."
+        },
+        {
+          "lv": 3,
+          "en": "You mustn't tell my mom how much this bag cost.",
+          "vi": "Tuyệt đối không được nói với mẹ mình cái túi này bao nhiêu tiền."
+        },
+        {
+          "lv": 3,
+          "en": "I had to smile at my boss for eight hours, so my face is tired.",
+          "vi": "Mình phải cười với sếp suốt tám tiếng nên mỏi hết cả mặt."
+        },
+        {
+          "lv": 3,
+          "en": "I might go to the gym tonight, but we both know I won't.",
+          "vi": "Tối nay có thể mình sẽ đi tập, nhưng cả hai ta đều biết là không."
+        },
+        {
+          "lv": 3,
+          "en": "He can't be busy. He has liked three of my photos in the last hour.",
+          "vi": "Anh ấy không thể nào bận được. Một tiếng qua anh ấy thả tim ba tấm ảnh của mình rồi."
+        }
+      ]
+    },
+    {
+      "id": "np14",
+      "date": "2026-12-17",
+      "title": "NP14 - Danh động từ vs động từ nguyên mẫu (khi nào thêm V-ing)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP14 - Danh động từ vs động từ nguyên mẫu (khi nào thêm V-ing)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  {
+                    "t": "Khi hai động từ đứng cạnh nhau, động từ thứ hai phải đổi dạng:",
+                    "c": [
+                      "V-ing (danh động từ)",
+                      "to V (động từ nguyên mẫu có to)"
+                    ]
+                  },
+                  "Dạng nào phụ thuộc vào ĐỘNG TỪ ĐỨNG TRƯỚC, không phụ thuộc nghĩa tiếng Việt"
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "V-ing thường nghiêng về việc ĐANG / ĐÃ làm, có thật rồi",
+                  "to V thường nghiêng về việc SẮP / ĐỊNH làm, chưa xảy ra",
+                  "Mẹo nhớ: V-ing nhìn lại phía sau, to V nhìn về phía trước"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  "Tiếng Việt chỉ nói “thích đi”, “quên gửi”, còn tiếng Anh phải chọn dạng",
+                  "Một số động từ đổi dạng là đổi hẳn nghĩa (xem mục 5)"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại NP13: sau modal luôn là V nguyên mẫu KHÔNG có to, đừng lẫn với bài này"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "ĐỘNG TỪ + V-ing (thích, tránh, kết thúc)",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "S + động từ + V-ing",
+                  "Phủ định: S + động từ + not + V-ing"
+                ]
+              },
+              {
+                "t": "3.2. Nhóm động từ hay gặp",
+                "c": [
+                  {
+                    "t": "Yêu / ghét:",
+                    "c": [
+                      "enjoy",
+                      "mind",
+                      "dislike",
+                      "can’t stand"
+                    ]
+                  },
+                  {
+                    "t": "Tránh / hoãn / dừng:",
+                    "c": [
+                      "avoid",
+                      "delay",
+                      "postpone",
+                      "give up",
+                      "finish"
+                    ]
+                  },
+                  {
+                    "t": "Suy nghĩ / đề nghị:",
+                    "c": [
+                      "consider",
+                      "suggest",
+                      "imagine",
+                      "admit",
+                      "deny",
+                      {
+                        "t": "suggest không đi với tân ngữ + to V: He suggested me to go (SAI) → He suggested going / He suggested (that) I go",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Khác:",
+                    "c": [
+                      "keep",
+                      "practise",
+                      "miss",
+                      "risk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I enjoy flying in the early morning. (Mình thích bay vào sáng sớm.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I miss eating my mom’s cooking. (Mình nhớ món mẹ nấu.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "She avoids going out in the midday heat. (Cô ấy tránh ra ngoài lúc nắng gắt.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Cảm xúc thích / ghét kèm hành động → V-ing",
+                  "Hành động tránh, hoãn, dừng, tiếp tục → V-ing",
+                  "Đứng sau giới từ → luôn V-ing: interested in learning, good at landing"
+                ]
+              },
+              {
+                "t": "3.5. Dùng trong Speaking",
+                "c": [
+                  "I can’t stand waiting for the weather to clear.",
+                  "I’m thinking of moving to a new dorm."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "Mẹo nhớ nhóm này: MEGAFAP",
+                    "c": [
+                      "Mind",
+                      "Enjoy",
+                      "Give up",
+                      "Avoid",
+                      "Finish",
+                      "Admit",
+                      "Practise"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "ĐỘNG TỪ + to V (muốn, quyết định, hy vọng)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "S + động từ + to V",
+                  "S + động từ + tân ngữ + to V: want / ask / tell / allow + O + to V",
+                  "Phủ định: S + động từ + not to V"
+                ]
+              },
+              {
+                "t": "4.2. Nhóm động từ hay gặp",
+                "c": [
+                  {
+                    "t": "Muốn / hy vọng:",
+                    "c": [
+                      "want",
+                      "hope",
+                      "wish",
+                      "expect",
+                      "would like"
+                    ]
+                  },
+                  {
+                    "t": "Quyết định / kế hoạch:",
+                    "c": [
+                      "decide",
+                      "plan",
+                      "choose",
+                      "promise",
+                      "refuse"
+                    ]
+                  },
+                  {
+                    "t": "Khả năng / cố gắng:",
+                    "c": [
+                      "manage",
+                      "afford",
+                      "learn",
+                      "fail",
+                      "seem"
+                    ]
+                  },
+                  {
+                    "t": "Có tân ngữ:",
+                    "c": [
+                      "ask",
+                      "tell",
+                      "allow",
+                      "advise",
+                      "remind",
+                      {
+                        "t": "advise / allow không có tân ngữ thì dùng V-ing: The doctor advised me to rest. / The doctor advised resting.",
+                        "k": "tip"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I decided to study abroad. (Mình quyết định đi học xa.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I hope to fly solo next month. (Mình hy vọng tháng sau được bay một mình.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "My instructor told me to relax. (Thầy dặn mình thả lỏng.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Mong muốn, dự định, quyết tâm hướng về tương lai → to V",
+                  "Có người bị sai bảo, cho phép, nhắc nhở → O + to V",
+                  "Mục đích “để” → to V: I called home to say hi."
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "I want to improve my English before the exam.",
+                  "I’m planning to visit Bali this weekend."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Tính từ + to V: happy to help, ready to fly, easy to learn"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "make / let + O + V nguyên mẫu (KHÔNG to): The heat made me sleep badly."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "ĐỘNG TỪ ĐI ĐƯỢC CẢ HAI (đổi nghĩa hoặc không)",
+            "c": [
+              {
+                "t": "5.1. Đổi nghĩa hoàn toàn",
+                "c": [
+                  {
+                    "t": "stop",
+                    "c": [
+                      "stop + V-ing = ngừng hẳn việc đó",
+                      "stop + to V = dừng lại để làm việc khác",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I stopped smoking. (Mình bỏ thuốc.) / I stopped to smoke. (Mình dừng lại để hút.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "remember",
+                    "c": [
+                      "remember + V-ing = nhớ là đã làm rồi",
+                      "remember + to V = nhớ để làm, chưa làm",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I remember calling home. (Mình nhớ là đã gọi về nhà.) / Remember to call home. (Nhớ gọi về nhà nhé.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "forget",
+                    "c": [
+                      "forget + V-ing = quên là đã làm rồi",
+                      {
+                        "t": "Nói thường ngày, forget + V-ing gần như chỉ gặp trong never forget: I’ll never forget flying solo for the first time. Quên là đã khóa cửa thì hay nói: I forgot (that) I had locked the door.",
+                        "k": "tip"
+                      },
+                      "forget + to V = quên không làm",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I forgot locking the door. (Mình quên là đã khóa cửa.) / I forgot to lock the door. (Mình quên khóa cửa.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "try",
+                    "c": [
+                      "try + V-ing = thử xem có ổn không",
+                      "try + to V = cố gắng làm",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "Try adding more water. (Thử cho thêm nước xem.) / I tried to open it but failed. (Mình cố mở nhưng không được.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "regret",
+                    "c": [
+                      "regret + V-ing = hối hận vì đã làm",
+                      "regret + to V = tiếc phải báo (tin xấu)",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I regret leaving early. (Mình hối hận vì về sớm.) / I regret to tell you the flight is cancelled. (Rất tiếc báo chuyến bay bị hủy.)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Gần như không đổi nghĩa",
+                "c": [
+                  {
+                    "t": "like / love / hate / prefer",
+                    "c": [
+                      "V-ing: nói chung, sở thích hằng ngày",
+                      "to V: ý cụ thể, một lần",
+                      {
+                        "t": "Nói về một lần cụ thể thì dùng would like / would love / would hate + to V: I’d like to cook tonight.",
+                        "k": "tip"
+                      },
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "I like cooking. / I like to cook on Sundays."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "start / begin / continue",
+                    "c": [
+                      "Hai dạng đều đúng, nghĩa như nhau",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "It started raining. / It started to rain."
+                        ]
+                      }
+                    ]
+                  },
+                  "Lưu ý: không dùng V-ing sau V-ing: It was starting to rain (KHÔNG: starting raining)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "6.1. Dùng to V sau động từ nhóm V-ing",
+                "c": [
+                  "I enjoy to fly (SAI) → I enjoy flying",
+                  "She avoids to go out (SAI) → She avoids going out"
+                ]
+              },
+              {
+                "t": "6.2. Dùng V-ing sau động từ nhóm to V",
+                "c": [
+                  "I want going home (SAI) → I want to go home",
+                  "He decided moving (SAI) → He decided to move"
+                ]
+              },
+              {
+                "t": "6.3. Dịch thẳng từ tiếng Việt",
+                "c": [
+                  "Tiếng Việt “thích đi” và “muốn đi” giống nhau, tiếng Anh enjoy going khác want to go"
+                ]
+              },
+              {
+                "t": "6.4. Sau giới từ dùng to V",
+                "c": [
+                  "I’m interested in to learn (SAI) → I’m interested in learning",
+                  "Sau giới từ luôn V-ing"
+                ]
+              },
+              {
+                "t": "6.5. Nhầm “to” giới từ với “to” của động từ",
+                "c": [
+                  "look forward to + V-ing: I look forward to seeing you. (KHÔNG: look forward to see)",
+                  "be used to + V-ing: I’m used to waking up early.",
+                  {
+                    "t": "Đừng lẫn với used to + V = trước đây hay làm: I used to wake up late. (giờ không còn nữa)",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "6.6. Quên đổi nghĩa với stop / remember / forget",
+                "c": [
+                  "Đọc kỹ nghĩa trước khi chọn dạng, đổi dạng là đổi nghĩa (xem mục 5)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "want to nói nhanh thành wanna, going to thành gonna: nghe hiểu là được, viết thì dùng dạng đầy đủ",
+              "Từ chối lịch sự: I’d love to, but ... (có to, không nói I’d love, but ...)",
+              "Nói về sở thích: I’m into cooking. / I’m not into running. (into là giới từ nên dùng V-ing)",
+              "Nice to meet you. (gặp lần đầu) / Nice meeting you. (lúc chia tay)",
+              "help đi với V hoặc to V đều được: Can you help me (to) move this?"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "I enjoy ___ alone. Nobody asks for my last piece of chicken.",
+          "a": "eating",
+          "opts": [
+            "to eat",
+            "eat",
+            "to eating"
+          ],
+          "ex": "enjoy + V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "She wants ___ a new phone.",
+          "a": "to buy",
+          "opts": [
+            "buying",
+            "buy",
+            "to buying"
+          ],
+          "ex": "want + to V."
+        },
+        {
+          "lv": 1,
+          "q": "He decided ___ his job.",
+          "a": "to quit",
+          "opts": [
+            "quitting",
+            "quit",
+            "to quitting"
+          ],
+          "ex": "decide + to V."
+        },
+        {
+          "lv": 1,
+          "q": "Have you finished ___ the report?",
+          "a": "writing",
+          "opts": [
+            "to write",
+            "write",
+            "wrote"
+          ],
+          "ex": "finish + V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "I'm good at ___ excuses.",
+          "a": "making",
+          "opts": [
+            "make",
+            "to make",
+            "made"
+          ],
+          "ex": "Sau giới từ (at) là V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "My mom told me ___ a jacket. It's 35 degrees.",
+          "a": "to bring",
+          "opts": [
+            "bringing",
+            "bring",
+            "brought"
+          ],
+          "ex": "tell + tân ngữ + to V."
+        },
+        {
+          "lv": 1,
+          "q": "They hope ___ a house before they turn sixty.",
+          "a": "to own",
+          "opts": [
+            "owning",
+            "own",
+            "to owning"
+          ],
+          "ex": "hope + to V."
+        },
+        {
+          "lv": 1,
+          "q": "Would you mind ___ the music down?",
+          "a": "turning",
+          "opts": [
+            "to turn",
+            "turn",
+            "turned"
+          ],
+          "ex": "mind + V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "I can't afford ___ in the city centre.",
+          "a": "to live",
+          "opts": [
+            "living",
+            "live",
+            "to living"
+          ],
+          "ex": "afford + to V."
+        },
+        {
+          "lv": 1,
+          "q": "Please don't give up ___. You're almost there.",
+          "a": "trying",
+          "opts": [
+            "to try",
+            "try",
+            "tried"
+          ],
+          "ex": "give up + V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "My boss made me ___ on Sunday.",
+          "a": "work",
+          "opts": [
+            "to work",
+            "working",
+            "worked"
+          ],
+          "ex": "make + tân ngữ + V nguyên mẫu, không có to."
+        },
+        {
+          "lv": 1,
+          "q": "I miss ___ (sleep) until noon.",
+          "a": "sleeping",
+          "opts": [],
+          "ex": "miss + V-ing."
+        },
+        {
+          "lv": 1,
+          "q": "She promised ___ (call) me back. That was in 2023.",
+          "a": "to call",
+          "opts": [],
+          "ex": "promise + to V."
+        },
+        {
+          "lv": 1,
+          "q": "He avoids ___ (talk) about money.",
+          "a": "talking",
+          "opts": [],
+          "ex": "avoid + V-ing."
+        },
+        {
+          "lv": 2,
+          "q": "I'm looking forward to ___ you on Friday.",
+          "a": "seeing",
+          "opts": [
+            "see",
+            "saw",
+            "seen"
+          ],
+          "ex": "look forward to + V-ing (to là giới từ)."
+        },
+        {
+          "lv": 2,
+          "q": "I'm used to ___ up at five, but I'm not used to being happy about it.",
+          "a": "waking",
+          "opts": [
+            "wake",
+            "woke",
+            "woken"
+          ],
+          "ex": "be used to + V-ing = quen với."
+        },
+        {
+          "lv": 2,
+          "q": "Don't forget ___ the door when you leave.",
+          "a": "to lock",
+          "opts": [
+            "locking",
+            "lock",
+            "to locking"
+          ],
+          "ex": "forget + to V = quên không làm."
+        },
+        {
+          "lv": 2,
+          "q": "I'm so full. I need to stop ___.",
+          "a": "eating",
+          "opts": [
+            "to eat",
+            "eat",
+            "eaten"
+          ],
+          "ex": "stop + V-ing = ngừng hẳn."
+        },
+        {
+          "lv": 2,
+          "q": "On the way home, we stopped ___ some fruit.",
+          "a": "to buy",
+          "opts": [
+            "buying",
+            "buy",
+            "bought"
+          ],
+          "ex": "stop + to V = dừng lại để làm việc khác."
+        },
+        {
+          "lv": 2,
+          "q": "The doctor advised me ___ less coffee. I'm looking for a new doctor.",
+          "a": "to drink",
+          "opts": [
+            "drinking",
+            "drink",
+            "drank"
+          ],
+          "ex": "advise + tân ngữ + to V."
+        },
+        {
+          "lv": 2,
+          "q": "He suggested ___ a taxi.",
+          "a": "taking",
+          "opts": [
+            "to take",
+            "take",
+            "me to take"
+          ],
+          "ex": "suggest + V-ing."
+        },
+        {
+          "lv": 2,
+          "q": "She let me ___ her car once. Only once.",
+          "a": "drive",
+          "opts": [
+            "to drive",
+            "driving",
+            "drove"
+          ],
+          "ex": "let + tân ngữ + V nguyên mẫu."
+        },
+        {
+          "lv": 2,
+          "q": "I decided ___ the wedding. Too many aunts, too many questions.",
+          "a": "not to go to",
+          "opts": [
+            "to not going to",
+            "not going to",
+            "don't go to"
+          ],
+          "ex": "Phủ định: not + to V."
+        },
+        {
+          "lv": 2,
+          "q": "I called my parents ___ (say) I was still alive.",
+          "a": "to say",
+          "opts": [],
+          "ex": "Chỉ mục đích “để” → to V."
+        },
+        {
+          "lv": 3,
+          "q": "A: Did you lock the door? — B: Yes, I remember ___ it.",
+          "a": "locking",
+          "opts": [
+            "to lock",
+            "lock",
+            "locked"
+          ],
+          "ex": "remember + V-ing = nhớ là đã làm."
+        },
+        {
+          "lv": 3,
+          "q": "A: The printer isn't working. — B: Try ___ it off and on again.",
+          "a": "turning",
+          "opts": [
+            "to turning",
+            "turn",
+            "turned"
+          ],
+          "ex": "try + V-ing = thử xem có được không."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you so sad? — B: I regret ___ my ex last night. He replied with a thumbs up.",
+          "a": "texting",
+          "opts": [
+            "to text",
+            "text",
+            "texted"
+          ],
+          "ex": "regret + V-ing = hối hận vì đã làm."
+        },
+        {
+          "lv": 3,
+          "q": "I enjoy ___ home, but I want ___ out tonight for once.",
+          "a": "staying / to go",
+          "opts": [
+            "to stay / going",
+            "staying / going",
+            "to stay / to go"
+          ],
+          "ex": "enjoy + V-ing; want + to V."
+        },
+        {
+          "lv": 3,
+          "q": "A: Do you still smoke? — B: No, I stopped ___ last year. Now I just eat.",
+          "a": "smoking",
+          "opts": [
+            "to smoke",
+            "smoke",
+            "smoked"
+          ],
+          "ex": "stop + V-ing = bỏ hẳn; stop to smoke = dừng lại để hút."
+        },
+        {
+          "lv": 3,
+          "q": "A: Are you interested in ___ overtime? — B: I'm interested in ___ paid.",
+          "a": "working / getting",
+          "opts": [
+            "to work / to get",
+            "work / get",
+            "working / get"
+          ],
+          "ex": "interested in + V-ing."
+        },
+        {
+          "lv": 3,
+          "q": "I used to ___ late, but now I'm used to ___ up at six.",
+          "a": "sleep / getting",
+          "opts": [
+            "sleeping / getting",
+            "sleep / get",
+            "sleeping / get"
+          ],
+          "ex": "used to + V = trước đây hay làm; be used to + V-ing = đã quen."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "I can't stand waiting in line.",
+          "opts": [
+            "I can't stand wait in line.",
+            "I want waiting in line.",
+            "I avoid to wait in line."
+          ],
+          "ex": "can't stand + V-ing; want + to V; avoid + V-ing."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "I enjoy cooking at home.",
+          "vi": "Mình thích nấu ăn ở nhà."
+        },
+        {
+          "lv": 1,
+          "en": "I want to learn a new language.",
+          "vi": "Mình muốn học một ngôn ngữ mới."
+        },
+        {
+          "lv": 1,
+          "en": "I'm good at making excuses.",
+          "vi": "Mình giỏi viện cớ lắm."
+        },
+        {
+          "lv": 1,
+          "en": "Don't forget to lock the door.",
+          "vi": "Đừng quên khóa cửa nhé."
+        },
+        {
+          "lv": 1,
+          "en": "I decided to stay home tonight.",
+          "vi": "Mình quyết định tối nay ở nhà."
+        },
+        {
+          "lv": 1,
+          "en": "I'm looking forward to seeing you.",
+          "vi": "Mình mong gặp bạn lắm."
+        },
+        {
+          "lv": 3,
+          "en": "I stopped drinking coffee for a week, and nobody enjoyed working with me.",
+          "vi": "Mình ngừng uống cà phê một tuần, và không ai thấy vui khi làm việc với mình."
+        },
+        {
+          "lv": 3,
+          "en": "I remember putting my keys somewhere safe, so now I'll never find them.",
+          "vi": "Mình nhớ là đã cất chìa khóa ở chỗ an toàn, nên giờ thì khỏi tìm ra."
+        },
+        {
+          "lv": 3,
+          "en": "My mom keeps asking me to bring someone home, so I brought my laundry.",
+          "vi": "Mẹ cứ giục mình dẫn ai đó về nhà, nên mình mang đồ dơ về."
+        },
+        {
+          "lv": 3,
+          "en": "I'm trying to save money, but my friends keep getting married.",
+          "vi": "Mình đang cố tiết kiệm mà bạn bè cứ lần lượt cưới."
+        },
+        {
+          "lv": 3,
+          "en": "I regret opening the email from my boss on a Sunday night.",
+          "vi": "Mình hối hận vì đã mở email của sếp vào tối Chủ Nhật."
+        },
+        {
+          "lv": 3,
+          "en": "I can't stand waiting in line, especially when I'm the one who is late.",
+          "vi": "Mình không chịu nổi cảnh xếp hàng, nhất là khi chính mình là người bị trễ."
+        }
+      ]
+    },
+    {
+      "id": "np15",
+      "date": "2026-12-21",
+      "title": "NP15 - Câu bị động",
+      "level": "B1",
+      "grammar": {
+        "t": "NP15 - Câu bị động",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Câu bị động = đưa người / vật chịu tác động lên làm chủ ngữ",
+                  "Công thức chung: S + be + V3 (+ by + tác nhân)",
+                  "Thì của câu do be quyết định, V3 giữ nguyên"
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "Chủ ngữ đứng ra “nhận” hành động thay vì “làm” hành động",
+                  "Tiếng Việt hay nói “bị / được”, tiếng Anh dùng be + V3",
+                  "Mẹo nhớ: đổi chỗ tân ngữ lên làm chủ ngữ, động từ thì đổi thành be + V3"
+                ]
+              },
+              {
+                "t": "2.3. Khi nào dùng bị động?",
+                "c": [
+                  "Không biết hoặc không cần nói ai làm: My bag was stolen.",
+                  "Nhấn mạnh kết quả, không nhấn người làm: The runway is cleaned every day.",
+                  "Văn phong trang trọng, thông báo: Passengers are requested to remain seated."
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại NP13: modal + V nguyên mẫu, sang bị động thì modal + be + V3",
+                  "Nhớ lại NP14: không nhầm V-ing với V3"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Bị động các thì (be + V3)",
+            "c": [
+              {
+                "t": "3.1. Cách đổi từ chủ động sang bị động",
+                "c": [
+                  "Bước 1: lấy tân ngữ lên làm chủ ngữ",
+                  "Bước 2: chia be theo đúng thì của câu gốc",
+                  "Bước 3: động từ chính đổi thành V3",
+                  "Bước 4: chủ ngữ cũ xuống cuối sau by (bỏ đi nếu không quan trọng)",
+                  {
+                    "t": "Động từ có hai tân ngữ (give, send, tell, offer...) hay lấy NGƯỜI làm chủ ngữ: They gave me a free ticket. → I was given a free ticket.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "3.2. Bảng các thì",
+                "c": [
+                  {
+                    "t": "Hiện tại đơn:",
+                    "c": [
+                      "am / is / are + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "English is spoken here. (Ở đây người ta nói tiếng Anh.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Hiện tại tiếp diễn:",
+                    "c": [
+                      "am / is / are + being + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The plane is being checked. (Chiếc máy bay đang được kiểm tra.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Hiện tại hoàn thành:",
+                    "c": [
+                      "has / have + been + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "My visa has been approved. (Visa của mình đã được duyệt.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Quá khứ đơn:",
+                    "c": [
+                      "was / were + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The lesson was cancelled. (Buổi học bị hủy.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Quá khứ tiếp diễn:",
+                    "c": [
+                      "was / were + being + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The runway was being repaired. (Lúc đó đường băng đang được sửa.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Quá khứ hoàn thành:",
+                    "c": [
+                      "had + been + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The flight had been delayed before we arrived. (Chuyến bay đã bị hoãn trước khi tụi mình tới.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Tương lai đơn:",
+                    "c": [
+                      "will + be + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The results will be announced tomorrow. (Ngày mai sẽ công bố kết quả.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Tương lai gần:",
+                    "c": [
+                      "am / is / are + going to be + V3",
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The exam is going to be held next week. (Kỳ thi sẽ được tổ chức tuần sau.)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.3. Dấu hiệu nhận biết",
+                "c": [
+                  "Chủ ngữ không tự làm hành động, mà chịu tác động → bị động",
+                  "Có “by + người làm” → gần như chắc chắn bị động",
+                  "Tiếng Việt có “bị / được” → thường là bị động"
+                ]
+              },
+              {
+                "t": "3.4. Dùng trong Speaking",
+                "c": [
+                  "My flight was delayed because of the storm.",
+                  "The food here is cooked with a lot of spices."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "Chỉ động từ có tân ngữ (ngoại động từ) mới đổi được sang bị động"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  {
+                    "t": "Nội động từ không có bị động: happen, arrive, die, sleep",
+                    "c": [
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The accident was happened (SAI) → The accident happened"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Bị động với modal, câu hỏi, phủ định",
+            "c": [
+              {
+                "t": "4.1. Với modal",
+                "c": [
+                  "Công thức: S + modal + be + V3",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The form must be signed today. (Giấy này phải được ký hôm nay.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "Your visa can be extended online. (Visa có thể gia hạn online.)"
+                    ]
+                  },
+                  {
+                    "t": "Modal quá khứ: modal + have been + V3",
+                    "c": [
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The report should have been finished yesterday. (Lẽ ra báo cáo phải xong hôm qua.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Nhớ lại NP14: make + O + V, sang bị động thì thêm to: My boss made me wait. → I was made to wait.",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "4.2. Câu phủ định",
+                "c": [
+                  "Thêm not sau trợ động từ đầu tiên",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "The door wasn’t locked. (Cửa đã không được khóa.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.3. Câu hỏi",
+                "c": [
+                  "Đảo trợ động từ đầu lên trước chủ ngữ",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "Was the class cancelled? (Lớp có bị hủy không?)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "When will the results be announced? (Khi nào công bố kết quả?)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "4.4. Dùng trong Speaking",
+                "c": [
+                  "Can this be done by tomorrow?",
+                  "It hasn’t been decided yet."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Dạng đặc biệt",
+            "c": [
+              {
+                "t": "5.1. HAVE something DONE (nhờ người khác làm)",
+                "c": [
+                  "Công thức: S + have / has + O + V3",
+                  {
+                    "t": "have chia theo thì như động từ thường: I had it fixed. / I’ll have it fixed. / I’m having it fixed.",
+                    "k": "tip"
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I had my hair cut yesterday. (Hôm qua mình đi cắt tóc.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I need to have my laundry done. (Mình cần nhờ người giặt đồ.)"
+                    ]
+                  },
+                  "Khác với tự làm: I cut my hair = tự cắt, I had my hair cut = nhờ thợ cắt"
+                ]
+              },
+              {
+                "t": "5.2. GET + V3",
+                "c": [
+                  "get + V3 = bị / được, nghe đời thường hơn be + V3",
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "I got lost in Jakarta. (Mình bị lạc ở Jakarta.)"
+                    ]
+                  },
+                  {
+                    "t": "Ví dụ:",
+                    "c": [
+                      "He got fired last month. (Tháng trước anh ấy bị sa thải.)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.3. It is said that / S is said to V",
+                "c": [
+                  {
+                    "t": "Nhóm động từ tường thuật:",
+                    "c": [
+                      "say",
+                      "believe",
+                      "think",
+                      "report",
+                      "know"
+                    ]
+                  },
+                  {
+                    "t": "Dạng 1: It is said that + câu",
+                    "c": [
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "It is said that the weather here is hot all year. (Người ta nói thời tiết ở đây nóng quanh năm.)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "Dạng 2: S + is said + to V",
+                    "c": [
+                      {
+                        "t": "Ví dụ:",
+                        "c": [
+                          "The weather here is said to be hot all year. (Nghe nói thời tiết ở đây nóng quanh năm.)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.4. Dùng trong Speaking",
+                "c": [
+                  "I’m going to have my phone fixed this weekend.",
+                  "It’s said that the food in Yogyakarta is amazing."
+                ]
+              },
+              {
+                "t": "Ghi chú",
+                "c": [
+                  "have something done nghe tự nhiên hơn khi nói về dịch vụ (cắt tóc, sửa xe, chụp ảnh)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "6.1. Quên be, chỉ dùng V3",
+                "c": [
+                  "The door locked (SAI) → The door was locked",
+                  {
+                    "t": "The door locked chỉ đúng khi ý là cửa tự khóa. Có người khóa thì phải dùng was locked",
+                    "k": "tip"
+                  }
+                ]
+              },
+              {
+                "t": "6.2. Dùng V nguyên mẫu thay V3",
+                "c": [
+                  "The form is sign (SAI) → The form is signed"
+                ]
+              },
+              {
+                "t": "6.3. Bị động cho nội động từ",
+                "c": [
+                  "It was happened yesterday (SAI) → It happened yesterday"
+                ]
+              },
+              {
+                "t": "6.4. Sai thì của be",
+                "c": [
+                  "The report is finished yesterday (SAI) → The report was finished yesterday",
+                  "Thì của câu bị động phải giống câu chủ động gốc"
+                ]
+              },
+              {
+                "t": "6.5. Lạm dụng by",
+                "c": [
+                  "Thêm by + tác nhân khi không cần: My bag was stolen by someone. (không cần)",
+                  "Chỉ dùng by khi tác nhân quan trọng hoặc bất ngờ"
+                ]
+              },
+              {
+                "t": "6.6. Nhầm have something done với tự làm",
+                "c": [
+                  "I cut my hair at the salon (SAI ý) → I had my hair cut at the salon"
+                ]
+              },
+              {
+                "t": "6.7. Dịch thẳng “bị / được”",
+                "c": [
+                  "Không phải mọi câu tiếng Việt có “bị / được” đều cần bị động",
+                  "Chỉ dùng bị động khi chủ ngữ thật sự chịu tác động"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "Sinh ra ở đâu: I was born in Hue. (KHÔNG: I born / I am born)",
+              "been đọc ngắn /bɪn/, being đọc hai âm /ˈbiːɪŋ/: has been fixed (đã sửa xong), is being fixed (đang sửa)",
+              "“Mình bị ốm / bị mệt” không phải bị động: I’m sick. / I’m tired.",
+              "“Mình bị kẹt xe” hay nói: I got stuck in traffic.",
+              "Nói chuyện thường ngày, câu chủ động với they / someone nghe nhẹ hơn: Someone stole my bike. / They cancelled the class."
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "English ___ here.",
+          "a": "is spoken",
+          "opts": [
+            "speaks",
+            "is speaking",
+            "is speak"
+          ],
+          "ex": "Hiện tại đơn bị động: am / is / are + V3."
+        },
+        {
+          "lv": 1,
+          "q": "My bike ___ last night.",
+          "a": "was stolen",
+          "opts": [
+            "stole",
+            "is stolen",
+            "was stealing"
+          ],
+          "ex": "Quá khứ đơn bị động: was / were + V3."
+        },
+        {
+          "lv": 1,
+          "q": "This house ___ in 1990.",
+          "a": "was built",
+          "opts": [
+            "built",
+            "is built",
+            "was building"
+          ],
+          "ex": "Có mốc quá khứ → was + V3."
+        },
+        {
+          "lv": 1,
+          "q": "The rooms ___ every day.",
+          "a": "are cleaned",
+          "opts": [
+            "clean",
+            "is cleaned",
+            "are cleaning"
+          ],
+          "ex": "Chủ ngữ số nhiều, hiện tại đơn → are + V3."
+        },
+        {
+          "lv": 1,
+          "q": "The meeting has ___ cancelled. What a beautiful Monday.",
+          "a": "been",
+          "opts": [
+            "be",
+            "being",
+            "was"
+          ],
+          "ex": "Hiện tại hoàn thành: has / have + been + V3."
+        },
+        {
+          "lv": 1,
+          "q": "The results will ___ announced tomorrow.",
+          "a": "be",
+          "opts": [
+            "been",
+            "being",
+            "are"
+          ],
+          "ex": "will + be + V3."
+        },
+        {
+          "lv": 1,
+          "q": "This form must ___ today.",
+          "a": "be signed",
+          "opts": [
+            "sign",
+            "be sign",
+            "signed"
+          ],
+          "ex": "modal + be + V3."
+        },
+        {
+          "lv": 1,
+          "q": "This cake was made ___ my grandmother.",
+          "a": "by",
+          "opts": [
+            "from",
+            "with",
+            "of"
+          ],
+          "ex": "by + người làm."
+        },
+        {
+          "lv": 1,
+          "q": "The lift is ___ repaired right now, so enjoy the stairs.",
+          "a": "being",
+          "opts": [
+            "been",
+            "be",
+            "having"
+          ],
+          "ex": "Đang diễn ra: is + being + V3."
+        },
+        {
+          "lv": 1,
+          "q": "___ the class cancelled yesterday?",
+          "a": "Was",
+          "opts": [
+            "Did",
+            "Is",
+            "Were"
+          ],
+          "ex": "Câu hỏi: đảo was lên trước chủ ngữ."
+        },
+        {
+          "lv": 1,
+          "q": "Nothing ___ yesterday. It was perfect.",
+          "a": "happened",
+          "opts": [
+            "was happened",
+            "is happened",
+            "were happened"
+          ],
+          "ex": "happen là nội động từ, không có bị động."
+        },
+        {
+          "lv": 1,
+          "q": "These photos were ___ (take) in Hoi An.",
+          "a": "taken",
+          "opts": [],
+          "ex": "take - took - taken."
+        },
+        {
+          "lv": 1,
+          "q": "The window was ___ (break) by my nephew. He says it was the wind.",
+          "a": "broken",
+          "opts": [],
+          "ex": "break - broke - broken."
+        },
+        {
+          "lv": 1,
+          "q": "Dinner is ___ (serve) at seven.",
+          "a": "served",
+          "opts": [],
+          "ex": "is + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I ___ at the salon yesterday.",
+          "a": "had my hair cut",
+          "opts": [
+            "had cut my hair",
+            "cut my hair by",
+            "was cut my hair"
+          ],
+          "ex": "Nhờ người khác làm: have + O + V3."
+        },
+        {
+          "lv": 2,
+          "q": "He got ___ last month, but he looks ten years younger.",
+          "a": "fired",
+          "opts": [
+            "fire",
+            "firing",
+            "to fire"
+          ],
+          "ex": "get + V3 = bị / được (thân mật)."
+        },
+        {
+          "lv": 2,
+          "q": "The report should ___ yesterday.",
+          "a": "have been finished",
+          "opts": [
+            "be finished",
+            "been finished",
+            "has been finished"
+          ],
+          "ex": "Lẽ ra đã phải xong: should + have been + V3."
+        },
+        {
+          "lv": 2,
+          "q": "When I arrived, all the food had already ___.",
+          "a": "been eaten",
+          "opts": [
+            "eaten",
+            "be eaten",
+            "being eaten"
+          ],
+          "ex": "Quá khứ hoàn thành: had + been + V3."
+        },
+        {
+          "lv": 2,
+          "q": "It ___ that money can't buy happiness, but I'd like to check for myself.",
+          "a": "is said",
+          "opts": [
+            "says",
+            "said",
+            "is saying"
+          ],
+          "ex": "It is said that ... = người ta nói rằng."
+        },
+        {
+          "lv": 2,
+          "q": "This coffee shop is said ___ the best egg coffee in Hanoi.",
+          "a": "to have",
+          "opts": [
+            "have",
+            "having",
+            "that has"
+          ],
+          "ex": "S + is said + to V."
+        },
+        {
+          "lv": 2,
+          "q": "The road ___ repaired when we got there, so we sat in traffic for an hour.",
+          "a": "was being",
+          "opts": [
+            "was been",
+            "is being",
+            "has being"
+          ],
+          "ex": "Quá khứ tiếp diễn: was / were + being + V3."
+        },
+        {
+          "lv": 2,
+          "q": "I need to have my laptop ___.",
+          "a": "fixed",
+          "opts": [
+            "fix",
+            "fixing",
+            "to fix"
+          ],
+          "ex": "have + O + V3."
+        },
+        {
+          "lv": 2,
+          "q": "Your package ___ yet.",
+          "a": "hasn't been delivered",
+          "opts": [
+            "hasn't delivered",
+            "wasn't been delivered",
+            "hasn't been delivering"
+          ],
+          "ex": "yet → hiện tại hoàn thành: hasn't been + V3."
+        },
+        {
+          "lv": 2,
+          "q": "Where was this phone ___ (make)?",
+          "a": "made",
+          "opts": [],
+          "ex": "make - made - made."
+        },
+        {
+          "lv": 3,
+          "q": "A: Why are you walking? — B: My motorbike ___ at the moment.",
+          "a": "is being fixed",
+          "opts": [
+            "is fixing",
+            "has fixed",
+            "is been fixed"
+          ],
+          "ex": "at the moment → is being + V3."
+        },
+        {
+          "lv": 3,
+          "q": "A: What happened to your hand? — B: I ___ by my own cat.",
+          "a": "was bitten",
+          "opts": [
+            "bit",
+            "was biting",
+            "have bitten"
+          ],
+          "ex": "Có by + tác nhân → bị động."
+        },
+        {
+          "lv": 3,
+          "q": "A: How was the party? — B: No idea. I ___. I just saw the photos.",
+          "a": "wasn't invited",
+          "opts": [
+            "didn't invite",
+            "wasn't inviting",
+            "haven't invited"
+          ],
+          "ex": "Mình không được mời → wasn't invited."
+        },
+        {
+          "lv": 3,
+          "q": "“My boss wrote this email at 2 a.m.” = ___",
+          "a": "This email was written by my boss at 2 a.m.",
+          "opts": [
+            "This email is written by my boss at 2 a.m.",
+            "This email was wrote by my boss at 2 a.m.",
+            "This email wrote by my boss at 2 a.m."
+          ],
+          "ex": "wrote (quá khứ đơn) → was + written."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "The accident happened last night.",
+          "opts": [
+            "The accident was happened last night.",
+            "The accident is happened last night.",
+            "The accident has been happened last night."
+          ],
+          "ex": "happen không dùng ở bị động."
+        },
+        {
+          "lv": 3,
+          "q": "A: Did you paint the room yourselves? — B: No, we ___.",
+          "a": "had it painted",
+          "opts": [
+            "had painted it",
+            "painted it",
+            "were painted it"
+          ],
+          "ex": "Thuê người sơn → have it painted."
+        },
+        {
+          "lv": 3,
+          "q": "A: Can I pay later? — B: Sorry, the bill ___ before you leave.",
+          "a": "must be paid",
+          "opts": [
+            "must pay",
+            "must be pay",
+            "must been paid"
+          ],
+          "ex": "modal + be + V3."
+        },
+        {
+          "lv": 3,
+          "q": "The decision ___ last week, but nobody ___ until today.",
+          "a": "was made / was told",
+          "opts": [
+            "made / told",
+            "was made / told",
+            "is made / was told"
+          ],
+          "ex": "Quyết định được đưa ra, không ai được báo → cả hai đều bị động."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "My flight was delayed.",
+          "vi": "Chuyến bay của mình bị hoãn."
+        },
+        {
+          "lv": 1,
+          "en": "This house was built in 1990.",
+          "vi": "Căn nhà này được xây năm 1990."
+        },
+        {
+          "lv": 1,
+          "en": "English is spoken here.",
+          "vi": "Ở đây người ta nói tiếng Anh."
+        },
+        {
+          "lv": 1,
+          "en": "My phone was stolen last night.",
+          "vi": "Tối qua mình bị trộm mất điện thoại."
+        },
+        {
+          "lv": 1,
+          "en": "The meeting was cancelled.",
+          "vi": "Cuộc họp bị hủy rồi."
+        },
+        {
+          "lv": 1,
+          "en": "I need to have my hair cut.",
+          "vi": "Mình cần đi cắt tóc."
+        },
+        {
+          "lv": 3,
+          "en": "I wasn't invited to the wedding, but I was asked to send money.",
+          "vi": "Mình không được mời đám cưới, nhưng được nhắc gửi tiền mừng."
+        },
+        {
+          "lv": 3,
+          "en": "My motorbike is being fixed, so I'm discovering what legs are for.",
+          "vi": "Xe máy mình đang được sửa, nên mình đang khám phá xem chân dùng để làm gì."
+        },
+        {
+          "lv": 3,
+          "en": "The cake was eaten before the birthday girl arrived.",
+          "vi": "Bánh bị ăn hết trước khi chủ nhân bữa tiệc sinh nhật tới."
+        },
+        {
+          "lv": 3,
+          "en": "It is said that hard work pays off, but I haven't been paid yet.",
+          "vi": "Người ta nói chăm chỉ sẽ được đền đáp, mà mình thì chưa được trả lương."
+        },
+        {
+          "lv": 3,
+          "en": "I got caught in the rain, and my hair was ruined in five seconds.",
+          "vi": "Mình bị mắc mưa, và tóc tai hỏng hết trong năm giây."
+        },
+        {
+          "lv": 3,
+          "en": "All the decisions are made by my boss, and all the mistakes are made by me.",
+          "vi": "Mọi quyết định là do sếp đưa ra, còn mọi sai sót là do mình gây ra."
+        }
+      ]
     }
   ]
 };
