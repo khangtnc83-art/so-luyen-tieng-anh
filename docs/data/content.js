@@ -3773,11 +3773,12 @@ window.CONTENT = {
       "grammar": {
         "t": "NP10 - Tính từ, trạng từ & các dạng so sánh",
         "c": [
+          "Note",
           {
             "t": "Tổng quan",
             "c": [
               {
-                "t": "1.1. Bản chất",
+                "t": "2.1. Bản chất",
                 "c": [
                   "Tính từ = bổ nghĩa cho danh từ",
                   {
@@ -3801,7 +3802,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "1.2. Hiểu đơn giản",
+                "t": "2.2. Hiểu đơn giản",
                 "c": [
                   "Tính từ trả lời “như thế nào?” cho CÁI GÌ → a fast plane",
                   "Trạng từ trả lời “như thế nào?” cho VIỆC GÌ → flies fast",
@@ -3809,7 +3810,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "1.3. Vì sao phải phân biệt?",
+                "t": "2.3. Vì sao phải phân biệt?",
                 "c": [
                   "Chọn sai loại từ là lỗi nhỏ nhưng lộ ngay: He drives very careful (SAI) → carefully",
                   {
@@ -3824,7 +3825,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "1.4. Liên hệ bài cũ",
+                "t": "2.4. Liên hệ bài cũ",
                 "c": [
                   "Nhớ lại ghi chú ở NP01: Tính - Danh - Động - Trạng. Bài này học kỹ hai đầu “Tính” và “Trạng”",
                   "Nhớ lại bài đuôi “s / es”: tính từ KHÔNG thêm “-s” khi đi với danh từ số nhiều (two expensive books)",
@@ -3843,7 +3844,7 @@ window.CONTENT = {
             "t": "TÍNH TỪ (Adjectives)",
             "c": [
               {
-                "t": "2.1. Đứng ở đâu?",
+                "t": "3.1. Đứng ở đâu?",
                 "c": [
                   "Trước danh từ: a heavy rain",
                   {
@@ -3902,7 +3903,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "2.2. Thứ tự tính từ: OSASCOMP",
+                "t": "3.2. Thứ tự tính từ: OSASCOMP",
                 "c": [
                   "Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose + danh từ",
                   {
@@ -3928,7 +3929,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "2.3. “-ED” hay “-ING”?",
+                "t": "3.3. “-ED” hay “-ING”?",
                 "c": [
                   "“-ing” = cái GÂY RA cảm giác: The briefing was boring.",
                   "“-ed” = người NHẬN cảm giác: I was bored.",
@@ -3953,7 +3954,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "2.4. Ví dụ",
+                "t": "3.4. Ví dụ",
                 "c": [
                   "The check flight was exhausting, so I was exhausted by noon. (Chuyến bay kiểm tra mệt kinh khủng, tới trưa là mình kiệt sức.)",
                   "It’s a really interesting plane, and I’m interested in how it handles turbulence. (Máy bay này hay lắm, và mình tò mò xem nó xử lý nhiễu động ra sao.)",
@@ -3961,7 +3962,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "2.5. Dấu hiệu nhận biết",
+                "t": "3.5. Dấu hiệu nhận biết",
                 "c": [
                   "Ngay sau be / feel / look / seem → tính từ",
                   "Có very / really / quite đứng trước và danh từ đứng sau → tính từ",
@@ -3969,7 +3970,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "2.6. Dùng trong Speaking",
+                "t": "3.6. Dùng trong Speaking",
                 "c": [
                   "The food here is really spicy, but I’m getting used to it.",
                   "I was surprised by how humid it is in Indonesia.",
@@ -3996,7 +3997,7 @@ window.CONTENT = {
             "t": "TRẠNG TỪ (Adverbs)",
             "c": [
               {
-                "t": "3.1. Cách tạo: tính từ + “-ly”",
+                "t": "4.1. Cách tạo: tính từ + “-ly”",
                 "c": [
                   {
                     "t": "Thông thường thêm “-ly”:",
@@ -4031,7 +4032,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "3.2. Đứng ở đâu trong câu?",
+                "t": "4.2. Đứng ở đâu trong câu?",
                 "c": [
                   "Sau động từ thường, hoặc sau tân ngữ: She drives carefully. / She drove the car carefully.",
                   {
@@ -4053,7 +4054,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "3.3. Trạng từ viết giống hệt tính từ",
+                "t": "4.3. Trạng từ viết giống hệt tính từ",
                 "c": [
                   {
                     "t": "Các từ hay gặp:",
@@ -4076,11 +4077,11 @@ window.CONTENT = {
                   },
                   "a fast plane (tính từ) / The plane flew fast (trạng từ)",
                   "a hard exam / He works hard",
-                  "Có cặp thêm “-ly” nhưng nghĩa khác hẳn (xem mục 6)"
+                  "Có cặp thêm “-ly” nhưng nghĩa khác hẳn (xem mục 7)"
                 ]
               },
               {
-                "t": "3.4. Ví dụ",
+                "t": "4.4. Ví dụ",
                 "c": [
                   "He landed the plane smoothly. (Anh ấy hạ cánh rất êm.)",
                   "It rained heavily all night. (Cả đêm mưa nặng hạt.)",
@@ -4088,7 +4089,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "3.5. Dấu hiệu nhận biết",
+                "t": "4.5. Dấu hiệu nhận biết",
                 "c": [
                   "Chỗ trống bổ nghĩa cho động từ thường (không phải be / look / feel) → trạng từ",
                   {
@@ -4103,7 +4104,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "3.6. Dùng trong Speaking",
+                "t": "4.6. Dùng trong Speaking",
                 "c": [
                   "I usually get up early, but I stay up late on weekends.",
                   "The instructor explained the procedure very clearly.",
@@ -4130,7 +4131,7 @@ window.CONTENT = {
             "t": "SO SÁNH HƠN VÀ NHẤT (Comparatives & Superlatives)",
             "c": [
               {
-                "t": "4.1. Công thức",
+                "t": "5.1. Công thức",
                 "c": [
                   {
                     "t": "Ngắn (1 âm tiết): adj + “-er” + than / the + adj + “-est”",
@@ -4188,7 +4189,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "4.2. Bất quy tắc",
+                "t": "5.2. Bất quy tắc",
                 "c": [
                   "good / well → better → the best",
                   "bad / badly → worse → the worst",
@@ -4199,7 +4200,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "4.3. Cách dùng",
+                "t": "5.3. Cách dùng",
                 "c": [
                   "So sánh hơn: hai đối tượng, đi với than",
                   "So sánh nhất: từ ba đối tượng trở lên, có the (nhớ lại bài mạo từ: so sánh nhất → the)",
@@ -4230,7 +4231,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "4.4. Ví dụ",
+                "t": "5.4. Ví dụ",
                 "c": [
                   "The simulator is easier than the real plane. (Simulator dễ hơn máy bay thật.)",
                   "Flying in the morning is smoother than flying in the afternoon. (Bay buổi sáng êm hơn bay buổi chiều.)",
@@ -4238,7 +4239,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "4.5. Dấu hiệu nhận biết",
+                "t": "5.5. Dấu hiệu nhận biết",
                 "c": [
                   "Có than → so sánh hơn",
                   "Có the + ... + in / of + nhóm, hoặc ever → so sánh nhất",
@@ -4246,7 +4247,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "4.6. Dùng trong Speaking",
+                "t": "5.6. Dùng trong Speaking",
                 "c": [
                   "It’s much cheaper than I expected.",
                   "That was one of the most interesting lessons I’ve had.",
@@ -4280,7 +4281,7 @@ window.CONTENT = {
             "t": "SO SÁNH BẰNG VÀ SO SÁNH KÉP (as ... as, the more ... the more)",
             "c": [
               {
-                "t": "5.1. Công thức",
+                "t": "6.1. Công thức",
                 "c": [
                   "(+) S + be + as + adj + as + N / đại từ",
                   "(-) S + be + not as + adj + as + N / đại từ",
@@ -4304,7 +4305,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "5.2. Khi nào dùng?",
+                "t": "6.2. Khi nào dùng?",
                 "c": [
                   "as ... as = ngang bằng. not as ... as = kém hơn",
                   "the more ... the more = hai việc cùng tăng (hoặc cùng giảm) theo nhau",
@@ -4312,7 +4313,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "5.3. Ví dụ",
+                "t": "6.3. Ví dụ",
                 "c": [
                   "The simulator is not as scary as the real plane. (Simulator không đáng sợ bằng máy bay thật.)",
                   "The more I fly, the more relaxed I feel. (Càng bay mình càng thấy thoải mái.)",
@@ -4321,7 +4322,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "5.4. Dấu hiệu nhận biết",
+                "t": "6.4. Dấu hiệu nhận biết",
                 "c": [
                   "Có as ... as → so sánh bằng",
                   "Hai vế đều bắt đầu bằng The + so sánh hơn → so sánh kép",
@@ -4329,7 +4330,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "5.5. Dùng trong Speaking",
+                "t": "6.5. Dùng trong Speaking",
                 "c": [
                   "It’s not as hot here as I expected.",
                   "The more I practise, the more confident I get.",
@@ -4362,7 +4363,7 @@ window.CONTENT = {
             "t": "PHÂN BIỆT CÁC CẶP DỄ NHẦM",
             "c": [
               {
-                "t": "6.1. good / well",
+                "t": "7.1. good / well",
                 "c": [
                   {
                     "t": "good = tính từ:",
@@ -4386,7 +4387,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.2. hard / hardly",
+                "t": "7.2. hard / hardly",
                 "c": [
                   {
                     "t": "hard = chăm chỉ, vất vả (hay là khó):",
@@ -4410,7 +4411,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.3. late / lately",
+                "t": "7.3. late / lately",
                 "c": [
                   {
                     "t": "late = trễ:",
@@ -4427,7 +4428,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.4. Cặp còn lại",
+                "t": "7.4. Cặp còn lại",
                 "c": [
                   {
                     "t": "near / nearly",
@@ -4490,7 +4491,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.5. Tính từ hay trạng từ sau động từ nối?",
+                "t": "7.5. Tính từ hay trạng từ sau động từ nối?",
                 "c": [
                   "Mô tả CHỦ NGỮ → tính từ: She looks angry. (cô ấy trông giận)",
                   "Mô tả CÁCH LÀM → trạng từ: She looked at me angrily. (cô ấy nhìn tôi giận dữ)",
@@ -4498,7 +4499,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.6. Tính từ có đuôi “-ly” (KHÔNG phải trạng từ)",
+                "t": "7.6. Tính từ có đuôi “-ly” (KHÔNG phải trạng từ)",
                 "c": [
                   {
                     "t": "Các từ hay gặp:",
@@ -4516,7 +4517,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.7. So sánh hơn, nhất, bằng: chọn cái nào?",
+                "t": "7.7. So sánh hơn, nhất, bằng: chọn cái nào?",
                 "c": [
                   "Hai đối tượng, khác nhau → so sánh hơn + than",
                   "Ba đối tượng trở lên, chọn ra một → the + so sánh nhất",
@@ -4525,7 +4526,7 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "6.8. Dùng trong Speaking",
+                "t": "7.8. Dùng trong Speaking",
                 "c": [
                   "I’ve been really busy lately, so I hardly have time to cook.",
                   "She looks tired, but she works hard.",
@@ -4538,21 +4539,21 @@ window.CONTENT = {
             "t": "Lưu ý và lỗi hay gặp",
             "c": [
               {
-                "t": "7.1. Nhầm tính từ với trạng từ",
+                "t": "8.1. Nhầm tính từ với trạng từ",
                 "c": [
                   "He drives very careful (SAI) → carefully",
                   "She speaks English fluent (SAI) → fluently"
                 ]
               },
               {
-                "t": "7.2. Nhầm good với well",
+                "t": "8.2. Nhầm good với well",
                 "c": [
                   "He plays the guitar good (SAI) → well",
                   "I’m well at maths (SAI) → I’m good at maths"
                 ]
               },
               {
-                "t": "7.3. So sánh thừa",
+                "t": "8.3. So sánh thừa",
                 "c": [
                   "more faster (SAI) → faster",
                   "most easiest (SAI) → easiest",
@@ -4560,34 +4561,34 @@ window.CONTENT = {
                 ]
               },
               {
-                "t": "7.4. Nhầm than với then",
+                "t": "8.4. Nhầm than với then",
                 "c": [
                   "I’m taller then him (SAI) → than",
                   "than = so sánh. then = rồi, lúc đó"
                 ]
               },
               {
-                "t": "7.5. Dùng very với so sánh hơn",
+                "t": "8.5. Dùng very với so sánh hơn",
                 "c": [
                   "very better (SAI) → much better / a lot better"
                 ]
               },
               {
-                "t": "7.6. So sánh với đại từ",
+                "t": "8.6. So sánh với đại từ",
                 "c": [
                   "He is taller than me (thân mật)",
                   "He is taller than I am (trang trọng hơn)"
                 ]
               },
               {
-                "t": "7.7. Nhầm -ed với -ing",
+                "t": "8.7. Nhầm -ed với -ing",
                 "c": [
                   "The lesson was excited (SAI) → exciting",
                   "I’m boring (SAI nếu ý là mình thấy chán) → I’m bored"
                 ]
               },
               {
-                "t": "7.8. Không dịch thẳng từ tiếng Việt",
+                "t": "8.8. Không dịch thẳng từ tiếng Việt",
                 "c": [
                   "“Nhanh” làm cả tính từ lẫn trạng từ: a fast plane / flies fast (hay flies quickly)",
                   "“Rất” không phải lúc nào cũng là very: so sánh hơn dùng much / far / a lot",
@@ -4993,6 +4994,838 @@ window.CONTENT = {
           "lv": 3,
           "en": "My rent is getting higher and higher, but my salary is surprisingly calm.",
           "vi": "Tiền nhà ngày càng tăng, còn lương mình thì bình thản đến lạ."
+        }
+      ]
+    },
+    {
+      "id": "np11",
+      "date": "2026-12-07",
+      "title": "NP11 - Neither / Either / Both (neither… nor, either… or)",
+      "level": "B1",
+      "grammar": {
+        "t": "NP11 - Neither / Either / Both (neither… nor, either… or)",
+        "c": [
+          "Note",
+          {
+            "t": "Tổng quan",
+            "c": [
+              {
+                "t": "2.1. Bản chất",
+                "c": [
+                  "Cả ba từ đều nói về ĐÚNG HAI đối tượng",
+                  "both = cả hai",
+                  "either = một trong hai (cái nào cũng được)",
+                  "neither = không cái nào trong hai",
+                  {
+                    "t": "Mỗi từ có ba kiểu dùng:",
+                    "c": [
+                      "Đi với danh từ: both pilots / either answer / neither pilot",
+                      "Đi với of + từ xác định (the / my / these / đại từ): both of them / either of them / neither of them",
+                      "Cặp liên từ: both ... and / either ... or / neither ... nor"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "2.2. Hiểu đơn giản",
+                "c": [
+                  "both = có luôn cả hai",
+                  "either = chọn một, cái nào cũng ok",
+                  "neither = loại luôn cả hai",
+                  "Mẹo nhớ: neither = not + either (không + một trong hai)"
+                ]
+              },
+              {
+                "t": "2.3. Vì sao phải phân biệt?",
+                "c": [
+                  {
+                    "t": "Cả ba đều xoay quanh “hai cái” nên dễ lẫn, nhưng chia động từ mỗi từ một kiểu",
+                    "c": [
+                      "Both are",
+                      "Either is",
+                      "Neither is"
+                    ]
+                  },
+                  "Tiếng Việt hay nói “không ... cũng không ...” → tiếng Anh là neither ... nor, không thêm not",
+                  "Lỗi kinh điển là phủ định kép: Neither of them doesn’t know (SAI)"
+                ]
+              },
+              {
+                "t": "2.4. Liên hệ bài cũ",
+                "c": [
+                  "Nhớ lại bài danh từ đếm được: cả ba từ chỉ đi với đếm được vì đang nói về hai đối tượng",
+                  {
+                    "t": "Riêng cặp both ... and / either ... or / neither ... nor thì nối được cả danh từ không đếm được: both rice and coffee, neither the heat nor the humidity",
+                    "k": "tip"
+                  },
+                  "Nhớ lại bài mạo từ: sau both / either / neither + of phải có từ xác định: both of the pilots",
+                  "Nhớ lại bài đuôi s / es: neither of them likes (động từ thêm “-s” vì chia số ít)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "BOTH (cả hai)",
+            "c": [
+              {
+                "t": "3.1. Công thức",
+                "c": [
+                  "both + danh từ số nhiều: both pilots",
+                  {
+                    "t": "both of + the / my / these / đại từ + danh từ số nhiều:",
+                    "c": [
+                      "both of the pilots",
+                      "both of us",
+                      {
+                        "t": "Sau of là đại từ thì dừng luôn, không thêm danh từ: both of us, either of you, neither of them",
+                        "k": "tip"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "both A and B: nối hai thành phần CÙNG LOẠI",
+                    "c": [
+                      "danh từ: both the instructor and the student",
+                      "tính từ: both tired and hungry",
+                      "động từ: both study and work"
+                    ]
+                  },
+                  "Động từ chia số nhiều (nhớ lại bài đuôi s / es: không thêm s): Both are late.",
+                  {
+                    "t": "Vị trí khi both đứng giữa câu:",
+                    "c": [
+                      "Sau be: They are both tired.",
+                      "Trước động từ thường: They both like the food."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "3.2. Khi nào dùng?",
+                "c": [
+                  "Chỉ dùng cho ĐÚNG HAI đối tượng",
+                  "Mang nghĩa khẳng định: cả hai đều có / đều làm",
+                  "both ... and = nhấn mạnh cả hai, không bỏ sót cái nào",
+                  "Từ ba đối tượng trở lên dùng all, không dùng both"
+                ]
+              },
+              {
+                "t": "3.3. Ví dụ",
+                "c": [
+                  "Both pilots passed the check flight. (Cả hai phi công đều qua bài kiểm tra bay.)",
+                  "Both of my instructors are Indonesian. (Cả hai thầy hướng dẫn của mình đều là người Indonesia.)",
+                  "I miss both my family and the food in Saigon. (Mình nhớ cả gia đình lẫn đồ ăn ở Sài Gòn.)",
+                  "We are both tired after the simulator. (Tụi mình đều mệt sau buổi mô phỏng.)"
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Trước danh từ có the / my / these thì có thể bỏ of: both (of) the pilots",
+                  "Trước đại từ thì KHÔNG bỏ được of: both of them"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "EITHER (một trong hai)",
+            "c": [
+              {
+                "t": "4.1. Công thức",
+                "c": [
+                  "either + danh từ số ít: either answer",
+                  {
+                    "t": "either of + the / my / these / đại từ + danh từ số nhiều:",
+                    "c": [
+                      "either of the answers",
+                      "either of them"
+                    ]
+                  },
+                  {
+                    "t": "either A or B: hoặc A hoặc B",
+                    "c": [
+                      "danh từ: either Friday or Saturday",
+                      "cụm từ: either on Friday or on Saturday"
+                    ]
+                  },
+                  "Động từ chia số ít (nhớ lại bài đuôi s / es: thêm s): Either of them is fine."
+                ]
+              },
+              {
+                "t": "4.2. Khi nào dùng?",
+                "c": [
+                  "either = chọn một trong hai, cái nào cũng được",
+                  "either ... or = hoặc A hoặc B, chỉ một trong hai xảy ra",
+                  "either ở cuối câu phủ định = cũng không: I can’t swim either.",
+                  "Hai đối tượng thôi. Từ ba trở lên dùng any"
+                ]
+              },
+              {
+                "t": "4.3. Ví dụ",
+                "c": [
+                  "You can take either route to the airport. (Đi đường nào ra sân bay cũng được.)",
+                  "Either of the two flights is fine. (Chuyến nào trong hai chuyến cũng ổn.)",
+                  "We can have the check flight either on Friday or on Saturday. (Mình bay kiểm tra thứ Sáu hoặc thứ Bảy đều được.)",
+                  "I don’t speak Indonesian well, and my roommate doesn’t either. (Mình nói tiếng Indonesia chưa tốt, bạn cùng phòng cũng vậy.)"
+                ]
+              },
+              {
+                "t": "4.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “hoặc ... hoặc ...” / “một trong hai” / “cái nào cũng được” → either",
+                  "Tiếng Việt là “cũng không” ở cuối câu phủ định → either",
+                  "Có or nối hai vế, đầu câu có either → either ... or"
+                ]
+              },
+              {
+                "t": "4.5. Dùng trong Speaking",
+                "c": [
+                  "Either day works for me.",
+                  "You can call me either in the morning or in the evening.",
+                  "I don’t like the humidity here, and my friends don’t either."
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  {
+                    "t": "either of + danh từ số nhiều nhưng động từ thường chia số ít:",
+                    "c": [
+                      "Either of them is"
+                    ]
+                  },
+                  {
+                    "t": "either ... or: động từ chia theo chủ ngữ gần động từ nhất:",
+                    "c": [
+                      "Either the instructor or the students are late.",
+                      "Either the students or the instructor is late."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Nói thân mật hay gặp either of + số nhiều + động từ số nhiều: Either of them are fine. Còn bài viết thì nên dùng số ít"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "NEITHER (không cái nào trong hai)",
+            "c": [
+              {
+                "t": "5.1. Công thức",
+                "c": [
+                  "neither + danh từ số ít: neither pilot",
+                  {
+                    "t": "neither of + the / my / these / đại từ + danh từ số nhiều:",
+                    "c": [
+                      "neither of the pilots",
+                      "neither of them"
+                    ]
+                  },
+                  {
+                    "t": "neither A nor B: không A mà cũng không B",
+                    "c": [
+                      "danh từ: neither the weather nor the food",
+                      "tính từ: neither tired nor hungry"
+                    ]
+                  },
+                  "Động từ chia số ít, ở dạng KHẲNG ĐỊNH: Neither of them knows.",
+                  {
+                    "t": "Trả lời “cũng không”: Neither + trợ động từ + chủ ngữ",
+                    "c": [
+                      "Neither do I.",
+                      "Neither can he.",
+                      {
+                        "t": "Nói thân mật hay dùng Me neither. (= Neither do I / Neither can I ...): “I can’t swim.” “Me neither.”",
+                        "k": "tip"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "5.2. Khi nào dùng?",
+                "c": [
+                  "neither = không cái nào trong hai, đã mang nghĩa phủ định nên KHÔNG thêm not",
+                  "neither ... nor = không ... cũng không ...",
+                  "Neither + trợ động từ + chủ ngữ = “tôi cũng không”, dùng để đồng ý với câu phủ định",
+                  "Hai đối tượng thôi. Từ ba trở lên dùng none"
+                ]
+              },
+              {
+                "t": "5.3. Ví dụ",
+                "c": [
+                  "Neither pilot was late for the briefing. (Cả hai phi công đều không trễ buổi hướng dẫn.)",
+                  "Neither of my roommates speaks Vietnamese. (Cả hai bạn cùng phòng của mình đều không nói tiếng Việt.)",
+                  "Neither the weather nor the food was a problem. (Thời tiết lẫn đồ ăn đều không phải vấn đề.)",
+                  "“I don’t like the humidity.” “Neither do I.” (“Mình không thích độ ẩm.” “Mình cũng vậy.”)"
+                ]
+              },
+              {
+                "t": "5.4. Dấu hiệu nhận biết",
+                "c": [
+                  "Tiếng Việt là “không ... cũng không ...” / “không cái nào trong hai” → neither",
+                  "Có nor nối hai vế, đầu câu có neither → neither ... nor",
+                  "Sau neither động từ đã khẳng định, không còn not"
+                ]
+              },
+              {
+                "t": "5.5. Dùng trong Speaking",
+                "c": [
+                  "Neither of my instructors speaks Vietnamese, so I practise English all day.",
+                  "Neither the heat nor the humidity bothers me anymore.",
+                  "“I can’t sleep in this heat.” “Neither can I.”"
+                ]
+              },
+              {
+                "t": "Fact",
+                "c": [
+                  "neither = not + either: nhớ đúng mẹo này là khỏi nhầm phủ định kép",
+                  {
+                    "t": "neither ... nor: động từ chia theo chủ ngữ gần động từ nhất:",
+                    "c": [
+                      "Neither the instructor nor the students were ready.",
+                      "Neither the students nor the instructor was ready."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "Có ngoại lệ",
+                "c": [
+                  "Nói thân mật hay gặp neither of + số nhiều + động từ số nhiều: Neither of them know. Bài viết thì nên dùng số ít"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "PHÂN BIỆT BOTH / EITHER / NEITHER",
+            "c": [
+              {
+                "t": "6.1. Nhìn vào nghĩa",
+                "c": [
+                  {
+                    "t": "both = cả hai đều có",
+                    "c": [
+                      "Both answers are right."
+                    ]
+                  },
+                  {
+                    "t": "either = một trong hai, cái nào cũng được",
+                    "c": [
+                      "Either answer is right."
+                    ]
+                  },
+                  {
+                    "t": "neither = không cái nào",
+                    "c": [
+                      "Neither answer is right."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.2. Chia động từ thế nào?",
+                "c": [
+                  "both + số nhiều: Both are",
+                  "both ... and ...: luôn số nhiều: Both the instructor and the student are ready.",
+                  "either / neither + danh từ số ít: Either pilot is / Neither pilot is",
+                  "either of / neither of + danh từ số nhiều: động từ số ít (trang trọng)",
+                  "either ... or / neither ... nor: chia theo chủ ngữ gần động từ nhất"
+                ]
+              },
+              {
+                "t": "6.3. Hai hay ba đối tượng?",
+                "c": [
+                  "Hai đối tượng: both / either / neither",
+                  {
+                    "t": "Ba đối tượng trở lên: mỗi từ có một từ thay thế",
+                    "c": [
+                      "both → all: All three pilots passed.",
+                      "either → any: Any of the three routes is fine.",
+                      "neither → none: None of the three pilots was late."
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "6.4. Cặp liên từ: đừng ghi nhầm cặp",
+                "c": [
+                  "both ... and ... (KHÔNG phải both ... or)",
+                  "either ... or ... (KHÔNG phải either ... nor)",
+                  "neither ... nor ... (KHÔNG phải neither ... or)",
+                  "Mẹo nhớ: chữ n đi với nhau: neither ... nor (cùng chữ n), còn either ... or"
+                ]
+              },
+              {
+                "t": "6.5. Dùng trong Speaking",
+                "c": [
+                  "You can sit in either seat. Both are fine.",
+                  "Neither is perfect, but either will work.",
+                  "I like both, so I can’t choose."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lưu ý và lỗi hay gặp",
+            "c": [
+              {
+                "t": "7.1. Phủ định kép với neither",
+                "c": [
+                  "Neither of them doesn’t know (SAI) → Neither of them knows",
+                  "I don’t know neither of them (SAI) → I know neither of them / I don’t know either of them"
+                ]
+              },
+              {
+                "t": "7.2. Nhầm cặp liên từ",
+                "c": [
+                  "neither ... or (SAI) → neither ... nor",
+                  "either ... nor (SAI) → either ... or",
+                  "both ... or (SAI) → both ... and"
+                ]
+              },
+              {
+                "t": "7.3. Dùng cho ba đối tượng trở lên",
+                "c": [
+                  "Either of the three routes (SAI) → Any of the three routes",
+                  "Neither of the three pilots (SAI) → None of the three pilots"
+                ]
+              },
+              {
+                "t": "7.4. Chia động từ sai với both",
+                "c": [
+                  "Both of them is late (SAI) → Both of them are late"
+                ]
+              },
+              {
+                "t": "7.5. Bỏ of trước đại từ",
+                "c": [
+                  "both us (SAI) → both of us",
+                  "neither them (SAI) → neither of them"
+                ]
+              },
+              {
+                "t": "7.6. Nối hai thành phần không cùng loại",
+                "c": [
+                  "He is both a pilot and works hard (SAI) → He is both a pilot and a teacher",
+                  "Hai vế sau both ... and phải cùng dạng (danh từ với danh từ, tính từ với tính từ)"
+                ]
+              },
+              {
+                "t": "7.7. Không dịch thẳng từ tiếng Việt",
+                "c": [
+                  "“Cả hai đều không” → neither, KHÔNG phải both ... not",
+                  "Both of them don’t like it (hay bị hiểu mơ hồ) → Neither of them likes it",
+                  {
+                    "t": "“Cũng không” cuối câu phủ định → either, KHÔNG phải too",
+                    "c": [
+                      "I don’t like it too (SAI) → I don’t like it either"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hay nhầm khi nói",
+            "k": "tip",
+            "c": [
+              "Đáp lại câu phủ định: “I don’t like it.” - “Me too.” (SAI) → “Me neither.” / “Neither do I.”",
+              "Trợ động từ phải theo câu trước: I’m not hungry. → Neither am I. / I didn’t go. → Neither did I. / I’ve never been there. → Neither have I.",
+              "Không đảo ngữ là sai: Neither I do (SAI) → Neither do I",
+              "either đọc là /ˈiːðər/ hoặc /ˈaɪðər/, neither đọc là /ˈniːðər/ hoặc /ˈnaɪðər/: cách nào cũng đúng",
+              "Muốn nói “sao cũng được”: Either is fine. (hai lựa chọn) / Anything is fine. (nhiều lựa chọn)"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "lv": 1,
+          "q": "___ my parents are teachers.",
+          "a": "Both",
+          "opts": [
+            "Either",
+            "Neither",
+            "Every"
+          ],
+          "ex": "both (of) my parents + động từ số nhiều (are)."
+        },
+        {
+          "lv": 1,
+          "q": "You can pay ___ by card or in cash.",
+          "a": "either",
+          "opts": [
+            "both",
+            "neither",
+            "all"
+          ],
+          "ex": "either ... or = hoặc ... hoặc."
+        },
+        {
+          "lv": 1,
+          "q": "I like ___ tea and coffee.",
+          "a": "both",
+          "opts": [
+            "either",
+            "neither",
+            "all"
+          ],
+          "ex": "both ... and = cả ... lẫn."
+        },
+        {
+          "lv": 1,
+          "q": "Neither my laptop ___ my phone is charged. Great start to Monday.",
+          "a": "nor",
+          "opts": [
+            "or",
+            "and",
+            "but"
+          ],
+          "ex": "neither đi với nor."
+        },
+        {
+          "lv": 1,
+          "q": "Both of them ___ late again.",
+          "a": "are",
+          "opts": [
+            "is",
+            "was",
+            "be"
+          ],
+          "ex": "both → động từ số nhiều."
+        },
+        {
+          "lv": 1,
+          "q": "A: I can't cook. — B: ___ can I. Let's order something.",
+          "a": "Neither",
+          "opts": [
+            "Either",
+            "Both",
+            "So"
+          ],
+          "ex": "Đồng ý với câu phủ định: Neither + trợ động từ + chủ ngữ."
+        },
+        {
+          "lv": 1,
+          "q": "I don't eat seafood, and my sister doesn't ___.",
+          "a": "either",
+          "opts": [
+            "too",
+            "neither",
+            "also"
+          ],
+          "ex": "“Cũng không” ở cuối câu phủ định → either."
+        },
+        {
+          "lv": 1,
+          "q": "My roommate and I are broke. ___ of us has any money, so dinner is instant noodles.",
+          "a": "Neither",
+          "opts": [
+            "Both",
+            "All",
+            "Either"
+          ],
+          "ex": "Hai người, không ai có tiền → neither of us + động từ số ít."
+        },
+        {
+          "lv": 1,
+          "q": "My two best friends ___ work at the same bank.",
+          "a": "both",
+          "opts": [
+            "either",
+            "neither",
+            "both of"
+          ],
+          "ex": "both đứng trước động từ thường: They both work."
+        },
+        {
+          "lv": 1,
+          "q": "A: Saturday or Sunday? — B: ___ day is fine with me.",
+          "a": "Either",
+          "opts": [
+            "Both",
+            "All",
+            "Both of"
+          ],
+          "ex": "either + danh từ số ít = ngày nào cũng được."
+        },
+        {
+          "lv": 1,
+          "q": "I tried on two shirts, but ___ of them fit. I blame the washing machine.",
+          "a": "neither",
+          "opts": [
+            "both",
+            "either",
+            "all"
+          ],
+          "ex": "Hai cái, không cái nào vừa → neither of them."
+        },
+        {
+          "lv": 1,
+          "q": "We can meet either on Monday ___ on Tuesday.",
+          "a": "or",
+          "opts": [],
+          "ex": "either ... or."
+        },
+        {
+          "lv": 1,
+          "q": "Both my brother ___ my sister are married, so guess who gets all the questions at Tet.",
+          "a": "and",
+          "opts": [],
+          "ex": "both ... and."
+        },
+        {
+          "lv": 1,
+          "q": "There are two answers here, and neither answer ___ (be) right.",
+          "a": "is",
+          "opts": [],
+          "ex": "neither + danh từ số ít + động từ số ít."
+        },
+        {
+          "lv": 2,
+          "q": "Neither of my roommates ___ the dishes. It's a silent war.",
+          "a": "washes",
+          "opts": [
+            "doesn't wash",
+            "don't wash",
+            "washing"
+          ],
+          "ex": "neither đã phủ định → động từ khẳng định, chia số ít."
+        },
+        {
+          "lv": 2,
+          "q": "Either the manager or the assistants ___ wrong.",
+          "a": "are",
+          "opts": [
+            "is",
+            "was",
+            "be"
+          ],
+          "ex": "Chia theo chủ ngữ gần nhất: the assistants → are."
+        },
+        {
+          "lv": 2,
+          "q": "Neither the students nor the teacher ___ awake at 7 a.m.",
+          "a": "is",
+          "opts": [
+            "are",
+            "were",
+            "be"
+          ],
+          "ex": "Chia theo chủ ngữ gần nhất: the teacher → is."
+        },
+        {
+          "lv": 2,
+          "q": "I invited two people, but I don't really know ___ of them.",
+          "a": "either",
+          "opts": [
+            "neither",
+            "none",
+            "no"
+          ],
+          "ex": "Câu đã có don't → dùng either, tránh phủ định kép."
+        },
+        {
+          "lv": 2,
+          "q": "I have three alarm clocks, and ___ of them wakes me up.",
+          "a": "none",
+          "opts": [
+            "neither",
+            "both",
+            "either"
+          ],
+          "ex": "Từ ba trở lên → none, không dùng neither."
+        },
+        {
+          "lv": 2,
+          "q": "___ of the three buses goes to the airport, so just take the first one.",
+          "a": "Any",
+          "opts": [
+            "Either",
+            "Both",
+            "Neither"
+          ],
+          "ex": "Từ ba trở lên → any, không dùng either."
+        },
+        {
+          "lv": 2,
+          "q": "He is both handsome ___. Sadly, he knows it.",
+          "a": "and funny",
+          "opts": [
+            "or funny",
+            "and a funny man",
+            "nor funny"
+          ],
+          "ex": "both ... and nối hai phần cùng loại: tính từ với tính từ."
+        },
+        {
+          "lv": 2,
+          "q": "Both ___ us forgot our anniversary, so technically it's a draw.",
+          "a": "of",
+          "opts": [],
+          "ex": "Trước đại từ không bỏ được of: both of us."
+        },
+        {
+          "lv": 2,
+          "q": "You can ___ work late tonight or come in on Sunday. Your choice, says my boss.",
+          "a": "either",
+          "opts": [
+            "both",
+            "neither",
+            "any"
+          ],
+          "ex": "either + động từ ... or + động từ."
+        },
+        {
+          "lv": 3,
+          "q": "A: I don't like Mondays. — B: ___. And I'm the boss.",
+          "a": "Neither do I",
+          "opts": [
+            "Neither I do",
+            "So do I",
+            "Either do I"
+          ],
+          "ex": "Neither + trợ động từ + chủ ngữ (có đảo ngữ)."
+        },
+        {
+          "lv": 3,
+          "q": "A: Did your parents like him? — B: ___ of them said a word all dinner. You tell me.",
+          "a": "Neither",
+          "opts": [
+            "Both",
+            "Either",
+            "Every"
+          ],
+          "ex": "Bố và mẹ, không ai nói gì → neither of them."
+        },
+        {
+          "lv": 3,
+          "q": "A: Tea or coffee? — B: ___, thanks. I've had four cups already and my hands are shaking.",
+          "a": "Neither",
+          "opts": [
+            "Either",
+            "Both",
+            "All"
+          ],
+          "ex": "Từ chối cả hai → neither."
+        },
+        {
+          "lv": 3,
+          "q": "A: Rice or noodles? — B: ___ is fine. I'm too hungry to have opinions.",
+          "a": "Either",
+          "opts": [
+            "Both",
+            "Neither",
+            "All"
+          ],
+          "ex": "Cái nào cũng được + động từ số ít (is) → either."
+        },
+        {
+          "lv": 3,
+          "q": "A: I've never been to Da Lat. — B: ___ have I. Shall we call in sick?",
+          "a": "Neither",
+          "opts": [
+            "Either",
+            "So",
+            "Both"
+          ],
+          "ex": "never mang nghĩa phủ định → Neither have I."
+        },
+        {
+          "lv": 3,
+          "q": "Câu nào đúng? ___",
+          "a": "Neither of them knows the password.",
+          "opts": [
+            "Neither of them doesn't know the password.",
+            "Neither them knows the password.",
+            "Either of them don't know the password."
+          ],
+          "ex": "neither of + đại từ, động từ khẳng định, chia số ít."
+        },
+        {
+          "lv": 3,
+          "q": "My job is ___ easy ___ well paid, but at least the chairs are nice.",
+          "a": "neither / nor",
+          "opts": [
+            "either / or",
+            "both / and",
+            "neither / or"
+          ],
+          "ex": "“but at least” → hai điều trước đều không có: neither ... nor."
+        },
+        {
+          "lv": 3,
+          "q": "A: I didn't sleep last night. — B: ___ (cũng vậy). The neighbours were singing again.",
+          "a": "Neither did I/Me neither/Nor did I",
+          "opts": [],
+          "ex": "didn't → Neither did I. Nói thân mật: Me neither."
+        }
+      ],
+      "speak": [
+        {
+          "lv": 1,
+          "en": "Both of my parents work in a bank.",
+          "vi": "Cả bố và mẹ mình đều làm ở ngân hàng."
+        },
+        {
+          "lv": 1,
+          "en": "Either day is fine with me.",
+          "vi": "Ngày nào trong hai ngày mình cũng được."
+        },
+        {
+          "lv": 1,
+          "en": "I like both tea and coffee.",
+          "vi": "Mình thích cả trà lẫn cà phê."
+        },
+        {
+          "lv": 1,
+          "en": "Neither of us can cook.",
+          "vi": "Cả hai đứa mình đều không biết nấu ăn."
+        },
+        {
+          "lv": 1,
+          "en": "You can pay either by card or in cash.",
+          "vi": "Bạn trả bằng thẻ hoặc tiền mặt đều được."
+        },
+        {
+          "lv": 1,
+          "en": "I don't like spicy food either.",
+          "vi": "Mình cũng không thích đồ cay."
+        },
+        {
+          "lv": 3,
+          "en": "Neither my boss nor my alarm clock understands how tired I am.",
+          "vi": "Cả sếp lẫn đồng hồ báo thức đều không hiểu mình mệt cỡ nào."
+        },
+        {
+          "lv": 3,
+          "en": "Both my salary and my motivation disappear before the end of the month.",
+          "vi": "Cả lương lẫn động lực của mình đều biến mất trước cuối tháng."
+        },
+        {
+          "lv": 3,
+          "en": "We can either order food or pretend that we enjoy cooking.",
+          "vi": "Mình có thể đặt đồ ăn, hoặc giả vờ là tụi mình thích nấu nướng."
+        },
+        {
+          "lv": 3,
+          "en": "I don't want to get up early, and neither does my dog.",
+          "vi": "Mình không muốn dậy sớm, con chó nhà mình cũng không."
+        },
+        {
+          "lv": 3,
+          "en": "Two people asked about my love life today, and neither of them got an answer.",
+          "vi": "Hôm nay có hai người hỏi chuyện tình cảm của mình, và không ai nhận được câu trả lời."
+        },
+        {
+          "lv": 3,
+          "en": "Both of these apartments are lovely, but I can't afford either of them.",
+          "vi": "Cả hai căn hộ này đều đẹp, mà mình chẳng thuê nổi căn nào."
         }
       ]
     }

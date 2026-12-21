@@ -45,7 +45,7 @@ Mỗi mục trong `CONTENT.sessions`:
   vocab:  [ … ]  // không bắt buộc
 }
 ```
-- **Lý thuyết (mindmap)**: giữ đúng cấu trúc nhánh của file gốc. Nút là chuỗi hoặc `{ t, c, k }`.
+- **Lý thuyết (mindmap)**: giữ đúng cấu trúc nhánh của file gốc. Giữ nguyên **bố cục và số mục** như file `.mm`, kể cả nhánh **Note dù trống** (giáo viên chốt 21/12/2026) — không bỏ nhánh, không đánh số lại; nhánh Claude thêm để ở cuối. Nút là chuỗi hoặc `{ t, c, k }`.
   - `"Work -> Worked"` hiện thành cặp từ có tô đuôi + nút nghe; `"Do - Did - Done"` hiện 3 dạng; `"Ví dụ: a, b, c"` thành chip bấm nghe; câu tiếng Anh `"… . (nghĩa)"` có nút nghe.
   - `**chữ**` = in đậm.
   - `k: "fix"` = nhãn **ĐÃ SỬA** — dùng khi sửa lỗi trong tài liệu gốc, ghi rõ bản gốc viết gì.
